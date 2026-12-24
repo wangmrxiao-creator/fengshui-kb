@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fengshui-kb-v3';
+const CACHE_NAME = 'fengshui-kb-v4';
 const CORE_ASSETS = [
   './',
   './index.html',

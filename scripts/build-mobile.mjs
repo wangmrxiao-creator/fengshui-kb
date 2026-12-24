@@ -124,6 +124,16 @@ const DOC_MANIFEST = [
     isLesson: true
   },
   {
+    id: '02-03',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/03-发微论精读.md',
+    title: '03 · 宋·蔡元定《发微论》精读',
+    shortTitle: '发微论精读',
+    category: '阶段二',
+    readMinutes: 10,
+    isLesson: true
+  },
+  {
     id: '02-readme',
     stageId: 'stage-2',
     relPath: '02-原典总纲与形势派/README.md',
@@ -714,7 +724,7 @@ function build() {
     meta: {
       appName: '堪舆精读',
       subtitle: '中国风水学文献精读与随身巩固',
-      version: '1.2.0',
+      version: '1.3.0',
       builtAt: new Date().toISOString(),
       docCount: docs.length,
       lessonCount: docs.filter((d) => d.isLesson).length,
