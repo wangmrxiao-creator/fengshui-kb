@@ -631,11 +631,14 @@ function renderPractice() {
 }
 
 function renderQuizView() {
+  const lessonIds = [...new Set(bundle.quizzes.map((q) => q.lessonId))];
   const filters = [
     { id: 'all', label: `全部 (${bundle.quizzes.length})` },
-    { id: '01-01', label: '阴阳干支' },
-    { id: '01-02', label: '河洛八卦' },
-    { id: '01-03', label: '二十四山' }
+    ...lessonIds.map((id) => {
+      const doc = bundle.docs.find((d) => d.id === id);
+      const count = bundle.quizzes.filter((q) => q.lessonId === id).length;
+      return { id, label: `${doc ? doc.shortTitle : id} (${count})` };
+    })
   ];
 
   const chips = `

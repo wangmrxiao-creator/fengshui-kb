@@ -2,12 +2,12 @@
   "meta": {
     "appName": "堪舆精读",
     "subtitle": "中国风水学文献精读与随身巩固",
-    "version": "1.1.0",
-    "builtAt": "2026-12-24T06:27:22.728Z",
-    "docCount": 9,
-    "lessonCount": 4,
-    "glossaryCount": 25,
-    "quizCount": 18,
+    "version": "1.2.0",
+    "builtAt": "2026-12-24T06:45:07.081Z",
+    "docCount": 11,
+    "lessonCount": 6,
+    "glossaryCount": 35,
+    "quizCount": 26,
     "toolsVersion": "1.0.0"
   },
   "stages": [
@@ -30,7 +30,7 @@
       "code": "02",
       "title": "原典总纲与形势派（再 1）",
       "subtitle": "《四库提要》《葬书》《发微论》《雪心赋》",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "stage-3",
@@ -343,6 +343,267 @@
       "html": "<h1 id=\"sec-1-03-二十四山与罗盘基础圈层\">03 · 二十四山与罗盘基础圈层</h1>\n<blockquote><p>本篇是【阶段一：前置工具箱】的第 3 讲（收官讲）。<br>目标：彻底掌握罗盘最核心的刻度系统——<strong>二十四山</strong>，分清“坐山与朝向”、知道“三盘三针”各干什么，并在文末完成阶段一自测题。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-二十四山的构成公式\">一、二十四山的构成公式</h2>\n<p>后天八卦把圆周分成 <strong>8 个大方位</strong>（四正：坎离震兑；四维：艮巽坤乾），每卦占 <strong>45°</strong>（360° ÷ 8 = 45°）。</p>\n<p>在实际选址与立向中，45° 太粗了，于是古人把<strong>每一卦再三等分</strong>，得到 <strong>24 个精确方位</strong>，称为<strong>二十四山</strong>，每一山占 <strong>15°</strong>（360° ÷ 24 = 15°）。</p>\n<p>那这 24 个名字是从哪里凑齐的？公式极其巧妙：</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">  12 个地支（全部入盘：子丑寅卯辰巳午未申酉戌亥）\n+  8 个天干（十天干去掉居中的“戊己”：甲乙丙丁庚辛壬癸）\n+  4 个卦名（后天八卦取四维卦：乾、坤、艮、巽）\n──────────────────────────────────────────────\n= 24 山（每山 15°，共 360°）</code></pre></div>\n<blockquote><p><strong>为什么去掉“戊己”，只留四维卦？</strong></p>\n<ul><li class=\"\">天干里“戊己”属土，位居<strong>中央</strong>，不偏向东西南北，所以不占圆周边缘。</li><li class=\"\">八卦里四正卦“坎离震兑”的位置已经被地支“子午卯酉”稳稳占据了（正北子、正南午、正东卯、正西酉），所以只需要补入斜角四维的 <strong>艮（东北）、巽（东南）、坤（西南）、乾（西北）</strong> 四卦即可。</li></ul></blockquote>\n<hr>\n<h2 id=\"sec-3-二-二十四山完整对照总表-精确至-0-5\">二、二十四山完整对照总表（精确至 0.5°）</h2>\n<p>角度采用现代罗盘/指南针通行的<strong>顺时针度数（正北为 0° / 360°，正东 90°，正南 180°，正西 270°）</strong>。同时标出玄空派常用的<strong>三元龙（地、天、人）</strong>，为阶段四提前留个锚点：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">所属后天卦</th><th style=\"text-align:left\">卦域度数范围（共 45°）</th><th style=\"text-align:center\">二十四山</th><th style=\"text-align:center\">精确度数范围（每山 15°）</th><th style=\"text-align:center\">中心度数</th><th style=\"text-align:center\">组成类别</th><th style=\"text-align:center\">三元龙属性</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>坎（正北）</strong></td><td style=\"text-align:left\">337.5° – 22.5°</td><td style=\"text-align:center\"><strong>壬</strong></td><td style=\"text-align:center\">337.5° – 352.5°</td><td style=\"text-align:center\">345°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>子</strong></td><td style=\"text-align:center\">352.5° – 7.5°</td><td style=\"text-align:center\">0°（正北）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>癸</strong></td><td style=\"text-align:center\">7.5° – 22.5°</td><td style=\"text-align:center\">15°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>艮（东北）</strong></td><td style=\"text-align:left\">22.5° – 67.5°</td><td style=\"text-align:center\"><strong>丑</strong></td><td style=\"text-align:center\">22.5° – 37.5°</td><td style=\"text-align:center\">30°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>艮</strong></td><td style=\"text-align:center\">37.5° – 52.5°</td><td style=\"text-align:center\">45°（东北）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>寅</strong></td><td style=\"text-align:center\">52.5° – 67.5°</td><td style=\"text-align:center\">60°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>震（正东）</strong></td><td style=\"text-align:left\">67.5° – 112.5°</td><td style=\"text-align:center\"><strong>甲</strong></td><td style=\"text-align:center\">67.5° – 82.5°</td><td style=\"text-align:center\">75°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>卯</strong></td><td style=\"text-align:center\">82.5° – 97.5°</td><td style=\"text-align:center\">90°（正东）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>乙</strong></td><td style=\"text-align:center\">97.5° – 112.5°</td><td style=\"text-align:center\">105°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>巽（东南）</strong></td><td style=\"text-align:left\">112.5° – 157.5°</td><td style=\"text-align:center\"><strong>辰</strong></td><td style=\"text-align:center\">112.5° – 127.5°</td><td style=\"text-align:center\">120°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>巽</strong></td><td style=\"text-align:center\">127.5° – 142.5°</td><td style=\"text-align:center\">135°（东南）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>巳</strong></td><td style=\"text-align:center\">142.5° – 157.5°</td><td style=\"text-align:center\">150°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>离（正南）</strong></td><td style=\"text-align:left\">157.5° – 202.5°</td><td style=\"text-align:center\"><strong>丙</strong></td><td style=\"text-align:center\">157.5° – 172.5°</td><td style=\"text-align:center\">165°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>午</strong></td><td style=\"text-align:center\">172.5° – 187.5°</td><td style=\"text-align:center\">180°（正南）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>丁</strong></td><td style=\"text-align:center\">187.5° – 202.5°</td><td style=\"text-align:center\">195°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>坤（西南）</strong></td><td style=\"text-align:left\">202.5° – 247.5°</td><td style=\"text-align:center\"><strong>未</strong></td><td style=\"text-align:center\">202.5° – 217.5°</td><td style=\"text-align:center\">210°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>坤</strong></td><td style=\"text-align:center\">217.5° – 232.5°</td><td style=\"text-align:center\">225°（西南）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>申</strong></td><td style=\"text-align:center\">232.5° – 247.5°</td><td style=\"text-align:center\">240°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>兑（正西）</strong></td><td style=\"text-align:left\">247.5° – 292.5°</td><td style=\"text-align:center\"><strong>庚</strong></td><td style=\"text-align:center\">247.5° – 262.5°</td><td style=\"text-align:center\">255°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>酉</strong></td><td style=\"text-align:center\">262.5° – 277.5°</td><td style=\"text-align:center\">270°（正西）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>辛</strong></td><td style=\"text-align:center\">277.5° – 292.5°</td><td style=\"text-align:center\">285°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>乾（西北）</strong></td><td style=\"text-align:left\">292.5° – 337.5°</td><td style=\"text-align:center\"><strong>戌</strong></td><td style=\"text-align:center\">292.5° – 307.5°</td><td style=\"text-align:center\">300°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>乾</strong></td><td style=\"text-align:center\">307.5° – 322.5°</td><td style=\"text-align:center\">315°（西北）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>亥</strong></td><td style=\"text-align:center\">322.5° – 337.5°</td><td style=\"text-align:center\">330°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr></tbody></table></div>\n<blockquote><p><strong>记忆妙招</strong>：<br>每一卦中间那个永远是<strong>天元龙</strong>（子、艮、卯、巽、午、坤、酉、乾，即四正地支 + 四维卦）；顺时针它前面那个是<strong>地元龙</strong>，后面那个是<strong>人元龙</strong>。<br>记住顺口溜顺序：<strong>壬子癸、丑艮寅、甲卯乙、辰巽巳、丙午丁、未坤申、庚酉辛、戌乾亥</strong>，念顺了就能在脑子里画罗盘！</p></blockquote>\n<hr>\n<h2 id=\"sec-4-三-坐山-朝向与-空亡\">三、坐山、朝向与“空亡”</h2>\n<h3 id=\"sec-5-1-什么叫-坐-x-向-y\">1. 什么叫“坐 X 向 Y”？</h3>\n<ul><li class=\"\"><strong>坐（山）</strong>：建筑或墓碑<strong>背靠</strong>的方向；</li><li class=\"\"><strong>向（朝向）</strong>：建筑或墓碑<strong>面对</strong>的方向。两者在圆盘上严格相隔 <strong>180°</strong>。</li></ul>\n<p>例如我们日常说的“坐北朝南”，用二十四山细分就会有三种常见立向：</p>\n<ul><li class=\"\"><strong>坐子向午</strong>（正背正北 0° → 正面正南 180°）</li><li class=\"\"><strong>坐壬向丙</strong>（背 345° → 面 165°）</li><li class=\"\"><strong>坐癸向丁</strong>（背 15° → 面 195°）</li></ul>\n<p>同理，“坐西朝东”细分为：坐庚向甲、坐酉向卯、坐辛向乙；“坐西北朝东南”细分为：坐戌向辰、坐乾向巽、坐亥向巳。</p>\n<h3 id=\"sec-6-2-什么叫-大空亡-与-小空亡\">2. 什么叫“大空亡”与“小空亡”？</h3>\n<p>立向时如果恰好落在两格交界线上，古人认为气场驳杂不纯，称为<strong>骑缝/出卦/空亡</strong>：</p>\n<ul><li class=\"\"><strong>大空亡</strong>：落在<strong>八卦交界线</strong>上（例如癸 22.5° 与丑 22.5° 之间，坎卦与艮卦交界），共 8 条。古书极忌讳，视为“出卦”。</li><li class=\"\"><strong>小空亡</strong>：落在<strong>同一卦内部相邻两山交界线</strong>上（例如子与癸之间 7.5°），共 16 条。</li></ul>\n<blockquote><p><strong>理性看待</strong>：在古代测量工具粗糙（手工罗盘精度有限、缺乏现代全站仪）的条件下，要求“不要压在边界线上”，其实相当于留出角度容差、避免在后续按卦/山分派判定时陷入模棱两可。</p></blockquote>\n<hr>\n<h2 id=\"sec-7-四-罗盘基础圈层入门-化繁为简\">四、罗盘基础圈层入门（化繁为简）</h2>\n<p>市面上动辄二三十层的“三合大综合盘”看起来眼花缭乱，但其实只要抓住<strong>从内到外最核心的 5 个概念</strong>，就看懂了一大半。</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">  [中心：天池（磁针 + 海底红线）]\n     ↓\n  [内层：先天八卦 → 后天八卦 / 洛书]\n     ↓\n  [核心层：三盘三针（地盘正针 · 人盘中针 · 天盘缝针）]\n     ↓\n  [进阶层：穿山七十二龙 · 透地六十龙 · 一百二十分金]\n     ↓\n  [外层：二十八宿、分度、各派辅助层]</code></pre></div>\n<h3 id=\"sec-8-1-中心-天池\">1. 中心：天池</h3>\n<ul><li class=\"\">装有磁针的小圆槽，底部画有一条带两点（形似“Y”或双红点）的红线，称为<strong>海底线</strong>。</li><li class=\"\">测量时必须把罗盘端平，轻轻转动内盘，让磁针与海底线完全重合。</li><li class=\"\"><strong>使用特别提醒</strong>：不同年代、不同厂家罗盘的磁针标记略有差异——传统堪舆罗盘多以<strong>尖端/红端指北（或部分老式盘以红端指南、带孔端指北）</strong>，上手前务必先核对盘面“午（南）/子（北）”或用已知太阳方向/手机校准，切勿想当然！</li></ul>\n<h3 id=\"sec-9-2-核心-三盘三针-必记分工口诀\">2. 核心：三盘三针（必记分工口诀）</h3>\n<p>传统综合罗盘上最显眼的特征，是<strong>二十四山被画了三圈，且彼此错开了半个山（7.5°）</strong>：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">盘名</th><th style=\"text-align:center\">相对地盘偏移</th><th style=\"text-align:left\">古称发明/归属</th><th style=\"text-align:left\">核心分工口诀</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>地盘正针</strong></td><td style=\"text-align:center\"><strong>0°（基准）</strong></td><td style=\"text-align:left\">汉唐正统基准</td><td style=\"text-align:left\"><strong>格龙、立向</strong>（测山脉来势、定建筑坐向；玄空、八宅几乎只用这一层）</td></tr><tr><td style=\"text-align:left\"><strong>人盘中针</strong></td><td style=\"text-align:center\"><strong>逆时针（向左）偏 7.5°</strong></td><td style=\"text-align:left\">宋·赖布衣</td><td style=\"text-align:left\"><strong>消砂</strong>（测周边山峰、高楼吉凶方位）</td></tr><tr><td style=\"text-align:left\"><strong>天盘缝针</strong></td><td style=\"text-align:center\"><strong>顺时针（向右）偏 7.5°</strong></td><td style=\"text-align:left\">唐·杨筠松</td><td style=\"text-align:left\"><strong>纳水</strong>（测来水、去水与水口方位）</td></tr></tbody></table></div>\n<blockquote><p>记不住左右偏移先别硬背，<strong>先牢记铁律：“地盘立向、人盘消砂、天盘纳水”</strong>。这 12 个字能帮你在后续阅读三合派古籍时少走一半弯路。</p></blockquote>\n<h3 id=\"sec-10-3-进阶层-先认名字-阶段四再展开\">3. 进阶层（先认名字，阶段四再展开）</h3>\n<ul><li class=\"\"><strong>穿山七十二龙 / 透地六十龙</strong>：将二十四山进一步细分到 60 或 72 格（结合六十甲子，去掉重复空位），用来更精细地判断山脉（来龙）与入首处的干支属性。</li><li class=\"\"><strong>一百二十分金</strong>：每山（15°）再细分为 5 格（每格 3°），24 × 5 = 120，是古代最细的“微调立向”刻度，常与“避开空亡、取旺舍衰”配合使用。</li></ul>\n<h3 id=\"sec-11-4-跨学科科学视角-三盘错开-7-5-的去魅解释\">4. 跨学科科学视角：三盘错开 7.5° 的去魅解释</h3>\n<p>为什么古人要在同一个罗盘上搞出三个互相错开 7.5° 的二十四山？<br>现代科技史与地磁学研究（如中国科学院与古地磁学者研究）指出一个非常有意思的历史现象：</p>\n<ul><li class=\"\">地球的<strong>磁北极与真北极（地理北极）并不重合</strong>，两者之间存在<strong>磁偏角</strong>，而且磁偏角会随<strong>年代与地理位置</strong>不断变化。</li><li class=\"\">北宋沈括《梦溪笔谈》早已发现“常微偏东，不全南也”。古代不同时期、不同地域的堪舆师各自测得了当时当地的磁偏角并刻在罗盘上（如唐宋时期约偏 7° 左右，恰为半山 7.5°），后世尊崇师承不愿废弃旧盘，便把不同时期的基准并列保留在罗盘上，并赋予了“格龙、消砂、纳水”三套功能分工。</li></ul>\n<blockquote><p>这一视角既不否定古人的观测经验，也帮我们破除了“三盘天生拥有神秘超自然力量”的迷信感。</p></blockquote>\n<hr>\n<h2 id=\"sec-12-五-阶段一-前置工具箱-课后自测题\">五、阶段一（前置工具箱）课后自测题</h2>\n<p>动笔或心里作答即可，核对文末答案，答对 ≥ 3 题就可以信心满满地进入<strong>阶段二：《葬书》与原典精读</strong>！</p>\n<ol><li class=\"\"><strong>读图方向</strong>：在一张传统的中国古宅风水图上，如果大门画在图纸的<strong>最上方</strong>，那么这座宅子实际是面向哪个方向？（  ）</li><li class=\"sub-li\">A. 正北　　B. 正南　　C. 正东　　D. 正西</li></ol>\n<ol><li class=\"\"><strong>二十四山构成</strong>：以下哪个天干或卦名<strong>没有</strong>出现在二十四山上？（  ）</li><li class=\"sub-li\">A. 甲、乙　　B. 戊、己　　C. 乾、坤　　D. 辰、巳</li></ol>\n<ol><li class=\"\"><strong>坐向换算</strong>：如果一座房子“坐亥向巳”，它大致属于现代人说的什么朝向？</li><li class=\"sub-li\">提示：先查上表亥、巳所属的后天八卦大方位。</li></ol>\n<ol><li class=\"\"><strong>罗盘分工</strong>：在三合派综合罗盘中，如果要测量一条河流的“来水与去水口”方位，传统上应该读取哪一盘？</li><li class=\"sub-li\">A. 地盘正针　　B. 人盘中针　　C. 天盘缝针</li></ol>\n<hr>\n<details class=\"md-details\"><summary>点击展开自测参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>B. 正南</strong>（传统堪舆图一律“上南下北、左东右西”）。</li><li class=\"\"><strong>B. 戊、己</strong>（二十四山 = 12 地支 + 8 天干去戊己 + 4 维卦乾坤艮巽）。</li><li class=\"\"><strong>坐西北朝东南</strong>（“亥”属乾卦西北 322.5°–337.5°，“巳”属巽卦东南 142.5°–157.5°，正好相隔 180°）。</li><li class=\"\"><strong>C. 天盘缝针</strong>（牢记口诀：地盘正针格龙立向、人盘中针消砂、天盘缝针纳水）。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-13-下一步-进入阶段二\">下一步：进入阶段二</h2>\n<p>完成本阶段学习与自测后，请前往 <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-readme\">02-原典总纲与形势派</button>，正式开启第一篇原典精读——《四库全书总目提要》选读与《葬书》开篇！</p>"
     },
     {
+      "id": "02-01",
+      "stageId": "stage-2",
+      "relPath": "02-原典总纲与形势派/01-四库全书总目提要选读.md",
+      "title": "01 · 《四库全书总目提要》堪舆选读",
+      "shortTitle": "四库提要选读",
+      "category": "阶段二",
+      "readMinutes": 7,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-宅经-旧题黄帝",
+          "level": 2,
+          "text": "一、《宅经》（旧题黄帝）"
+        },
+        {
+          "id": "sec-3-1-提要精要-原文节选",
+          "level": 3,
+          "text": "1. 提要精要（原文节选）"
+        },
+        {
+          "id": "sec-4-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-5-3-读后辨伪笔记",
+          "level": 3,
+          "text": "3. 读后辨伪笔记"
+        },
+        {
+          "id": "sec-6-二-葬书-旧题晋-郭璞",
+          "level": 2,
+          "text": "二、《葬书》（旧题晋·郭璞）"
+        },
+        {
+          "id": "sec-7-1-提要精要-原文节选",
+          "level": 3,
+          "text": "1. 提要精要（原文节选）"
+        },
+        {
+          "id": "sec-8-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-9-3-核心考辨对比表",
+          "level": 3,
+          "text": "3. 核心考辨对比表"
+        },
+        {
+          "id": "sec-10-三-撼龙经-疑龙经-旧题唐-杨筠松",
+          "level": 2,
+          "text": "三、《撼龙经》《疑龙经》（旧题唐·杨筠松）"
+        },
+        {
+          "id": "sec-11-1-提要精要-原文节选",
+          "level": 3,
+          "text": "1. 提要精要（原文节选）"
+        },
+        {
+          "id": "sec-12-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-13-3-历史地位",
+          "level": 3,
+          "text": "3. 历史地位"
+        },
+        {
+          "id": "sec-14-四-发微论-宋-蔡元定",
+          "level": 2,
+          "text": "四、《发微论》（宋·蔡元定）"
+        },
+        {
+          "id": "sec-15-1-提要精要-原文节选",
+          "level": 3,
+          "text": "1. 提要精要（原文节选）"
+        },
+        {
+          "id": "sec-16-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-17-3-为什么-发微论-最适合现代人建立理性框架",
+          "level": 3,
+          "text": "3. 为什么《发微论》最适合现代人建立理性框架？"
+        },
+        {
+          "id": "sec-18-五-本讲提炼-四大辨伪心法",
+          "level": 2,
+          "text": "五、本讲提炼：四大辨伪心法"
+        },
+        {
+          "id": "sec-19-六-课后微思考",
+          "level": 2,
+          "text": "六、课后微思考"
+        },
+        {
+          "id": "sec-20-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-01-四库全书总目提要-术数类-堪舆选读\">01 · 《四库全书总目提要·术数类》堪舆选读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段二 · 原典总纲与形势派（第 1 讲）</li><li class=\"\"><strong>原典出处</strong>：清·纪昀等《四库全书总目·卷一百九·子部十九·术数类二》（相宅、相墓之属）</li><li class=\"\"><strong>核心价值</strong>：在正式读风水古籍之前，先借清代最严苛的皇家目录学家的法眼，分清哪些是值得读的源头雅正经典，哪些是托名古人的后世伪书。</li></ul>\n<blockquote><p><strong>为什么先读《四库提要》？</strong><br>传统堪舆书最大的坑就是“托古造伪”——动不动就署“黄帝”“郭璞”“杨筠松”“赖布衣”。纪昀等人在编纂《四库全书》时，对术数书采取了极冷静的<strong>考证立场</strong>：不盲信神怪，也不全盘抹杀，而是考定成书年代、理清流派渊源、挑出文字雅正且讲理最通的核心典籍。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-宅经-旧题黄帝\">一、《宅经》（旧题黄帝）</h2>\n<h3 id=\"sec-3-1-提要精要-原文节选\">1. 提要精要（原文节选）</h3>\n<blockquote><p>「《宅经》二卷，旧本亦题黄帝撰。……其书首载《黄帝》等二十九家，实则后人杂采诸书而成，未必真出于黄帝。然所论阴阳二宅及修造之法，多存古义，固亦相宅家之最古者也。」</p></blockquote>\n<h3 id=\"sec-4-2-白话今译\">2. 白话今译</h3>\n<p>《宅经》两卷，旧本同样托名黄帝所作……书中开头列举了黄帝等二十九家说法，实际上是后人杂采各家文献汇编而成的，不可能真是黄帝亲笔。不过它论述阴阳二宅以及营建修造的方法，保留了很多上古传统含义，仍是现存相宅（阳宅）书籍中最古老的一种。</p>\n<h3 id=\"sec-5-3-读后辨伪笔记\">3. 读后辨伪笔记</h3>\n<ul><li class=\"\"><strong>实际成书年代</strong>：学术界结合敦煌写本考证，今本多在<strong>唐五代前后</strong>整理定型。</li><li class=\"\"><strong>为什么值得读</strong>：它是阳宅文献的源头，阶段三我们会专门精读它那句名言——“宅以形势为身体，以泉水为血脉，以土地为皮肉”。</li><li class=\"\"><strong>看清“托名”的规律</strong>：内容有历史价值 ≠ 署名作者真实。</li></ul>\n<hr>\n<h2 id=\"sec-6-二-葬书-旧题晋-郭璞\">二、《葬书》（旧题晋·郭璞）</h2>\n<h3 id=\"sec-7-1-提要精要-原文节选\">1. 提要精要（原文节选）</h3>\n<blockquote><p>「《葬书》一卷，旧本题晋郭璞撰。考《晋书》本传不载其名，《隋书·经籍志》亦不著录，至《宋史·艺文志》始有郭璞《葬书》一卷。……元吴澄、明郑谧皆尝删定。……然相墓之书，要以此本为最古，言风水者皆宗之。」</p></blockquote>\n<h3 id=\"sec-8-2-白话今译\">2. 白话今译</h3>\n<p>《葬书》一卷，旧本题为东晋郭璞所著。但查考《晋书》郭璞本传没有记载这本书，《隋书·经籍志》也没有收录，直到《宋史·艺文志》才首次见到郭璞《葬书》一卷……元代吴澄、明代郑谧都曾对它做过删削整理……尽管如此，在现存相墓（阴宅）文献里，总归以这本书最为古老，后世所有谈论风水的人都奉它为宗祖。</p>\n<h3 id=\"sec-9-3-核心考辨对比表\">3. 核心考辨对比表</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">史料证据</th><th style=\"text-align:center\">是否著录《葬书》</th><th style=\"text-align:left\">学术结论</th></tr></thead><tbody><tr><td style=\"text-align:left\">《晋书·郭璞传》</td><td style=\"text-align:center\">未记载</td><td style=\"text-align:left\">郭璞精于卜筮赋学，但无撰《葬书》之确证</td></tr><tr><td style=\"text-align:left\">《隋书·经籍志》</td><td style=\"text-align:center\">未著录</td><td style=\"text-align:left\">隋代官藏书目尚无此书名</td></tr><tr><td style=\"text-align:left\">《宋史·艺文志》</td><td style=\"text-align:center\">始见著录</td><td style=\"text-align:left\">多数学者认为成书定型于<strong>唐宋之际</strong></td></tr><tr><td style=\"text-align:left\">元·吴澄 / 明·郑谧删定本</td><td style=\"text-align:center\">传世权威本</td><td style=\"text-align:left\">剔除了部分后世杂芜附益，文字最为精炼雅正</td></tr></tbody></table></div>\n<blockquote><p><strong>阅读提醒</strong>：读下一讲《葬书》时，不要把它当成东晋神秘异人的天书，而要把它看作<strong>唐宋以前中国人长期观察山水、土质与气候后总结出的一部空间选址总论</strong>。</p></blockquote>\n<hr>\n<h2 id=\"sec-10-三-撼龙经-疑龙经-旧题唐-杨筠松\">三、《撼龙经》《疑龙经》（旧题唐·杨筠松）</h2>\n<h3 id=\"sec-11-1-提要精要-原文节选\">1. 提要精要（原文节选）</h3>\n<blockquote><p>「《撼龙经》一卷、《疑龙经》一卷，旧本题唐杨筠松撰。……筠松精于相地，为江西派之祖。是二书专论形势，以寻龙、审脉、辨九星为主，文词简古，实堪舆家形势派之正宗。」</p></blockquote>\n<h3 id=\"sec-12-2-白话今译\">2. 白话今译</h3>\n<p>《撼龙经》一卷、《疑龙经》一卷，旧本题为唐代杨筠松所著……杨筠松精通相地术，被尊为江西派（形势派）的鼻祖。这两部书专门论述山川形势，以寻访山脉（龙）、审察脉络起伏、辨识九星形态为核心，文词简练古雅，实在是堪舆形势派的正宗典籍。</p>\n<h3 id=\"sec-13-3-历史地位\">3. 历史地位</h3>\n<ul><li class=\"\">传统堪舆两大阵营中，<strong>江西派（形势/峦头派）</strong>的理论高峰就在这二经。</li><li class=\"\">学到阶段二第 5 讲时，我们会对照你阶段一学过的「<strong>五星峰</strong>」，看看古人如何把连绵山脉描绘成活生生的“龙”。</li></ul>\n<hr>\n<h2 id=\"sec-14-四-发微论-宋-蔡元定\">四、《发微论》（宋·蔡元定）</h2>\n<h3 id=\"sec-15-1-提要精要-原文节选\">1. 提要精要（原文节选）</h3>\n<blockquote><p>「《发微论》一卷，宋蔡元定撰。元定字季通，学者称西山先生，朱熹之高弟挚友也。……其书凡十六篇，以刚柔、动静、聚散、向背为论，粹然一出于正理，一扫俗师荒诞之说。」</p></blockquote>\n<h3 id=\"sec-16-2-白话今译\">2. 白话今译</h3>\n<p>《发微论》一卷，由宋代蔡元定撰写。蔡元定字季通，世称西山先生，是理学大家朱熹最器重的挚友与学术伙伴……全书共十六篇，围绕刚柔、动静、聚散、向背等概念展开论述，纯正平和、完全出于儒家理性与自然常理，一举扫除了江湖术士荒诞怪异的说辞。</p>\n<h3 id=\"sec-17-3-为什么-发微论-最适合现代人建立理性框架\">3. 为什么《发微论》最适合现代人建立理性框架？</h3>\n<ul><li class=\"\"><strong>作者信得过</strong>：非江湖托名，而是正史有传的宋代大学者（真书无疑）。</li><li class=\"\"><strong>文风极干净</strong>：几乎没有星宿降祸、鬼神恐吓，通篇像一部讨论“环境力学与空间美学”的哲学小论文。</li></ul>\n<hr>\n<h2 id=\"sec-18-五-本讲提炼-四大辨伪心法\">五、本讲提炼：四大辨伪心法</h2>\n<ol><li class=\"\"><strong>先查书目，再谈作者</strong>：遇到“汉晋唐名家著”，先看本传与《隋志》《唐志》《宋志》有无著录。</li><li class=\"\"><strong>重“史料时间”，轻“传说包装”</strong>：识别托名不等于全盘否定，托名书往往浓缩了某段历史时期的集体实务经验。</li><li class=\"\"><strong>重“雅正总论”，慎“江湖秘诀”</strong>：入门先读《葬书》《发微论》立住大局理性，再读明清繁琐术数手册才不会被带偏。</li><li class=\"\"><strong>分清“原典”与“删注”</strong>：比如《葬书》通行本经过元明学者删定，学习时要留意古人不同时代的整理痕迹。</li></ol>\n<hr>\n<h2 id=\"sec-19-六-课后微思考\">六、课后微思考</h2>\n<ol><li class=\"\">《四库全书总目提要》通过哪三条书目证据，说明旧题晋代郭璞的《葬书》并非东晋原样真书？</li><li class=\"\">为什么说宋代蔡元定《发微论》在所有传统堪舆古籍中“作者最可靠、江湖气最少”？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">《晋书·郭璞传》未记载此书名，《隋书·经籍志》亦未著录，直到《宋史·艺文志》才首次见到郭璞《葬书》一卷；同时传世本还经过元代吴澄、明代郑谧等删定。</li><li class=\"\">蔡元定是正史有传、与朱熹齐名的宋代理学学者，真书无疑；全书十六篇用刚柔、动静、聚散、向背等自然哲学与空间常理论证相地，摒弃了江湖术士的荒诞附会。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-20-下一讲\">下一讲</h2>\n<p>进入核心总纲：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-02\">02-葬书核心全文六维精读</button>——逐段拆解“风水”一词的经典来源、五土、势与形、青龙白虎朱雀玄武四象，以及五不葬禁区。</p>"
+    },
+    {
+      "id": "02-02",
+      "stageId": "stage-2",
+      "relPath": "02-原典总纲与形势派/02-葬书核心全文六维精读.md",
+      "title": "02 · 《葬书》核心全文六维精读",
+      "shortTitle": "葬书六维精读",
+      "category": "阶段二",
+      "readMinutes": 12,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-第一段-总纲-乘生气-与-风水-正名",
+          "level": 2,
+          "text": "第一段 · 总纲：“乘生气”与“风水”正名"
+        },
+        {
+          "id": "sec-3-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-4-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-5-3-核心术语卡片",
+          "level": 3,
+          "text": "3. 核心术语卡片"
+        },
+        {
+          "id": "sec-6-4-历代注家观点对比",
+          "level": 3,
+          "text": "4. 历代注家观点对比"
+        },
+        {
+          "id": "sec-7-5-现代跨学科转译与去魅",
+          "level": 3,
+          "text": "5. 现代跨学科转译与去魅"
+        },
+        {
+          "id": "sec-8-第二段-五土-土质与地下水环境",
+          "level": 2,
+          "text": "第二段 · 五土：土质与地下水环境"
+        },
+        {
+          "id": "sec-9-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-10-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-11-3-核心术语卡片",
+          "level": 3,
+          "text": "3. 核心术语卡片"
+        },
+        {
+          "id": "sec-12-4-现代工程地质与生态转译",
+          "level": 3,
+          "text": "4. 现代工程地质与生态转译"
+        },
+        {
+          "id": "sec-13-第三段-势与形-宏观与微观尺度",
+          "level": 2,
+          "text": "第三段 · 势与形：宏观与微观尺度"
+        },
+        {
+          "id": "sec-14-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-15-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-16-3-核心术语卡片",
+          "level": 3,
+          "text": "3. 核心术语卡片"
+        },
+        {
+          "id": "sec-17-4-现代城市与建筑视角转译",
+          "level": 3,
+          "text": "4. 现代城市与建筑视角转译"
+        },
+        {
+          "id": "sec-18-第四段-四势-四象-经典的-太师椅-空间模型",
+          "level": 2,
+          "text": "第四段 · 四势（四象）：经典的“太师椅”空间模型"
+        },
+        {
+          "id": "sec-19-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-20-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-21-3-四象空间示意图-面向前方视角",
+          "level": 3,
+          "text": "3. 四象空间示意图（面向前方视角）"
+        },
+        {
+          "id": "sec-22-4-历代注家观点与-左青龙右白虎-方位提醒",
+          "level": 3,
+          "text": "4. 历代注家观点与“左青龙右白虎”方位提醒"
+        },
+        {
+          "id": "sec-23-5-现代微气候与环境心理学转译",
+          "level": 3,
+          "text": "5. 现代微气候与环境心理学转译"
+        },
+        {
+          "id": "sec-24-第五段-五不葬-古代地理避险负面清单",
+          "level": 2,
+          "text": "第五段 · 五不葬：古代地理避险负面清单"
+        },
+        {
+          "id": "sec-25-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-26-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-27-3-五不葬-现代生态与工程地质禁区对照表",
+          "level": 3,
+          "text": "3. 五不葬 → 现代生态与工程地质禁区对照表"
+        },
+        {
+          "id": "sec-28-六-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "六、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-29-下一步",
+          "level": 2,
+          "text": "下一步"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-02-葬书-核心全文六维精读\">02 · 《葬书》核心全文六维精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段二 · 原典总纲与形势派（第 2 讲）</li><li class=\"\"><strong>原典出处</strong>：《葬书》（旧题晋·郭璞，实为唐宋间整理定型；参元·吴澄、明·郑谧删定本）</li><li class=\"\"><strong>适用语境</strong>：本为阴宅（相墓）总纲，但其核心“藏风得水、乘生气、势形围合、避险土质”奠定了中国一切传统环境选址（含都城、村落、民居）的共同哲学底座。</li></ul>\n<blockquote><p><strong>精读指南</strong>：《葬书》全文虽仅两千余字，却句句都是后世流派引用的母本。本讲精选最核心的<strong>五大经典原段</strong>，严格按「六维文献精读法」逐段拆解。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-第一段-总纲-乘生气-与-风水-正名\">第一段 · 总纲：“乘生气”与“风水”正名</h2>\n<h3 id=\"sec-3-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「葬者，乘生气也。……五气行乎地中，发而生乎万物。人受体于父母，本骸得气，遗体受荫。……气乘风则散，界水则止。古人聚之使不散，行之使有止，故谓之风水。风水之法，得水为上，藏风次之。」</p></blockquote>\n<h3 id=\"sec-4-2-白话今译\">2. 白话今译</h3>\n<p>安葬的根本法则，在于顺乘大地的生气……五行之气在地中运行，生发出来滋养万物。人的身体承袭于父母，所以古人相信祖先骸骨安息在充满生气的土地中，后代子孙的身体也会感应受惠……但生气遇到强风吹拂就会吹散，遇到水流阻隔就会停聚。古人想办法把生气聚集起来不让它散失，让它流动运行到合适的地方停住，所以把这门学问叫作“风水”。风水的法则，以“得水（有水环聚界止）”为第一要务，以“藏风（有屏障挡风聚气）”为次要。</p>\n<h3 id=\"sec-5-3-核心术语卡片\">3. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>乘生气</strong>：“乘”是顺应、依托。“生气”并非现代狭义的氧气，而是中国古代气论哲学中孕育万物的温润生机与稳定微环境活力。</li><li class=\"\"><strong>界水</strong>：“界”即分界、止步。山脉延伸到水流边缘便停住不再前行，叫作“水界山止”。</li><li class=\"\"><strong>藏风得水</strong>：“风水”一词最权威的经典定义就出自本段——<strong>聚气不散（藏风）+ 止气有界（得水）</strong>。</li></ul>\n<h3 id=\"sec-6-4-历代注家观点对比\">4. 历代注家观点对比</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">视角/流派</th><th style=\"text-align:left\">如何解释本段？</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>形势派（峦头）</strong></td><td style=\"text-align:left\">落实为肉眼可见的<strong>地形围合</strong>：背后与两侧有山环抱挡风（藏风），前方有曲水环绕停蓄（得水）。</td></tr><tr><td style=\"text-align:left\"><strong>理气派（三合/玄空）</strong></td><td style=\"text-align:left\">进一步把“风”和“水”抽象为<strong>方位动静与气运衰旺</strong>——何方来水才算“真得水”，何方缺口才算“漏风”。</td></tr></tbody></table></div>\n<h3 id=\"sec-7-5-现代跨学科转译与去魅\">5. 现代跨学科转译与去魅</h3>\n<ul><li class=\"\"><strong>合理内核</strong>：高度契合<strong>微气候学与水文选址规律</strong>——“得水”保证取水便利、农业灌溉、空气湿度与天然排水界限；“藏风”在季风气候下尤为关键，能阻挡冬季西北冷风直吹，形成温暖稳定的局部小气候。</li><li class=\"\"><strong>理性剥离</strong>：段中“本骸得气，遗体受荫”属于汉唐儒家孝道文化与传统“天人感应”观念的产物（古人以此劝诫后人认真安葬先人、寄托福佑祈愿），不应将其理解为物理意义上的超自然能量传输。</li></ul>\n<hr>\n<h2 id=\"sec-8-第二段-五土-土质与地下水环境\">第二段 · 五土：土质与地下水环境</h2>\n<h3 id=\"sec-9-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「土者，气之母。有土斯有气。气者，水之母。有气斯有水。……故葬者以土为本，土欲细而坚，润而不泽，裁脂截玉，备具五色。……水泉砂砾，皆为凶宅。」</p></blockquote>\n<h3 id=\"sec-10-2-白话今译\">2. 白话今译</h3>\n<p>土地是生气的母亲，有好土地才有生气；生气是水的母亲，有生气才有适宜的水脉……所以选址必须以土质为根本：好的土壤应当细腻而坚实，湿润却不渗水淤涝，切开来像切开的膏脂、剖开的玉石般致密均匀，色泽丰润自然……而地下涌水（水泉）、碎石砂砾等松散渗漏之地，都是不宜选址的凶地。</p>\n<h3 id=\"sec-11-3-核心术语卡片\">3. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>土欲细而坚，润而不泽</strong>：“细”指颗粒细腻均匀；“坚”指承载力好、不易塌陷；“润”指有正常湿度含养草木；“不泽”指不是浸泡泥泞的沼泽湿地。</li><li class=\"\"><strong>五色土</strong>：古代土壤观察中对健康肥沃复合土层的形象描述（非真要集齐五种鲜艳颜料）。</li></ul>\n<h3 id=\"sec-12-4-现代工程地质与生态转译\">4. 现代工程地质与生态转译</h3>\n<ul><li class=\"\"><strong>对应地基工程</strong>：古人没有钻探机和土壤力学报告，只能靠挖开剖面手捏眼看。“细而坚”≈ 密实的黏质壤土/粉质黏土，<strong>地基承载力稳、不易沉降滑坡</strong>；“润而不泽”≈ <strong>地下水位适中、排水良好</strong>（避免腐朽积水或干裂风蚀）。</li><li class=\"\"><strong>“水泉砂砾为凶”</strong>：直白对应<strong>地下水渗涌带、流沙层、崩塌碎石堆</strong>——无论建房还是安葬，都极易发生渗水、塌方与地基不稳。</li></ul>\n<hr>\n<h2 id=\"sec-13-第三段-势与形-宏观与微观尺度\">第三段 · 势与形：宏观与微观尺度</h2>\n<h3 id=\"sec-14-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「千尺为势，百尺为形。势来形止，是为全气。……势如万马自天而下，其葬王者。……形止气蓄，化生万物，为上地也。」</p></blockquote>\n<h3 id=\"sec-15-2-白话今译\">2. 白话今译</h3>\n<p>从远大宏观尺度（千尺之外）看山的走向趋势，称为“势”；从近处微观尺度（百尺之内）看具体山丘与落点的轮廓形态，称为“形”。远方的山势奔腾而来，到了近处轮廓收束停稳，这才算是聚齐了完整生气……远势如万马自天而降般宏伟磅礴，那是帝王都城级别的格局……宏观来势停聚、微观蓄积生机，能孕育万物的，就是上等好地。</p>\n<h3 id=\"sec-16-3-核心术语卡片\">3. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>势</strong>：宏观尺度（远观），相当于现代地理中的<strong>区域地形格局与山脉大走向</strong>。</li><li class=\"\"><strong>形</strong>：微观尺度（近察），相当于现代建筑中的<strong>基地微地形与局地小气候轮廓</strong>。</li><li class=\"\"><strong>势来形止</strong>：来势浩荡而不僵硬，到了落点处又能平缓停蓄下来，<strong>有来有止、动静平衡</strong>。</li></ul>\n<h3 id=\"sec-17-4-现代城市与建筑视角转译\">4. 现代城市与建筑视角转译</h3>\n<ul><li class=\"\"><strong>读懂尺度感</strong>：这正是现代规划常说的“<strong>宏观选区位，微观选地块</strong>”。</li><li class=\"sub-li\">例如古代北京城：远有燕山、太行山环抱华北平原西北隅（<strong>千尺之势</strong>），近有景山作镇、玉泉水系与三海环聚（<strong>百尺之形</strong>）。</li><li class=\"sub-li\">哪怕现代买房也可以类比：先看城市板块、河网、高架主干道与大公园格局（势），再看楼栋位置、采光面、中庭围合与户型动线（形）。</li></ul>\n<hr>\n<h2 id=\"sec-18-第四段-四势-四象-经典的-太师椅-空间模型\">第四段 · 四势（四象）：经典的“太师椅”空间模型</h2>\n<h3 id=\"sec-19-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「夫葬以左为青龙，右为白虎，前为朱雀，后为玄武。玄武垂头，朱雀翔舞，青龙蜿蜒，白虎驯頫。形势反此，法当破死。」</p></blockquote>\n<h3 id=\"sec-20-2-白话今译\">2. 白话今译</h3>\n<p>选址以自身面朝前方为基准：左边是青龙，右边是白虎，前面是朱雀，后面是玄武。理想状态是：背后的玄武山峦低头俯顺而来（不陡峭逼压），前方的朱雀开阔灵动如飞鸟舒展（视野明朗有收束），左侧的青龙山蜿蜒环抱，右侧的白虎山温顺俯伏（不张扬刺逼）。如果四周山势与此相反（比如背后无靠、左右反弓外逃、前方堵死），按法则就是破败之地。</p>\n<h3 id=\"sec-21-3-四象空间示意图-面向前方视角\">3. 四象空间示意图（面向前方视角）</h3>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">             [ 后方：玄武（垂头）]  ← 靠山挡北风，稳重不逼压\n                      │\n [ 左：青龙（蜿蜒）] ──( 穴/宅 )── [ 右：白虎（驯頫）]  ← 左右环抱围合\n                      │\n             [ 前方：朱雀（翔舞）]  ← 明堂开阔，临水向阳</code></pre></div>\n<h3 id=\"sec-22-4-历代注家观点与-左青龙右白虎-方位提醒\">4. 历代注家观点与“左青龙右白虎”方位提醒</h3>\n<ul><li class=\"\"><strong>切记基准视角</strong>：这里的“左、右、前、后”一律是你<strong>背靠靠山、面朝前方（正南）站立时</strong>的身体左右手！因此若坐北朝南：</li><li class=\"sub-li\">玄武（后）= 北</li><li class=\"sub-li\">朱雀（前）= 南</li><li class=\"sub-li\">青龙（左）= 东</li><li class=\"sub-li\">白虎（右）= 西</li><li class=\"\"><strong>“驯頫”读音小抄</strong>：<strong>頫</strong> 同“俯”，读 <strong>fǔ</strong>，意思是温顺低头俯伏。</li><li class=\"\"><strong>形势派 vs 后世附会</strong>：《葬书》本义只强调<strong>四面有情围合、高低起伏协调</strong>；后世民间演变成“青龙必须比白虎高、白虎动土必遭血光”等过度僵化的禁忌，甚至把室内沙发左右也强行套用，就属于过度解读了。</li></ul>\n<h3 id=\"sec-23-5-现代微气候与环境心理学转译\">5. 现代微气候与环境心理学转译</h3>\n<ul><li class=\"\"><strong>背靠玄武（挡风靠山）</strong>：阻挡冬季西北寒风 + 心理学“背后有靠的安全感（庇护—展望理论 Prospect-Refuge Theory）”。</li><li class=\"\"><strong>左右龙虎（侧翼围合）</strong>：减少东西侧风切变与视觉干扰，形成半封闭稳定微气候。</li><li class=\"\"><strong>前有朱雀（明堂开阔）</strong>：确保充足的<strong>南向日照</strong>、开阔视野与顺畅排水通道（古称“太师椅”模型）。</li></ul>\n<hr>\n<h2 id=\"sec-24-第五段-五不葬-古代地理避险负面清单\">第五段 · 五不葬：古代地理避险负面清单</h2>\n<h3 id=\"sec-25-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「经曰：童山、断山、石山、过山、独山，五不可葬也。」（后世注疏常释：山不生草木曰童，脉断不开曰断，全是顽石曰石，匆匆直过无停止曰过，孤峰无依无辅曰独。）</p></blockquote>\n<h3 id=\"sec-26-2-白话今译\">2. 白话今译</h3>\n<p>古经说：有五种山不可选作墓葬或定居之地——童山、断山、石山、过山、独山。</p>\n<h3 id=\"sec-27-3-五不葬-现代生态与工程地质禁区对照表\">3. 五不葬 → 现代生态与工程地质禁区对照表</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">五不葬</th><th style=\"text-align:left\">古代直观特征</th><th style=\"text-align:left\">现代地质 / 生态 / 微气候风险</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>童山</strong></td><td style=\"text-align:left\">光秃秃不长草木的山</td><td style=\"text-align:left\">水土流失严重、土壤贫瘠酸碱失衡、易发泥石流或风沙侵蚀</td></tr><tr><td style=\"text-align:left\"><strong>断山</strong></td><td style=\"text-align:left\">山脊突然断开或被人工挖断</td><td style=\"text-align:left\">地质断层错动带、滑坡崩塌区，或水脉地下径流被切断</td></tr><tr><td style=\"text-align:left\"><strong>石山</strong></td><td style=\"text-align:left\">满山裸露坚硬顽石、无覆土</td><td style=\"text-align:left\">缺乏土壤蓄水调节能力，昼夜温差大、雨水径流急、难绿化难施工</td></tr><tr><td style=\"text-align:left\"><strong>过山</strong></td><td style=\"text-align:left\">山势陡直匆匆掠过、没有缓坡平台</td><td style=\"text-align:left\">地形坡度过大、毫无平坦蓄水与稳定承重面，雨水直冲无法停蓄</td></tr><tr><td style=\"text-align:left\"><strong>独山</strong></td><td style=\"text-align:left\">荒野孤零零一座小山、无群山辅弼</td><td style=\"text-align:left\">四面受风毫无遮挡、雷击风险高、极端天气脆弱、交通防卫均不利</td></tr></tbody></table></div>\n<blockquote><p><strong>一句话恍然大悟</strong>：古人没有“生态评估”和“地质灾害排查表”，这五个词其实就是古代最凝练的<strong>五条土地安全负面清单</strong>！</p></blockquote>\n<hr>\n<h2 id=\"sec-28-六-课后微思考-含折叠参考答案\">六、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">在《葬书》总纲中，“得水”与“藏风”哪个排在第一、哪个排在第二？</li><li class=\"\">如果一座民居“坐北朝南”，你站在屋门内<strong>面朝正南大门外</strong>站立，青龙、白虎、朱雀、玄武分别对应东西南北哪个方位？</li><li class=\"\">以下哪种地形风险<strong>最接近</strong>五不葬里的「童山」？</li><li class=\"sub-li\">A. 孤立无援、四面受风的小丘　B. 光秃秃不生草木、水土流失严重的荒山　C. 全是裸露顽石、无覆土的石壁</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>得水为上，藏风次之</strong>（得水排第一，藏风排第二）。</li><li class=\"\">背北面南站立时：后方<strong>玄武 = 北</strong>，前方<strong>朱雀 = 南</strong>，左手<strong>青龙 = 东</strong>，右手<strong>白虎 = 西</strong>。</li><li class=\"\"><strong>B</strong>（A 为独山，C 为石山，B 为童山）。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-29-下一步\">下一步</h2>\n<p>读完这两讲后，可以立刻去「<strong>巩固</strong>」Tab 刷本阶段新增的 <strong>8 道精选题</strong> 和 <strong>10 张新术语闪卡</strong>！<br>准备好随时告诉我，我们继续阶段二第 3 讲：<strong>宋·蔡元定《发微论》精读</strong>（用理学家的眼睛看刚柔、动静、聚散、向背）。</p>"
+    },
+    {
       "id": "02-readme",
       "stageId": "stage-2",
       "relPath": "02-原典总纲与形势派/README.md",
@@ -363,7 +624,7 @@
           "text": "返回导航"
         }
       ],
-      "html": "<h1 id=\"sec-1-阶段二-原典总纲与形势派-再-1\">阶段二：原典总纲与形势派（再 1）</h1>\n<blockquote><p>本阶段目标：用「六维文献精读法」精读堪舆史上最雅正、最具空间直觉的核心原典，彻底掌握<strong>龙、穴、砂、水、向</strong>五字诀，建立立体山水格局的观察眼光。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>《四库全书总目提要·术数类》堪舆部分选读</strong> <em>(待生成)</em></li><li class=\"sub-li\">目的：借清代顶级目录学家的法眼，先看清《宅经》《葬书》《撼龙经》《发微论》等的真伪与历史地位。</li><li class=\"\"><strong>《葬书》全文六维精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：“气乘风则散，界水则止”“藏风得水”“乘生气”“五土”“势与形”。</li><li class=\"\"><strong>《发微论》精读（宋·蔡元定）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：刚柔、动静、聚散、向背、雌雄、强弱、顺逆、生死等理学哲学范畴。</li><li class=\"\"><strong>《雪心赋》精选精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：寻龙、察砂、观水、点穴的骈文实务要诀。</li><li class=\"\"><strong>《撼龙经》《疑龙经》精选导读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：龙脉起祖、剥换、过峡、开帐与九星形态辨识。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-01\">回看阶段一：前置工具箱</button></li></ul>"
+      "html": "<h1 id=\"sec-1-阶段二-原典总纲与形势派-再-1\">阶段二：原典总纲与形势派（再 1）</h1>\n<blockquote><p>本阶段目标：用「六维文献精读法」精读堪舆史上最雅正、最具空间直觉的核心原典，彻底掌握<strong>龙、穴、砂、水、向</strong>五字诀，建立立体山水格局的观察眼光。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-01\">01 · 《四库全书总目提要·术数类》堪舆选读</button></strong> <em>(已就绪)</em></li><li class=\"sub-li\">目的：借清代顶级目录学家的法眼，先看清《宅经》《葬书》《撼龙经》《发微论》等的真伪与历史地位。</li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-02\">02 · 《葬书》核心全文六维精读</button></strong> <em>(已就绪)</em></li><li class=\"sub-li\">核心议题：“气乘风则散，界水则止”“得水为上，藏风次之”“五土”“势与形”“四势四象”“五不葬”。</li><li class=\"\"><strong>《发微论》精读（宋·蔡元定）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：刚柔、动静、聚散、向背、雌雄、强弱、顺逆、生死等理学哲学范畴。</li><li class=\"\"><strong>《雪心赋》精选精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：寻龙、察砂、观水、点穴的骈文实务要诀。</li><li class=\"\"><strong>《撼龙经》《疑龙经》精选导读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：龙脉起祖、剥换、过峡、开帐与九星形态辨识。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-01\">回看阶段一：前置工具箱</button></li></ul>"
     },
     {
       "id": "03-readme",
@@ -688,6 +949,86 @@
       "definition": "较地盘顺时针（右）偏 7.5° 的二十四山圈，用于“纳水”（测来去水口）。",
       "school": "三合派",
       "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-026",
+      "term": "藏风得水",
+      "pinyin": "cáng fēng dé shuǐ",
+      "definition": "“风水”一词源头：聚气不散（挡风围合）且遇水停聚（有水环界）。《葬书》云“得水为上，藏风次之”。",
+      "school": "通用总纲",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-027",
+      "term": "界水",
+      "pinyin": "jiè shuǐ",
+      "definition": "“界”即分界、止步。山脉延伸到水流边缘便停住不再前行，称“水界山止”。",
+      "school": "形势派 /《葬书》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-028",
+      "term": "乘生气",
+      "pinyin": "chéng shēng qì",
+      "definition": "顺应并依托大地温润生机与稳定微环境活力，是《葬书》确立的安葬与选址根本原则。",
+      "school": "通用总纲",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-029",
+      "term": "势与形",
+      "pinyin": "shì yǔ xíng",
+      "definition": "“千尺为势，百尺为形”：势指宏观区域山脉大走向，形指微观落点轮廓；“势来形止”为佳。",
+      "school": "形势派 /《葬书》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-030",
+      "term": "四象（四势）",
+      "pinyin": "sì xiàng",
+      "definition": "围绕穴/宅的四个围合方向：后玄武、前朱雀、左青龙、右白虎，构成北半球“太师椅”微气候格局。",
+      "school": "形势派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-031",
+      "term": "玄武",
+      "pinyin": "xuán wǔ",
+      "definition": "穴/宅背后的靠山，宜“垂头”（低头俯顺而来、挡风靠山而不陡峭逼压）。坐北朝南时居正北。",
+      "school": "形势派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-032",
+      "term": "朱雀",
+      "pinyin": "zhū què",
+      "definition": "穴/宅前方的朝向与明堂，宜“翔舞”（视野开阔灵动、向阳临水有收束）。坐北朝南时居正南。",
+      "school": "形势派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-033",
+      "term": "青龙",
+      "pinyin": "qīng lóng",
+      "definition": "背靠靠山面朝前方时左手边的护砂/山势，宜“蜿蜒”（柔顺环抱）。坐北朝南时居正东。",
+      "school": "形势派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-034",
+      "term": "白虎",
+      "pinyin": "bái hǔ",
+      "definition": "背靠靠山面朝前方时右手边的护砂/山势，宜“驯頫（fǔ）”（温顺俯伏）。坐北朝南时居正西。",
+      "school": "形势派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-035",
+      "term": "五不葬",
+      "pinyin": "wǔ bù zàng",
+      "definition": "《葬书》五条地理避险负面清单：童山（无草木）、断山（脉断/断层）、石山（顽石无土）、过山（陡直无停）、独山（孤峰受风）。",
+      "school": "形势派 / 避险清单",
+      "module": "模块二：原典总纲与形势派"
     }
   ],
   "quizzes": [
@@ -960,6 +1301,126 @@
       ],
       "answerIndex": 1,
       "explanation": "磁北极与真北极存在随年代、地域变化的磁偏角（北宋沈括已明确记载）。唐宋等不同时期的堪舆师各自保留了当时的基准盘面，后世并列收入同一罗盘并赋予不同分工。"
+    },
+    {
+      "id": "q-04-01",
+      "stage": "02",
+      "lessonId": "02-01",
+      "topic": "《葬书》时代辨伪",
+      "question": "《四库全书总目提要》指出旧题东晋郭璞的《葬书》并非东晋原书，最早是在哪一部正史书目中才首次见到著录？",
+      "options": [
+        "《晋书·郭璞传》",
+        "《隋书·经籍志》",
+        "《宋史·艺文志》",
+        "《汉书·艺文志》"
+      ],
+      "answerIndex": 2,
+      "explanation": "《晋书·郭璞传》不载，《隋书·经籍志》亦未著录，直到《宋史·艺文志》才始见郭璞《葬书》一卷，学界多认为其成书定型于唐宋之际。"
+    },
+    {
+      "id": "q-04-02",
+      "stage": "02",
+      "lessonId": "02-01",
+      "topic": "《发微论》与作者",
+      "question": "《四库提要》高度称赞哪一部堪舆典籍“粹然一出于正理，一扫俗师荒诞之说”？",
+      "options": [
+        "《黄帝宅经》",
+        "《发微论》（宋·蔡元定）",
+        "《玉髓真经》",
+        "《管氏地理指蒙》"
+      ],
+      "answerIndex": 1,
+      "explanation": "宋代蔡元定是朱熹挚友，其《发微论》十六篇以刚柔、动静、聚散、向背等理性范畴谈地理，是现存真书中最少江湖气的经典。"
+    },
+    {
+      "id": "q-04-03",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "风水总纲定义",
+      "question": "《葬书》开篇定义“风水之法”时，明确指出哪一项为上、哪一项次之？",
+      "options": [
+        "藏风为上，得水次之",
+        "得水为上，藏风次之",
+        "立向为上，消砂次之",
+        "观星为上，相土次之"
+      ],
+      "answerIndex": 1,
+      "explanation": "原文为：“气乘风则散，界水则止。古人聚之使不散，行之使有止，故谓之风水。风水之法，得水为上，藏风次之。”"
+    },
+    {
+      "id": "q-04-04",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "五土与土质",
+      "question": "《葬书》提出“土欲细而坚，润而不泽”，其中的“润而不泽”指的是什么土质状态？",
+      "options": [
+        "完全干燥板结、毫无水分",
+        "地下不断涌出泉水的沼泽地",
+        "适度湿润能养草木，但不泥泞积水淤涝",
+        "铺满碎石砂砾、透水极快"
+      ],
+      "answerIndex": 2,
+      "explanation": "“细而坚”代表土质致密承载力强；“润而不泽”代表湿度适中、排水良好；若地下涌水（水泉）或砂砾松散，则被视为凶地。"
+    },
+    {
+      "id": "q-04-05",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "势与形",
+      "question": "《葬书》说“千尺为势，百尺为形。势来形止，是为全气。”这里的“势”与“形”分别指什么尺度？",
+      "options": [
+        "势是建筑高度，形是窗户大小",
+        "势是宏观远景山脉走向，形是微观近处落点轮廓",
+        "势是罗盘方位，形是室内家具摆放",
+        "势是夏季风向，形是冬季气温"
+      ],
+      "answerIndex": 1,
+      "explanation": "“千尺为势”对应宏观区域地形大格局，“百尺为形”对应基地近处微地形围合；远势来而近形止蓄，才是动静平衡的上地。"
+    },
+    {
+      "id": "q-04-06",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "四象方位",
+      "question": "如果一座建筑“坐北朝南”，你站在屋门内面朝正南大门外，左手边与右手边的护砂分别称作什么？",
+      "options": [
+        "左青龙（东），右白虎（西）",
+        "左白虎（东），右青龙（西）",
+        "左玄武（东），右朱雀（西）",
+        "左朱雀（东），右玄武（西）"
+      ],
+      "answerIndex": 0,
+      "explanation": "《葬书》规定：“左为青龙，右为白虎，前为朱雀，后为玄武”。坐北朝南站立面向正南时，左东为青龙，右西为白虎，前南为朱雀，后北为玄武。"
+    },
+    {
+      "id": "q-04-07",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "四象形态口诀",
+      "question": "以下哪一项准确对应《葬书》对“四势（四象）”理想形态的描述？",
+      "options": [
+        "玄武翔舞，朱雀垂头，青龙驯頫，白虎蜿蜒",
+        "玄武垂头，朱雀翔舞，青龙蜿蜒，白虎驯頫",
+        "玄武峭拔，朱雀闭塞，青龙直去，白虎昂首",
+        "四面平坦完全无山无水最佳"
+      ],
+      "answerIndex": 1,
+      "explanation": "原文：“玄武垂头，朱雀翔舞，青龙蜿蜒，白虎驯頫。”其中“頫”同“俯”，读 fǔ，意指温顺俯伏。"
+    },
+    {
+      "id": "q-04-08",
+      "stage": "02",
+      "lessonId": "02-02",
+      "topic": "五不葬避险清单",
+      "question": "《葬书》“五不葬（童山、断山、石山、过山、独山）”中，哪一种对应“光秃秃不长草木、水土流失严重”的荒山？",
+      "options": [
+        "独山",
+        "断山",
+        "童山",
+        "过山"
+      ],
+      "answerIndex": 2,
+      "explanation": "五不葬释义：童山（无草木）、断山（脉断或断层）、石山（顽石无覆土）、过山（陡直无停蓄平台）、独山（孤峰四面受风）。"
     }
   ],
   "referenceTools": {

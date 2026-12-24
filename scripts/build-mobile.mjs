@@ -37,7 +37,7 @@ const STAGES = [
     code: '02',
     title: '原典总纲与形势派（再 1）',
     subtitle: '《四库提要》《葬书》《发微论》《雪心赋》',
-    status: 'planned'
+    status: 'ready'
   },
   {
     id: 'stage-3',
@@ -101,6 +101,26 @@ const DOC_MANIFEST = [
     shortTitle: '二十四山与罗盘',
     category: '阶段一',
     readMinutes: 10,
+    isLesson: true
+  },
+  {
+    id: '02-01',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/01-四库全书总目提要选读.md',
+    title: '01 · 《四库全书总目提要》堪舆选读',
+    shortTitle: '四库提要选读',
+    category: '阶段二',
+    readMinutes: 7,
+    isLesson: true
+  },
+  {
+    id: '02-02',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/02-葬书核心全文六维精读.md',
+    title: '02 · 《葬书》核心全文六维精读',
+    shortTitle: '葬书六维精读',
+    category: '阶段二',
+    readMinutes: 12,
     isLesson: true
   },
   {
@@ -694,7 +714,7 @@ function build() {
     meta: {
       appName: '堪舆精读',
       subtitle: '中国风水学文献精读与随身巩固',
-      version: '1.1.0',
+      version: '1.2.0',
       builtAt: new Date().toISOString(),
       docCount: docs.length,
       lessonCount: docs.filter((d) => d.isLesson).length,
