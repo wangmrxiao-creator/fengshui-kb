@@ -2,12 +2,12 @@
   "meta": {
     "appName": "堪舆精读",
     "subtitle": "中国风水学文献精读与随身巩固",
-    "version": "1.3.0",
-    "builtAt": "2026-12-24T07:22:08.667Z",
-    "docCount": 12,
-    "lessonCount": 7,
-    "glossaryCount": 42,
-    "quizCount": 32,
+    "version": "2.0.0",
+    "builtAt": "2026-12-24T07:30:08.841Z",
+    "docCount": 22,
+    "lessonCount": 17,
+    "glossaryCount": 64,
+    "quizCount": 66,
     "toolsVersion": "1.0.0"
   },
   "stages": [
@@ -37,21 +37,21 @@
       "code": "03",
       "title": "阳宅文献专题（再 3）",
       "subtitle": "《黄帝宅经》《阳宅三要》《八宅明镜》《阳宅十书》",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "stage-4",
       "code": "04",
       "title": "理气体系对比",
       "subtitle": "三合派 vs 三元玄空派",
-      "status": "planned"
+      "status": "ready"
     },
     {
       "id": "stage-5",
       "code": "05",
       "title": "跨学科与实景案例",
       "subtitle": "古村落 · 古都选址 · 现代住宅",
-      "status": "planned"
+      "status": "ready"
     }
   ],
   "docs": [
@@ -732,6 +732,107 @@
       "html": "<h1 id=\"sec-1-03-宋-蔡元定-发微论-精读\">03 · 宋·蔡元定《发微论》精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段二 · 原典总纲与形势派（第 3 讲）</li><li class=\"\"><strong>原典出处</strong>：宋·蔡元定《发微论》一卷（《四库全书·子部·术数类》收录）</li><li class=\"\"><strong>适用语境</strong>：通用地理哲学总论（阴宅、阳宅、村落与城市规划皆可贯通）</li></ul>\n<blockquote><p><strong>阅读前定调</strong>：《葬书》像一部气势磅礴的总纲宣言，而蔡元定的《发微论》更像一部冷静克制的<strong>环境哲学与空间美学方法论</strong>。它几乎不谈罗盘吉凶口诀，而是用十六组对偶哲学范畴，讲透“<strong>怎样判断一块地方舒不舒服、安不安全、合不合理</strong>”。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-版本与作者考辨\">一、版本与作者考辨</h2>\n<ul><li class=\"\"><strong>作者（真书无疑）</strong>：蔡元定（1135–1198），字季通，学者称<strong>西山先生</strong>，福建建阳人，宋代理学宗师朱熹最挚友与学术助手，通经史、律吕、天文、历算与地理。</li><li class=\"\"><strong>权威收录</strong>：收入官修《四库全书》，《四库总目提要》盛赞其“粹然一出于正理，一扫俗师荒诞之说”。</li><li class=\"\"><strong>文本体例</strong>：全书凡<strong>十六篇</strong>，按逻辑可分为四大板块（下表方便建立全局视野）：</li></ul>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">逻辑板块</th><th style=\"text-align:left\">对应篇目</th><th style=\"text-align:left\">核心追问</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>一、本体属性</strong></td><td style=\"text-align:left\"><strong>刚柔 · 动静 · 聚散 · 向背</strong></td><td style=\"text-align:left\">这块地的地形气质是硬是软、是散是聚、是朝向我还是背离我？</td></tr><tr><td style=\"text-align:left\"><strong>二、生机格局</strong></td><td style=\"text-align:left\">雌雄 · 强弱 · <strong>顺逆</strong> · 生死</td><td style=\"text-align:left\">山水配合有没有生命力？气势是一泄无余还是回环蓄势？</td></tr><tr><td style=\"text-align:left\"><strong>三、细部辨识</strong></td><td style=\"text-align:left\">微著 · <strong>分合</strong> · 浮沉 · 浅深</td><td style=\"text-align:left\">在具体微地形里，怎么找排水边界、落点高下与土层深浅？</td></tr><tr><td style=\"text-align:left\"><strong>四、人为与伦理</strong></td><td style=\"text-align:left\"><strong>饶减</strong> · 趋避 · <strong>裁成</strong> · <strong>感应</strong></td><td style=\"text-align:left\">天然地形不完美怎么办？风水与人的品德努力到底是什么关系？</td></tr></tbody></table></div>\n<p><em>(注：本讲以下各节以篇旨精析与历代通行核心论点为主；凡加引号且注明出处的文句为传世原文，其余为白话归纳释义。)</em></p>\n<hr>\n<h2 id=\"sec-3-二-精读一-刚柔-与-动静\">二、精读一 · 《刚柔》与《动静》</h2>\n<h3 id=\"sec-4-1-篇旨精要\">1. 篇旨精要</h3>\n<ul><li class=\"\"><strong>刚柔篇</strong>：世间万物与山川土石皆兼刚柔。山体过于峭拔陡峻、顽石狰狞者为<strong>过刚</strong>，易崩易折；过于平软低塌、涣散无骨者为<strong>过柔</strong>，无所依赖。理想地貌须<strong>刚柔相济</strong>——如刚强险峻之山到落点处化为温润平缓的坡地，刚中带柔、柔中有骨。</li><li class=\"\"><strong>动静篇</strong>：山体绵延起伏为动，至停驻平缓处为静；水流奔腾不息为动，至曲折回澜汇聚处为静。<strong>“动极复静，静极生动”</strong>——绝不是越安静越死寂越好，而是<strong>动静有节奏交替</strong>。</li></ul>\n<h3 id=\"sec-5-2-核心术语卡片\">2. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>刚柔相济</strong>：硬朗边界与柔和缓冲并存的平衡状态，反对两个极端（过刚易折、过柔无力）。</li></ul>\n<h3 id=\"sec-6-3-现代建筑与空间转译\">3. 现代建筑与空间转译</h3>\n<ul><li class=\"\"><strong>对应地形工程</strong>：坡度陡峭的硬岩山体（过刚）不适于建筑，松软沼泽淤泥（过柔）承载力不足；<strong>有山脊支撑、坡度适中（5%–15%）、土层密实的缓坡台地</strong>，正是“刚柔相济”。</li><li class=\"\"><strong>对应城市与室内设计</strong>：</li><li class=\"sub-li\">好的居住区既有清晰边界与主干道骨架（动/刚），又有静谧内庭院与绿地缓冲（静/柔）；</li><li class=\"sub-li\">现代住宅强调<strong>动静分区</strong>（客厅餐厅偏动，卧室书房偏静），其实与《动静篇》逻辑完全相通。</li></ul>\n<hr>\n<h2 id=\"sec-7-三-精读二-聚散-与-向背\">三、精读二 · 《聚散》与《向背》</h2>\n<h3 id=\"sec-8-1-篇旨精要\">1. 篇旨精要</h3>\n<ul><li class=\"\"><strong>聚散篇</strong>：山脉与水流如果四散外奔，微环境便留不住稳定生机；若能收敛合拢，则称为“聚”。<strong>大聚成大格局（如都城、重镇），小聚成小格局（如村落、宅院）</strong>——规模不同，原理相同。</li><li class=\"\"><strong>向背篇</strong>：堪舆判断空间关系最犀利的一把尺子就是<strong>“向背”</strong>——传统常概括为：<strong>“向我者有情，背我者无情。”</strong></li><li class=\"sub-li\"><strong>环抱有情</strong>：山脉或河流弯曲的<strong>内侧</strong>包裹着基地，像张开双臂揽护；</li><li class=\"sub-li\"><strong>反弓无情</strong>：山脉或河流弯曲的<strong>外侧</strong>（脊背）朝向基地，像拉满的弓背把基地往外顶推。</li></ul>\n<h3 id=\"sec-9-2-河湾与地形-有情-vs-无情-示意图\">2. 河湾与地形“有情 vs 无情”示意图</h3>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">   ╭──── 山/河弯曲弧线 ────╮\n   │                       │\n   │   ★ 基地在这里        │   ← 环抱内侧（凸岸）：有情，缓流淤积，安全宜居\n   │                       │\n\n   ╰──── 山/河弯曲弧线 ────╯\n         ★ 基地在这里          ← 反弓外侧（凹岸）：无情，水流直冲侵蚀，风险高</code></pre></div>\n<h3 id=\"sec-10-3-核心术语卡片\">3. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>向背</strong>：周边山水、道路、建筑相对于主体是朝向围合（向）还是背离冲射（背）。</li><li class=\"\"><strong>有情 / 无情</strong>：宋元以后形势派的高频审美词——“有情”指围合顺畅、协调护佑；“无情”指直冲、逼压或反弓背离。</li></ul>\n<h3 id=\"sec-11-4-现代水文与环境心理学转译\">4. 现代水文与环境心理学转译</h3>\n<ul><li class=\"\"><strong>河流力学铁律（极其硬核！）</strong>：</li><li class=\"sub-li\">在河流拐弯处，受离心力作用，<strong>凹岸（外侧/反弓）</strong>水流急、持续<strong>掏蚀掏空河岸</strong>，洪峰时最易决堤塌方；</li><li class=\"sub-li\"><strong>凸岸（内侧/环抱）</strong>水流缓、泥沙<strong>持续淤积</strong>，地基稳定、取水安全且土壤肥沃。古今绝大多数百年古镇（如周庄、凤凰部分河段）都优先落在凸岸或缓流内侧！</li><li class=\"\"><strong>城市道路类比</strong>：高架桥或急弯马路外侧（“反弓路”）同样面临<strong>车灯直射、噪声集中与车辆失控冲入</strong>的现实安全隐患，并非神秘“煞气”。</li></ul>\n<hr>\n<h2 id=\"sec-12-四-精读三-顺逆-与-分合\">四、精读三 · 《顺逆》与《分合》</h2>\n<h3 id=\"sec-13-1-篇旨精要\">1. 篇旨精要</h3>\n<ul><li class=\"\"><strong>顺逆篇</strong>：这里的“顺”有时指<strong>一泄无余</strong>——如果门前道路或山坡笔直往下倾斜毫无遮拦，雨水直冲、视野一览无余，气势容易散泄；而“逆”并非坏事，指<strong>有曲折回转、迎面承接与收束</strong>（如山涧曲折弯回，或前有小丘案山略作拦挡）。</li><li class=\"\"><strong>分合篇</strong>：山脉行进时常分出左右支脉护卫（<strong>分</strong>），到了落点前方两侧水流或小脉又重新交汇合拢（<strong>合</strong>）。“有分必有合”，既避免积水倒灌，又清晰勾勒出基地边界。</li></ul>\n<h3 id=\"sec-14-2-核心术语卡片\">2. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>顺逆</strong>：辨别水势与地形是直泄无阻（不利）还是曲折回转收蓄（有利）；阅读时务必注意《发微论》中的“逆收”多为褒义。</li><li class=\"\"><strong>分合</strong>：通过山脊分水与低谷汇水来界定有效落点区域的方法。</li></ul>\n<h3 id=\"sec-15-3-现代水文学转译\">3. 现代水文学转译</h3>\n<ul><li class=\"\"><strong>分水岭与汇水区</strong>：《分合篇》简直就是古代朴素的<strong>流域地形学</strong>——基地自身略高于两侧排水沟（背后与左右<strong>分水</strong>，避免暴雨淹泡），前方两侧溪水汇合口形成天然稳定平台（<strong>合水</strong>，便于取水与交通），这正是传统山村能百年不涝的关键。</li></ul>\n<hr>\n<h2 id=\"sec-16-五-精读四-饶减-与-裁成\">五、精读四 · 《饶减》与《裁成》</h2>\n<h3 id=\"sec-17-1-经典原句溯源\">1. 经典原句溯源</h3>\n<blockquote><p>《周易·泰卦·象传》：「天地交，泰。后以财（裁）成天地之道，辅相天地之宜，以左右民。」</p></blockquote>\n<h3 id=\"sec-18-2-篇旨精要\">2. 篇旨精要</h3>\n<ul><li class=\"\"><strong>饶减篇</strong>：“饶”是有余（太多太高），“减”是不足（太低太缺）。自然界几乎没有十全十美的地形——往往某处高了点、某处低了点、某边少了一道挡风屏。</li><li class=\"\"><strong>裁成篇</strong>：面对微瑕，不必悲观放弃，更不必迷信符咒；人可以通过<strong>适度、顺势的人工营造（裁成辅相）</strong>去补足短板——高处略作削平，低洼适度填实，迎风口种树建林，干燥缺水处凿池蓄水。</li></ul>\n<h3 id=\"sec-19-3-核心术语卡片\">3. 核心术语卡片</h3>\n<ul><li class=\"\"><strong>饶减</strong>：对自然地形“多出来”与“缺一块”的平衡修补思想。</li><li class=\"\"><strong>裁成辅相</strong>：顺应自然规律做克制的人工改造，而不是硬碰硬地炸山填河。</li></ul>\n<h3 id=\"sec-20-4-经典实证预告\">4. 经典实证预告</h3>\n<ul><li class=\"\">阶段五我们会重点拆解安徽<strong>宏村</strong>：古村背风向阳、原无穿村活水，先民顺地势开凿月沼、南湖与水圳，把全村连成消防、饮水、灌溉、降温一体化水网——这就是《饶减》《裁成》在现实中的巅峰范例。</li></ul>\n<hr>\n<h2 id=\"sec-21-六-精读五-感应-与宋代儒家纠偏\">六、精读五 · 《感应》与宋代儒家纠偏</h2>\n<h3 id=\"sec-22-1-篇旨精要\">1. 篇旨精要</h3>\n<ul><li class=\"\">作为朱熹挚友，蔡元定承认自然环境与人居存在某种和谐“同气相求”的心理与生态共鸣（<strong>感应</strong>）；</li><li class=\"\"><strong>但全书最重要的一记当头棒喝在于</strong>：他明确反对江湖术士把风水吹成“只要占一块宝地，作恶多端也能升官发财”的巫术。在宋代理学语境里，<strong>德行与自身努力是根本，环境只是助缘</strong>——好地方能养身心、护家人、聚正气，却绝不能替代修身与行事。</li></ul>\n<blockquote><p><strong>跨学科共鸣</strong>：这和现代<strong>环境心理学</strong>不谋而合——采光充足、通风顺畅、视野开阔、安静有安全感的空间，确实能改善睡眠、缓解焦虑、提升专注与家庭情绪质量；但它不是改变命运的魔法开关。</p></blockquote>\n<hr>\n<h2 id=\"sec-23-七-课后微思考-含折叠参考答案\">七、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">按《向背篇》与现代水文学原理，为什么村落与住宅通常应避开<strong>河流拐弯的外侧（凹岸/反弓）</strong>而优先选在<strong>内侧（凸岸/环抱）</strong>？</li><li class=\"\">某块天然山地北风口略有缺口，按蔡元定《饶减》《裁成》的思想，最合理的做法是什么？</li><li class=\"\">在《感应篇》里，蔡元定如何划清“理性环境观”与“唯风水宿命论”的界限？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">河流拐弯处受离心力影响，<strong>凹岸（外侧/反弓）</strong>水流急、持续侵蚀淘空河岸，汛期易塌方决堤；<strong>凸岸（内侧/环抱）</strong>水流缓、泥沙淤积，地基稳定且取水安全（道路急弯外侧同理，存在车灯直射、噪声与冲撞风险）。</li><li class=\"\">不必放弃或依赖符咒，而是顺势做适度人工修补（裁成辅相）——例如在西北缺口种植防护林带、设置矮墙或附属建筑挡风。</li><li class=\"\">他认为舒适和谐的环境只是良好身心状态与生活秩序的助缘，而<strong>个人德行与努力才是根本</strong>，反对“找块好地就能不劳而获”的江湖宿命论。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-24-下一步\">下一步</h2>\n<p>读完本讲，可以立刻去「<strong>巩固</strong>」Tab 刷本讲新增的 <strong>6 道精选题</strong> 与 <strong>7 张新术语闪卡</strong>（总题库已达 <strong>32 题</strong>、词典 <strong>42 条</strong>）！<br>准备好随时告诉我，我们继续阶段二第 4 讲：<strong>《雪心赋》核心选段精读</strong>（骈文体寻龙察砂观水点穴实战歌诀）。</p>"
     },
     {
+      "id": "02-04",
+      "stageId": "stage-2",
+      "relPath": "02-原典总纲与形势派/04-雪心赋精选精读.md",
+      "title": "04 · 《雪心赋》精选精读",
+      "shortTitle": "雪心赋精读",
+      "category": "阶段二",
+      "readMinutes": 7,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-版本与文体考辨",
+          "level": 2,
+          "text": "一、版本与文体考辨"
+        },
+        {
+          "id": "sec-3-二-核心名句四维精读",
+          "level": 2,
+          "text": "二、核心名句四维精读"
+        },
+        {
+          "id": "sec-4-1-总纲与观察顺序",
+          "level": 3,
+          "text": "1. 总纲与观察顺序"
+        },
+        {
+          "id": "sec-5-2-宏观与微观结合",
+          "level": 3,
+          "text": "2. 宏观与微观结合"
+        },
+        {
+          "id": "sec-6-3-前方层次-朝山与案山",
+          "level": 3,
+          "text": "3. 前方层次：朝山与案山"
+        },
+        {
+          "id": "sec-7-4-山水功能分工",
+          "level": 3,
+          "text": "4. 山水功能分工"
+        },
+        {
+          "id": "sec-8-三-现代居住空间转译对照",
+          "level": 2,
+          "text": "三、现代居住空间转译对照"
+        },
+        {
+          "id": "sec-9-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-10-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-04-雪心赋-精选精读\">04 · 《雪心赋》精选精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段二 · 原典总纲与形势派（第 4 讲）</li><li class=\"\"><strong>原典出处</strong>：《雪心赋》（旧题唐·卜应天撰，实为宋明定型；明清注本极盛，以徐试可、孟浩等注较常见）</li><li class=\"\"><strong>适用语境</strong>：形势派（峦头派）实战入门总诀，音韵工整、对仗朗朗上口，被誉为“打开峦头大门的一把钥匙”。</li></ul>\n<blockquote><p><strong>阅读定位</strong>：如果说《葬书》立总纲、《发微论》讲哲学，那么《雪心赋》就是把<strong>寻龙、察砂、观水、点穴</strong>全部浓缩成好记又直观的“地形观察口诀”。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-版本与文体考辨\">一、版本与文体考辨</h2>\n<ul><li class=\"\"><strong>题名考辨</strong>：旧题唐代卜应天，实则宋元明间逐步增补定型，现存多见明清注本。</li><li class=\"\"><strong>核心特征</strong>：全篇骈文四六句式，不谈繁琐罗盘三元九运，专注<strong>肉眼可见的立体地貌格局</strong>——“山无水不活，穴无砂不护，龙无势不贵”。</li></ul>\n<hr>\n<h2 id=\"sec-3-二-核心名句四维精读\">二、核心名句四维精读</h2>\n<h3 id=\"sec-4-1-总纲与观察顺序\">1. 总纲与观察顺序</h3>\n<blockquote><p><strong>通行名句</strong>：「入山寻水口，登穴看明堂。」</p></blockquote>\n<ul><li class=\"\"><strong>白话今译</strong>：进入山野考察地形，第一步先找整个流域的水流收口处（<strong>水口</strong>）；登上备选落点站定，第一眼先审视正前方的开阔空间（<strong>明堂</strong>）。</li><li class=\"\"><strong>核心术语</strong>：</li><li class=\"sub-li\"><strong>水口</strong>：两条以上水流交汇并流出本盆地/山谷的狭窄出口，相当于整个区域的“排水总闸门”与天然门户。</li><li class=\"sub-li\"><strong>明堂</strong>：穴/宅正前方相对平坦、开阔、聚气向阳的地带（分<strong>内明堂</strong>=院前/门前，<strong>中明堂</strong>=小区/村前，<strong>外明堂</strong>=远方平原/水面）。</li><li class=\"\"><strong>现代规划转译</strong>：考察任何一块地，先搞清<strong>区域水系出口与防洪通道</strong>（水口），再看基地正前方的<strong>采光面、视野与公共活动空间</strong>（明堂）。</li></ul>\n<h3 id=\"sec-5-2-宏观与微观结合\">2. 宏观与微观结合</h3>\n<blockquote><p><strong>通行名句</strong>：「远观其势，近观其形。」「龙真穴的。」</p></blockquote>\n<ul><li class=\"\"><strong>白话今译</strong>：远处看山脉来势与大格局，近处看具体轮廓与围合细节；只要山脉真实有生气（龙真），落点精确不偏不倚（穴的），局势便自然稳妥。</li><li class=\"\"><strong>注家共识</strong>：直接承袭《葬书》“千尺为势，百尺为形”。</li></ul>\n<h3 id=\"sec-6-3-前方层次-朝山与案山\">3. 前方层次：朝山与案山</h3>\n<ul><li class=\"\">站定基地向正前方（朱雀方向）望去，理想地形常呈“<strong>近案远朝</strong>”的双层景深：</li><li class=\"sub-li\"><strong>案山</strong>：明堂前缘较近、高度适中、平缓横卧的小山丘（像书桌前的矮案几），起到<strong>遮挡直风、收束视野、形成空间安全感</strong>的作用。</li><li class=\"sub-li\"><strong>朝山</strong>：案山更远处高大秀丽、遥相呼应的主峰（像远方的风景对景），起到<strong>提供景观纵深与秩序感</strong>的作用。</li></ul>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">   [ 后：玄武靠山 ] ──( ★ 穴/宅 )── [ 内明堂 ] ── [ 案山(近·矮) ] ── [ 朝山(远·秀) ]</code></pre></div>\n<h3 id=\"sec-7-4-山水功能分工\">4. 山水功能分工</h3>\n<blockquote><p><strong>通行名句</strong>：「山管人丁水管财。」（明清形势与阳宅极常见总括）</p></blockquote>\n<ul><li class=\"\"><strong>本义与理性转译</strong>：</li><li class=\"sub-li\"><strong>山（稳重实体）</strong>代表居住安全、挡风庇护、环境稳定性与休养生息 → 引申为“人丁健康安稳”；</li><li class=\"sub-li\"><strong>水（流动交通）</strong>代表水源灌溉、商贸运输、物资流通与生机活力 → 引申为“经济与财富流通”。</li><li class=\"\"><strong>避坑提醒</strong>：切忌将其神秘化为“摆个假山就能生男孩、放个鱼缸就必发大财”。</li></ul>\n<hr>\n<h2 id=\"sec-8-三-现代居住空间转译对照\">三、现代居住空间转译对照</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">《雪心赋》要素</th><th style=\"text-align:left\">古代山野实景</th><th style=\"text-align:left\">现代城市/小区转译</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>明堂</strong></td><td style=\"text-align:left\">门前向阳平坦谷地</td><td style=\"text-align:left\">楼间距开阔、阳台前无高压迫高楼、采光通风良好</td></tr><tr><td style=\"text-align:left\"><strong>案山</strong></td><td style=\"text-align:left\">近处矮小平缓横丘</td><td style=\"text-align:left\">适度的绿篱、中庭矮建筑或小景观带（遮挡噪乱直视）</td></tr><tr><td style=\"text-align:left\"><strong>朝山</strong></td><td style=\"text-align:left\">远处秀美对景山峰</td><td style=\"text-align:left\">远方开阔公园、湖景或舒朗天际线（避免直面墙体压迫）</td></tr><tr><td style=\"text-align:left\"><strong>水口</strong></td><td style=\"text-align:left\">山谷出水收束口</td><td style=\"text-align:left\">小区/街区的排水顺畅度、主出入口交通秩序与安全边界</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-9-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">“入山寻水口，登穴看明堂”把考察地形拆成了哪两个关键步骤？</li><li class=\"\">站在基地向前方望去，“案山”与“朝山”在距离和高度上有什么区别？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">先找整个区域的<strong>水流出口与汇聚关口（水口）</strong>以定大局范围，再站到具体落点审视正前方的<strong>开阔采光聚气地带（明堂）</strong>。</li><li class=\"\"><strong>案山</strong>较近、较低平（如桌案），负责收束视线与微气候；<strong>朝山</strong>较远、较高秀，负责提供远景纵深与呼应感。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-10-下一讲\">下一讲</h2>\n<p>进入形势派最高峰：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-05\">05-撼龙经疑龙经精选导读</button>——看懂龙脉如何“起祖—剥换—过峡—开帐—结穴”以及杨公九星的形态密码。</p>"
+    },
+    {
+      "id": "02-05",
+      "stageId": "stage-2",
+      "relPath": "02-原典总纲与形势派/05-撼龙经疑龙经精选导读.md",
+      "title": "05 · 《撼龙经》《疑龙经》精选导读",
+      "shortTitle": "撼龙疑龙经",
+      "category": "阶段二",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-龙脉演化全链条-山脉的-生命线",
+          "level": 2,
+          "text": "一、龙脉演化全链条（山脉的“生命线”）"
+        },
+        {
+          "id": "sec-3-核心术语卡片",
+          "level": 3,
+          "text": "核心术语卡片"
+        },
+        {
+          "id": "sec-4-二-杨公九星与阶段一-五星峰-对照表",
+          "level": 2,
+          "text": "二、杨公九星与阶段一“五星峰”对照表"
+        },
+        {
+          "id": "sec-5-三-疑龙经-的批判性思维精华",
+          "level": 2,
+          "text": "三、《疑龙经》的批判性思维精华"
+        },
+        {
+          "id": "sec-6-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-7-恭喜通关阶段二",
+          "level": 2,
+          "text": "恭喜通关阶段二！"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-05-撼龙经-疑龙经-精选导读\">05 · 《撼龙经》《疑龙经》精选导读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段二 · 原典总纲与形势派（第 5 讲 · 阶段二收官）</li><li class=\"\"><strong>原典出处</strong>：旧题唐·杨筠松撰《撼龙经》《疑龙经》（《四库全书·子部·术数类》收录）</li><li class=\"\"><strong>适用语境</strong>：宏观山脉形态学（阴宅及大尺度城邑选址），被尊为形势派（江西派）最高经典。</li></ul>\n<blockquote><p><strong>为什么古人把山脉叫“龙”？</strong><br>在中国古代地理想象里，连绵起伏、蜿蜒走向、分枝展开的山脉与河网，就像一条有头、有脊、有腰、有爪、活生生延伸的巨龙。<strong>《撼龙经》讲“怎么认龙形”，《疑龙经》讲“遇疑难处怎么辨真假落点”。</strong></p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-龙脉演化全链条-山脉的-生命线\">一、龙脉演化全链条（山脉的“生命线”）</h2>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">太祖山（区域最高源头）\n   ↓  剥换（粗顽岩石 → 秀润土山）\n少祖山（近处分枝总枢纽）\n   ↓  过峡（蜂腰鹤膝，两山过渡的狭窄鞍部）\n开帐 / 护送（山脊向两侧张开如帐幕护卫）\n   ↓  束气、起顶\n结穴（平缓稳固、四面环抱的落点）</code></pre></div>\n<h3 id=\"sec-3-核心术语卡片\">核心术语卡片</h3>\n<ul><li class=\"\"><strong>剥换</strong>：山脉从高大粗犷、满是陡岩的“老山”，逐渐转化为起伏秀丽、土层丰厚、草木葱郁的“嫩山”的过程。<strong>现代地貌转译</strong>：海拔从高到低、风化侵蚀越发成熟、适合人居与耕作的过渡带。</li><li class=\"\"><strong>过峡</strong>：两段高大山岭之间突然收窄低凹的狭窄过渡段（又称“蜂腰鹤膝”）。<strong>现代地貌转译</strong>：构造鞍部或垭口，往往也是古代跨山古道与气流通道所在。</li></ul>\n<hr>\n<h2 id=\"sec-4-二-杨公九星与阶段一-五星峰-对照表\">二、杨公九星与阶段一“五星峰”对照表</h2>\n<p>《撼龙经》借用北斗七星 + 辅弼二星（共九星），把千变万化的山峰形态分成 <strong>9 种标准几何原型</strong>。对比阶段一学过的「五星峰」，你一秒就能融会贯通：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">杨公九星</th><th style=\"text-align:center\">对应五星属性</th><th style=\"text-align:left\">直观山峰形态</th><th style=\"text-align:left\">传统吉凶倾向（仅作文献理解）</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>贪狼</strong></td><td style=\"text-align:center\">木星</td><td style=\"text-align:left\">高直耸立、顶圆如笔/竹笋</td><td style=\"text-align:left\">多作清秀笔峰（吉星）</td></tr><tr><td style=\"text-align:left\"><strong>巨门</strong></td><td style=\"text-align:center\">土星</td><td style=\"text-align:left\">方正平顶、厚重如屏如仓</td><td style=\"text-align:left\">稳重端方（吉星）</td></tr><tr><td style=\"text-align:left\"><strong>禄存</strong></td><td style=\"text-align:center\">土兼金</td><td style=\"text-align:left\">形如鼓架、旁带臃肿枝脚</td><td style=\"text-align:left\">粗拙带滞（次星）</td></tr><tr><td style=\"text-align:left\"><strong>文曲</strong></td><td style=\"text-align:center\">水星</td><td style=\"text-align:left\">蜿蜒起伏、低缓如波浪蛇行</td><td style=\"text-align:left\">灵动平柔（平/宜过渡）</td></tr><tr><td style=\"text-align:left\"><strong>廉贞</strong></td><td style=\"text-align:center\">火星</td><td style=\"text-align:left\">尖锐峭拔、陡峻如火焰冲天</td><td style=\"text-align:left\">多作远方太祖山，近穴过刚（燥烈）</td></tr><tr><td style=\"text-align:left\"><strong>武曲</strong></td><td style=\"text-align:center\">金星</td><td style=\"text-align:left\">浑圆端正、如覆钟如馒头</td><td style=\"text-align:left\">丰润稳重（吉星）</td></tr><tr><td style=\"text-align:left\"><strong>破军</strong></td><td style=\"text-align:center\">金兼火</td><td style=\"text-align:left\">破碎残缺、崖壁崩裂倾斜</td><td style=\"text-align:left\">形似滑坡崩塌（凶险）</td></tr><tr><td style=\"text-align:left\"><strong>左辅</strong></td><td style=\"text-align:center\">辅星</td><td style=\"text-align:left\">护卫在侧、平圆似帽檐幞头</td><td style=\"text-align:left\">贴身护卫（吉星）</td></tr><tr><td style=\"text-align:left\"><strong>右弼</strong></td><td style=\"text-align:center\">隐星</td><td style=\"text-align:left\">无明显尖峰、隐伏平铺如卧席</td><td style=\"text-align:left\">柔和平原隐脉（吉星）</td></tr></tbody></table></div>\n<blockquote><p><strong>现代地质去魅</strong>：仔细看上面这 9 种“星体”，古人觉得“破军”凶险，是因为它本质上就是<strong>岩层破碎、崩塌滑坡活跃的陡壁</strong>；喜欢“巨门”“武曲”，是因为<strong>厚重平顶台地与成熟穹隆丘陵</strong>土层厚、坡度稳、最适宜生存与农耕。</p></blockquote>\n<hr>\n<h2 id=\"sec-5-三-疑龙经-的批判性思维精华\">三、《疑龙经》的批判性思维精华</h2>\n<p>《疑龙经》专治“看什么山都像好地方”的初学者通病，其核心思路非常科学：</p>\n<ol><li class=\"\"><strong>“看水定真假”</strong>：如果一座山脉再漂亮，四周却没有弯环汇聚的溪水界止（《葬书》“界水则止”），往往只是“过路假脉”。</li><li class=\"\"><strong>“看缠护”</strong>：孤零零一座小山没有两侧支脉（青龙、白虎）护送，就像没有护栏的平台，风大无依。</li><li class=\"\"><strong>“看退卸”</strong>：山势越到落点越要“退去锋芒”、转为缓坡平实——正呼应《发微论》的“刚柔相济”。</li></ol>\n<hr>\n<h2 id=\"sec-6-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">《撼龙经》里的“剥换”和“过峡”，分别对应现代地形地貌中的什么现象？</li><li class=\"\">为什么杨公九星中的「巨门」「武曲」通常受古人喜爱，而「破军」常被视为凶险？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>剥换</strong>对应山脉从高大粗犷陡岩过渡为风化成熟、土层丰厚的秀润低山/丘陵；<strong>过峡</strong>对应两段山岭之间收窄低凹的鞍部/垭口。</li><li class=\"\"><strong>巨门（土平顶）</strong>和<strong>武曲（金浑圆）</strong>坡度稳、土层厚、不易滑坡；而<strong>破军</strong>呈破碎崩裂状，直观对应岩体风化剧烈、易发塌方滑坡的危险地貌。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-7-恭喜通关阶段二\">恭喜通关阶段二！</h2>\n<p>至此，你已完成 <strong>形势派（峦头）五大经典</strong>（《四库提要》《葬书》《发微论》《雪心赋》《撼龙经/疑龙经》）的系统精读！<br>下一步进入最贴近现实生活的 <strong>阶段三 · 阳宅文献专题</strong>：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-01\">01-黄帝宅经选段精读</button>。</p>"
+    },
+    {
       "id": "02-readme",
       "stageId": "stage-2",
       "relPath": "02-原典总纲与形势派/README.md",
@@ -742,9 +843,9 @@
       "isLesson": false,
       "toc": [
         {
-          "id": "sec-2-计划精读序列",
+          "id": "sec-2-精读序列-5-5-已就绪",
           "level": 2,
-          "text": "计划精读序列"
+          "text": "精读序列（5/5 已就绪）"
         },
         {
           "id": "sec-3-返回导航",
@@ -752,7 +853,161 @@
           "text": "返回导航"
         }
       ],
-      "html": "<h1 id=\"sec-1-阶段二-原典总纲与形势派-再-1\">阶段二：原典总纲与形势派（再 1）</h1>\n<blockquote><p>本阶段目标：用「六维文献精读法」精读堪舆史上最雅正、最具空间直觉的核心原典，彻底掌握<strong>龙、穴、砂、水、向</strong>五字诀，建立立体山水格局的观察眼光。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-01\">01 · 《四库全书总目提要·术数类》堪舆选读</button></strong> <em>(已就绪)</em></li><li class=\"sub-li\">目的：借清代顶级目录学家的法眼，先看清《宅经》《葬书》《撼龙经》《发微论》等的真伪与历史地位。</li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-02\">02 · 《葬书》核心全文六维精读</button></strong> <em>(已就绪)</em></li><li class=\"sub-li\">核心议题：“气乘风则散，界水则止”“得水为上，藏风次之”“五土”“势与形”“四势四象”“五不葬”。</li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-03\">03 · 宋·蔡元定《发微论》精读</button></strong> <em>(已就绪)</em></li><li class=\"sub-li\">核心议题：刚柔、动静、聚散、向背、顺逆、分合、饶减裁成与感应的理学哲学框架。</li><li class=\"\"><strong>《雪心赋》精选精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：寻龙、察砂、观水、点穴的骈文实务要诀。</li><li class=\"\"><strong>《撼龙经》《疑龙经》精选导读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：龙脉起祖、剥换、过峡、开帐与九星形态辨识。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-01\">回看阶段一：前置工具箱</button></li></ul>"
+      "html": "<h1 id=\"sec-1-阶段二-原典总纲与形势派-再-1-全部完成\">阶段二：原典总纲与形势派（再 1 · 全部完成）</h1>\n<blockquote><p>本阶段目标：用「六维文献精读法」精读堪舆史上最雅正、最具空间直觉的核心原典，彻底掌握<strong>龙、穴、砂、水、向</strong>五字诀，建立立体山水格局的观察眼光。</p></blockquote>\n<h2 id=\"sec-2-精读序列-5-5-已就绪\">精读序列（5/5 已就绪）</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-01\">01 · 《四库全书总目提要·术数类》堪舆选读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-02\">02 · 《葬书》核心全文六维精读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-03\">03 · 宋·蔡元定《发微论》精读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-04\">04 · 《雪心赋》精选精读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-05\">05 · 《撼龙经》《疑龙经》精选导读</button></strong></li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-01\">下一阶段：阳宅文献专题</button></li></ul>"
+    },
+    {
+      "id": "03-01",
+      "stageId": "stage-3",
+      "relPath": "03-阳宅文献专题/01-黄帝宅经选段精读.md",
+      "title": "01 · 《黄帝宅经》选段精读",
+      "shortTitle": "黄帝宅经",
+      "category": "阶段三",
+      "readMinutes": 7,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-核心名段一-住宅的礼制与空间地位",
+          "level": 2,
+          "text": "一、核心名段一 · 住宅的礼制与空间地位"
+        },
+        {
+          "id": "sec-3-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-4-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-5-3-现代建筑学转译",
+          "level": 3,
+          "text": "3. 现代建筑学转译"
+        },
+        {
+          "id": "sec-6-二-核心名段二-有机生命体建筑观",
+          "level": 2,
+          "text": "二、核心名段二 · 有机生命体建筑观"
+        },
+        {
+          "id": "sec-7-1-原文校读",
+          "level": 3,
+          "text": "1. 原文校读"
+        },
+        {
+          "id": "sec-8-2-白话今译",
+          "level": 3,
+          "text": "2. 白话今译"
+        },
+        {
+          "id": "sec-9-3-六层对照表-古人的生态建筑清单",
+          "level": 3,
+          "text": "3. 六层对照表（古人的生态建筑清单）"
+        },
+        {
+          "id": "sec-10-三-核心名段三-五虚-与-五实",
+          "level": 2,
+          "text": "三、核心名段三 · “五虚”与“五实”"
+        },
+        {
+          "id": "sec-11-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-12-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-01-黄帝宅经-选段精读\">01 · 《黄帝宅经》选段精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段三 · 阳宅文献专题（第 1 讲）</li><li class=\"\"><strong>原典出处</strong>：《黄帝宅经》（旧题黄帝撰，实为唐五代整理定型；存敦煌写本、《正统道藏》本与《四库全书》本）</li><li class=\"\"><strong>适用语境</strong>：现存最早的<strong>阳宅（居住建筑）</strong>专著，堪称中国建筑生态观与人居伦理的开山之作。</li></ul>\n<blockquote><p><strong>关键辨伪提醒</strong>：后世常把“阳宅”等同于活人住宅、“阴宅”等同于墓葬。但《黄帝宅经》原书里的<strong>“阴阳二宅”</strong>，其实是指把同一座活人住宅的<strong>二十四路（二十四山）</strong>按动态时空分成“阳宅”与“阴宅”两类格局来分别修造——读原典切忌以后世词义倒套古书！</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-核心名段一-住宅的礼制与空间地位\">一、核心名段一 · 住宅的礼制与空间地位</h2>\n<h3 id=\"sec-3-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「夫宅者，乃是阴阳之枢纽，人伦之轨模。非博物明贤者，未能悟斯道也。」</p></blockquote>\n<h3 id=\"sec-4-2-白话今译\">2. 白话今译</h3>\n<p>住宅这件事，是衔接自然环境与昼夜寒暑变化（阴阳）的关键枢纽，也是维系家庭秩序、长幼尊卑与日常起居规范（人伦）的空间模板。如果不是博学明理的人，是难以真正领悟其中道理的。</p>\n<h3 id=\"sec-5-3-现代建筑学转译\">3. 现代建筑学转译</h3>\n<ul><li class=\"\"><strong>“阴阳之枢纽”</strong> → 建筑本质是<strong>环境调节器</strong>（防风避雨、冬季保温、夏季隔热通风、采光调湿）。</li><li class=\"\"><strong>“人伦之轨模”</strong> → 平面布局塑造<strong>家庭生活秩序与行为模式</strong>（动静分区、隐私边界、起居礼仪）。</li></ul>\n<hr>\n<h2 id=\"sec-6-二-核心名段二-有机生命体建筑观\">二、核心名段二 · 有机生命体建筑观</h2>\n<h3 id=\"sec-7-1-原文校读\">1. 原文校读</h3>\n<blockquote><p>「宅以形势为身体，以泉水为血脉，以土地为皮肉，以草木为毛发，以舍屋为衣服，以门户为冠带。若是如斯，是事严雅，乃为上吉。」</p></blockquote>\n<h3 id=\"sec-8-2-白话今译\">2. 白话今译</h3>\n<p>住宅把周边地形地势当作自己的<strong>身体骨架</strong>，把水流泉脉当作<strong>血脉</strong>，把土壤地基当作<strong>皮肉</strong>，把庭院草木绿化当作<strong>毛发</strong>，把房屋建筑主体当作<strong>衣服</strong>，把大门窗牖当作<strong>帽子与腰带</strong>。如果这六个层次都齐备协调、端庄雅致，就是上好的吉利住宅。</p>\n<h3 id=\"sec-9-3-六层对照表-古人的生态建筑清单\">3. 六层对照表（古人的生态建筑清单）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">宅经比喻</th><th style=\"text-align:left\">空间要素</th><th style=\"text-align:left\">现代人居对应</th></tr></thead><tbody><tr><td style=\"text-align:left\">身体</td><td style=\"text-align:left\">形势</td><td style=\"text-align:left\">小区选址、地势高低、防洪与微地形</td></tr><tr><td style=\"text-align:left\">血脉</td><td style=\"text-align:left\">泉水</td><td style=\"text-align:left\">洁净给水、顺畅排水、周边水系生态</td></tr><tr><td style=\"text-align:left\">皮肉</td><td style=\"text-align:left\">土地</td><td style=\"text-align:left\">地基承载力、土壤环保、防潮防沉降</td></tr><tr><td style=\"text-align:left\">毛发</td><td style=\"text-align:left\">草木</td><td style=\"text-align:left\">绿化率、乔灌木遮阴挡风、局部降噪降温</td></tr><tr><td style=\"text-align:left\">衣服</td><td style=\"text-align:left\">舍屋</td><td style=\"text-align:left\">建筑结构安全、围护保温隔热质量</td></tr><tr><td style=\"text-align:left\">冠带</td><td style=\"text-align:left\">门户</td><td style=\"text-align:left\">入户门厅礼仪、采光通风开口与安防边界</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-10-三-核心名段三-五虚-与-五实\">三、核心名段三 · “五虚”与“五实”</h2>\n<p>《宅经》用极接地气的生活经验总结了五种不宜居住的失衡状态（<strong>五虚</strong>）与五种协调宜居的状态（<strong>五实</strong>）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">五虚（失衡不利）</th><th style=\"text-align:left\">现代解释</th><th style=\"text-align:left\">五实（协调宜居）</th><th style=\"text-align:left\">现代解释</th></tr></thead><tbody><tr><td style=\"text-align:left\">宅大人少</td><td style=\"text-align:left\">屋大空旷难保温、打理疲惫、心理空落</td><td style=\"text-align:left\">宅小人多（适度饱满）</td><td style=\"text-align:left\">人气温暖、空间利用率高、易维护</td></tr><tr><td style=\"text-align:left\">宅门大内小</td><td style=\"text-align:left\">外门过大难保暖、隐私与安全感差</td><td style=\"text-align:left\">宅大门小</td><td style=\"text-align:left\">保密防风、防盗安全、有空间收束感</td></tr><tr><td style=\"text-align:left\">墙院不完</td><td style=\"text-align:left\">围墙破败缺漏、毫无边界与防卫</td><td style=\"text-align:left\">墙院完全</td><td style=\"text-align:left\">围合严密、社区安全、私密安静</td></tr><tr><td style=\"text-align:left\">井灶不处</td><td style=\"text-align:left\">饮水与厨房布局混乱、动线交叉不卫生</td><td style=\"text-align:left\">宅小六畜多（生计丰足）</td><td style=\"text-align:left\">生活资料充盈、运转井然</td></tr><tr><td style=\"text-align:left\">宅地多屋少、庭院广</td><td style=\"text-align:left\">空地过大荒凉杂草丛生、难排水难管护</td><td style=\"text-align:left\">宅水沟东南流</td><td style=\"text-align:left\"><strong>北半球西北高东南低</strong>，雨水顺畅外排不积涝</td></tr></tbody></table></div>\n<blockquote><p><strong>亮点解读</strong>：“宅水沟东南流”其实反映了中国东部季风区<strong>西高东低、西北高东南低</strong>的总体地形，只要院内排水坡度顺畅不倒灌积水，就是卫生健康的硬指标。</p></blockquote>\n<hr>\n<h2 id=\"sec-11-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">《黄帝宅经》把“草木”“泉水”“舍屋”“门户”分别比喻成人体的哪四个部分？</li><li class=\"\">为什么“宅大人少”“墙院不完”在古代被列入“五虚”？放到今天有哪些现实对应？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">泉水 = <strong>血脉</strong>，草木 = <strong>毛发</strong>，舍屋 = <strong>衣服</strong>，门户 = <strong>冠带</strong>（另形势 = 身体，土地 = 皮肉）。</li><li class=\"\">古代无现代暖气与安防，房子过大空旷会导致冬季寒冷难保温、打理耗力、心理缺少安全感；院墙破败则直接面临盗窃、野兽与风沙侵袭。对应现代也讲究“适宜的人均面积”与“清晰安全的社区边界”。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-12-下一讲\">下一讲</h2>\n<p>进入民间影响最广的阳宅派系：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-02\">02-阳宅三要与八宅明镜精读</button>——彻底看懂“门主灶”、东四宅/西四宅、游年九星与命卦，并学会理性批判。</p>"
+    },
+    {
+      "id": "03-02",
+      "stageId": "stage-3",
+      "relPath": "03-阳宅文献专题/02-阳宅三要与八宅明镜精读.md",
+      "title": "02 · 《阳宅三要》与《八宅明镜》精读",
+      "shortTitle": "八宅三要",
+      "category": "阶段三",
+      "readMinutes": 9,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-门-主-灶-三要素-阳宅三要-核心",
+          "level": 2,
+          "text": "一、“门、主、灶”三要素（《阳宅三要》核心）"
+        },
+        {
+          "id": "sec-3-二-东四宅-vs-西四宅-八宅明镜-基础分组",
+          "level": 2,
+          "text": "二、东四宅 vs 西四宅（《八宅明镜》基础分组）"
+        },
+        {
+          "id": "sec-4-三-游年九星-四吉星-vs-四凶星",
+          "level": 2,
+          "text": "三、游年九星（四吉星 vs 四凶星）"
+        },
+        {
+          "id": "sec-5-四-命卦-东四命-西四命-速查算法",
+          "level": 2,
+          "text": "四、命卦（东四命 / 西四命）速查算法"
+        },
+        {
+          "id": "sec-6-五-理性批判-八宅派的三大逻辑矛盾",
+          "level": 2,
+          "text": "五、理性批判：八宅派的三大逻辑矛盾"
+        },
+        {
+          "id": "sec-7-六-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "六、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-8-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-02-阳宅三要-与-八宅明镜-精读\">02 · 《阳宅三要》与《八宅明镜》精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段三 · 阳宅文献专题（第 2 讲）</li><li class=\"\"><strong>原典出处</strong>：清·赵九峰《阳宅三要》；清·箬冠道人《八宅明镜》</li><li class=\"\"><strong>适用语境</strong>：<strong>八宅派</strong>阳宅代表作——体系最直白、上手最快，也是今天网络风水自媒体引用最多的一套工具。</li></ul>\n<blockquote><p><strong>学习策略</strong>：学八宅的目的，不是盲信“你是东四命就不能住西四宅”，而是<strong>彻底掌握它的推演规则，一眼看透它的优点（直观关注动线核心）与致命盲区（忽略时间、忽视家庭成员差异、简化过度）</strong>。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-门-主-灶-三要素-阳宅三要-核心\">一、“门、主、灶”三要素（《阳宅三要》核心）</h2>\n<p>《阳宅三要》提出阳宅最关键的三个节点——<strong>门、主、灶</strong>：</p>\n<ul><li class=\"\"><strong>门</strong>：大门 / 入户门（对外进出、采光通风、人流总口）；</li><li class=\"\"><strong>主</strong>：主屋 / 主卧（休息睡眠、停留时间最长之所）；</li><li class=\"\"><strong>灶</strong>：厨房灶位（烟火饮食、热量湿气集中区）。</li></ul>\n<blockquote><p><strong>现代生活转译</strong>：今天看一套房子的平面图，核心依然是这三点——<strong>入户玄关动线（门）、卧室静谧采光（主）、厨房排烟洁污分离（灶）</strong>。</p></blockquote>\n<hr>\n<h2 id=\"sec-3-二-东四宅-vs-西四宅-八宅明镜-基础分组\">二、东四宅 vs 西四宅（《八宅明镜》基础分组）</h2>\n<p>八宅派按<strong>住宅坐山</strong>（不是朝向！）所属的后天八卦，把所有住宅一分为二（各 4 卦）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">分组</th><th style=\"text-align:left\">包含的四个宅卦（按坐山定）</th><th style=\"text-align:left\">对应现代坐向</th><th style=\"text-align:left\">记忆规律</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>东四宅</strong></td><td style=\"text-align:left\"><strong>坎（北）、离（南）、震（东）、巽（东南）</strong></td><td style=\"text-align:left\">坐北朝南、坐南朝北、坐东朝西、坐东南朝西北</td><td style=\"text-align:left\">后天水木火相生（坎1、离9、震3、巽4）</td></tr><tr><td style=\"text-align:left\"><strong>西四宅</strong></td><td style=\"text-align:left\"><strong>乾（西北）、坤（西南）、艮（东北）、兑（西）</strong></td><td style=\"text-align:left\">坐西北朝东南、坐西南朝东北、坐东北朝西南、坐西朝东</td><td style=\"text-align:left\">后天土金相生（乾6、坤2、艮8、兑7）</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-4-三-游年九星-四吉星-vs-四凶星\">三、游年九星（四吉星 vs 四凶星）</h2>\n<p>八宅派把住宅内部八个方位按<strong>坐山卦</strong>套入固定的“游年歌诀”，分成四吉四凶（注意：吉凶只代表该派的方位标签，<strong>不是</strong>现实灾祸咒语）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">类型</th><th style=\"text-align:left\">星名</th><th style=\"text-align:left\">传统含义标签</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>四吉</strong></td><td style=\"text-align:left\"><strong>生气</strong>（贪狼木）</td><td style=\"text-align:left\">活力生机、进取旺相（常被建议放主卧、大门）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>延年</strong>（武曲金）</td><td style=\"text-align:left\">和睦稳健、人际和谐（常配客厅、主卧）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>天医</strong>（巨门土）</td><td style=\"text-align:left\">调养健康、睡眠安定（常配卧室、厨房）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>伏位</strong>（左辅木）</td><td style=\"text-align:left\">平稳安定（永远落在住宅自身的<strong>坐山本卦</strong>位）</td></tr><tr><td style=\"text-align:left\"><strong>四凶</strong></td><td style=\"text-align:left\"><strong>绝命</strong>（破军金）</td><td style=\"text-align:left\">冲突阻滞（传统常用来压卫生间/储藏室）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>五鬼</strong>（廉贞火）</td><td style=\"text-align:left\">动荡口舌（传统认为可压厨灶、卫生间）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>六煞</strong>（文曲水）</td><td style=\"text-align:left\">烦闷情绪起伏（常避开卧室）</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>祸害</strong>（禄存土）</td><td style=\"text-align:left\">小口角琐碎困扰</td></tr></tbody></table></div>\n<blockquote><p><strong>关键规律</strong>：只要牢记——<strong>东四宅的四个吉位全在东四卦（坎离震巽），西四宅的四个吉位全在西四卦（乾坤艮兑）</strong>，就能瞬间心算出大方向！</p></blockquote>\n<hr>\n<h2 id=\"sec-5-四-命卦-东四命-西四命-速查算法\">四、命卦（东四命 / 西四命）速查算法</h2>\n<p>《八宅明镜》还把人按出生年份（<strong>注意以立春换年</strong>）算出一个“命卦”：</p>\n<ul><li class=\"\"><strong>1900–1999 年出生</strong>：</li><li class=\"sub-li\"><strong>男</strong>：<code>(100 - 出生年尾两位) % 9</code>（余 0 作 9，余 5 寄 <strong>坤 2</strong>）</li><li class=\"sub-li\"><strong>女</strong>：<code>(出生年尾两位 - 4) % 9</code>（余 0 作 9，余 5 寄 <strong>艮 8</strong>）</li><li class=\"\"><strong>2000–2099 年出生</strong>：</li><li class=\"sub-li\"><strong>男</strong>：<code>(99 - 出生年尾两位) % 9</code>（余 0 作 9，余 5 寄 <strong>坤 2</strong>）</li><li class=\"sub-li\"><strong>女</strong>：<code>(出生年尾两位 + 6) % 9</code>（余 0 作 9，余 5 寄 <strong>艮 8</strong>）</li><li class=\"\"><strong>洛书数对应卦</strong>：<code>1 坎 · 2 坤 · 3 震 · 4 巽 · 6 乾 · 7 兑 · 8 艮 · 9 离</code>（1、3、4、9 为东四命；2、6、7、8 为西四命）。</li></ul>\n<hr>\n<h2 id=\"sec-6-五-理性批判-八宅派的三大逻辑矛盾\">五、理性批判：八宅派的三大逻辑矛盾</h2>\n<p>读完规则后，我们必须清醒指出它的局限：</p>\n<ol><li class=\"\"><strong>家庭成员命卦冲突悖论</strong>：如果丈夫是东四命、妻子是西四命、孩子又是东四命，按照“东四命必须住东四宅”的机械公式，一家人岂不是得拆开住两套房？可见<strong>切勿因为命卦焦虑买卖房产</strong>。</li><li class=\"\"><strong>忽略实际周边环境与楼层采光</strong>：一套“吉位全对”但阴暗潮湿、紧贴高架噪声的房子，绝不可能比阳光通透、安静舒适的房子更宜居。</li><li class=\"\"><strong>忽略时间周期变化</strong>：八宅一套吉凶表管一百年不变（而阶段四的三元玄空派正好猛烈批评这一点）。</li></ol>\n<hr>\n<h2 id=\"sec-7-六-课后微思考-含折叠参考答案\">六、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">《阳宅三要》的“三要”指哪三个空间核心？</li><li class=\"\">一座“坐北朝南（坎宅）”的房子属于东四宅还是西四宅？它的四个吉位都在哪四个方位？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>门（入户门）、主（主屋/主卧）、灶（厨房灶位）</strong>。</li><li class=\"\"><strong>东四宅</strong>；它的四个吉位全部落在东四卦——<strong>坎（北·伏位）、巽（东南·生气）、离（南·延年）、震（东·天医）</strong>。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-8-下一讲\">下一讲</h2>\n<p>进入明清民居百科与现代高层对比：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-03\">03-阳宅十书与传统民居空间精读</button>。</p>"
+    },
+    {
+      "id": "03-03",
+      "stageId": "stage-3",
+      "relPath": "03-阳宅文献专题/03-阳宅十书与传统民居空间精读.md",
+      "title": "03 · 《阳宅十书》与传统民居空间精读",
+      "shortTitle": "阳宅十书",
+      "category": "阶段三",
+      "readMinutes": 7,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-阳宅十书-的核心板块",
+          "level": 2,
+          "text": "一、《阳宅十书》的核心板块"
+        },
+        {
+          "id": "sec-3-二-鲁班尺-门公尺-尺白-去魅",
+          "level": 2,
+          "text": "二、鲁班尺（门公尺 / 尺白）去魅"
+        },
+        {
+          "id": "sec-4-三-核心对照表-古代合院法则-vs-现代高层商品房",
+          "level": 2,
+          "text": "三、核心对照表：古代合院法则 vs 现代高层商品房"
+        },
+        {
+          "id": "sec-5-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-6-恭喜通关阶段三",
+          "level": 2,
+          "text": "恭喜通关阶段三！"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-03-阳宅十书-与传统民居空间精读\">03 · 《阳宅十书》与传统民居空间精读</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段三 · 阳宅文献专题（第 3 讲 · 阶段三收官）</li><li class=\"\"><strong>原典出处</strong>：明·王君荣编《阳宅十书》（并参清·姚廷銮《阳宅集成》）</li><li class=\"\"><strong>适用语境</strong>：明清传统木构合院民居实务百科，同时也是甄别“<strong>哪些法则能用到今天商品房、哪些早已过时</strong>”的最佳试金石。</li></ul>\n<hr>\n<h2 id=\"sec-2-一-阳宅十书-的核心板块\">一、《阳宅十书》的核心板块</h2>\n<p>《阳宅十书》汇总了明代以前十类阳宅论著（外形、福元、宅命、门路、井灶、床榻、尺白等），极详尽地保留了古代合院民居的营造细节。其中最有价值的实用思想有三点：</p>\n<ol><li class=\"\"><strong>天井与采光通风</strong></li></ol>\n<p>古代徽派、苏式合院多用高墙围合防盗防火，靠<strong>天井</strong>把阳光、自然雨水和热压拔风引入室内——相当于现代绿色建筑里的“<strong>中庭生态采光井</strong>”。</p>\n<ol><li class=\"\"><strong>门路动线（曲则有情，直则易冲）</strong></li></ol>\n<p>传统讲究“入门宜有遮挡缓冲”（照壁、影壁或玄关），不让路人一眼望穿院内私密生活区，同时减缓冬季冷风直灌室内。</p>\n<ol><li class=\"\"><strong>洁污与安全间距（井与厕、灶与仓）</strong></li></ol>\n<p>古书严禁水井紧挨厕所、畜圈或污沟，本质就是古代没有市政自来水时的<strong>饮用水防污染卫生红线</strong>；厨房灶台避开易燃草料木柴，是<strong>防火安全常识</strong>。</p>\n<hr>\n<h2 id=\"sec-3-二-鲁班尺-门公尺-尺白-去魅\">二、鲁班尺（门公尺 / 尺白）去魅</h2>\n<p>明清木匠常用<strong>鲁班尺</strong>（分八寸：财、病、离、义、官、劫、害、本，俗称四吉四凶），量门窗宽高以求吉利。</p>\n<ul><li class=\"\"><strong>理性溯源</strong>：本质是古代工匠在<strong>缺乏统一工业模数</strong>时代，结合人体工程学（适宜门高门宽）与吉利文化心理（讨彩头）形成的行业尺寸习惯。</li><li class=\"\"><strong>避坑提醒</strong>：不同时代、不同地区的鲁班尺一寸长度并不统一（42.9cm、46.08cm、50.4cm 等版本混杂）。现代门窗优先看<strong>国家建筑标准尺寸、无障碍通行、比例美观与采光需求</strong>，不必为差了 2 厘米落进“病”字而敲墙返工！</li></ul>\n<hr>\n<h2 id=\"sec-4-三-核心对照表-古代合院法则-vs-现代高层商品房\">三、核心对照表：古代合院法则 vs 现代高层商品房</h2>\n<p>学完阳宅三篇，一定要把这张<strong>“古今适用性过滤表”</strong>记在心里：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">传统阳宅法则</th><th style=\"text-align:left\">古代合院背景</th><th style=\"text-align:center\">现代高层商品房是否适用？</th><th style=\"text-align:left\">理性转译</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>背风向阳、南北通透</strong></td><td style=\"text-align:left\">木构建筑无空调</td><td style=\"text-align:center\"><strong>高度适用</strong></td><td style=\"text-align:left\">决定冬季采暖省电、夏季凉爽与防潮健康</td></tr><tr><td style=\"text-align:left\"><strong>明堂开阔</strong></td><td style=\"text-align:left\">院前无高墙逼压</td><td style=\"text-align:center\"><strong>高度适用</strong></td><td style=\"text-align:left\">楼间距、采光时长与视野压迫感</td></tr><tr><td style=\"text-align:left\"><strong>玄关/照壁缓冲</strong></td><td style=\"text-align:left\">避直视与冷风</td><td style=\"text-align:center\"><strong>高度适用</strong></td><td style=\"text-align:left\">隐私保护、入户收纳、防穿堂冷风</td></tr><tr><td style=\"text-align:left\"><strong>井厕分离</strong></td><td style=\"text-align:left\">露天水井易污染</td><td style=\"text-align:center\"><strong>原则适用（升级）</strong></td><td style=\"text-align:left\">现代转为给排水防返臭、厨房远离明卫/暗卫异味</td></tr><tr><td style=\"text-align:left\"><strong>直路冲门</strong></td><td style=\"text-align:left\">马车失控、尘土直扬</td><td style=\"text-align:center\"><strong>低层适用 / 高层减弱</strong></td><td style=\"text-align:left\">一二楼防噪声灯光冲撞；20 楼以上基本无道路直冲</td></tr><tr><td style=\"text-align:left\"><strong>东四/西四命卦匹配</strong></td><td style=\"text-align:left\">宗族单一户主</td><td style=\"text-align:center\"><strong>不建议机械套用</strong></td><td style=\"text-align:left\">家人命卦常互相矛盾，居住舒适度远大于标签</td></tr><tr><td style=\"text-align:left\"><strong>门公尺差几厘米大凶</strong></td><td style=\"text-align:left\">古代木匠讨彩头</td><td style=\"text-align:center\"><strong>不必迷信</strong></td><td style=\"text-align:left\">优先满足人体工学、国标通行宽度与美观比例</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-5-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">古代民居严禁“井紧挨厕”，背后最真实的现代科学原因是什么？</li><li class=\"\">为什么说《阳宅十书》中“直路冲门”的担忧，在现代 25 层高层住宅里应重新辩证看待？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">古代没有自来水管网，水井直接取自浅层地下水，紧挨厕所或污沟极易造成<strong>细菌渗漏与饮用水污染</strong>。</li><li class=\"\">现代城市地面道路的车灯、尾气、扬尘和撞击风险主要影响低楼层；25 层高层住宅脱离了地面道路水平面，不能机械照搬平房断语（但若正对高架桥或噪声主干道声波反射，仍需关注隔音与光污染）。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-6-恭喜通关阶段三\">恭喜通关阶段三！</h2>\n<p>下一步进入最神秘、流派争吵最激烈的 <strong>阶段四 · 理气体系对比</strong>：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-01\">01-三合派框架拆解-地理五诀</button>——彻底拆解三合派 vs 三元玄空派两套数理引擎。</p>"
     },
     {
       "id": "03-readme",
@@ -765,22 +1020,136 @@
       "isLesson": false,
       "toc": [
         {
-          "id": "sec-2-计划精读序列",
+          "id": "sec-2-精读序列-3-3-已就绪",
           "level": 2,
-          "text": "计划精读序列"
+          "text": "精读序列（3/3 已就绪）"
         },
         {
-          "id": "sec-3-阅读提醒",
-          "level": 2,
-          "text": "阅读提醒"
-        },
-        {
-          "id": "sec-4-返回导航",
+          "id": "sec-3-返回导航",
           "level": 2,
           "text": "返回导航"
         }
       ],
-      "html": "<h1 id=\"sec-1-阶段三-阳宅文献专题-再-3\">阶段三：阳宅文献专题（再 3）</h1>\n<blockquote><p>本阶段目标：在掌握底层符号与形势大局后，聚焦贴近日常生活的<strong>民居、庭院与建筑空间</strong>文献，理清古代阳宅理论如何从宏观环境落地到“门、主、灶”与起居格局。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>《黄帝宅经》选段精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：“宅以形势为身体”的有机建筑观、阴阳二宅互动、二十四路修造理念。</li><li class=\"\"><strong>《阳宅三要》与《八宅明镜》核心法则对比</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：东四宅/西四宅、命卦与宅卦、游年九星（生气、延年、天医、伏位、祸害、六煞、五鬼、绝命）、“门、主、灶”三要素与理性评价。</li><li class=\"\"><strong>《阳宅十书》精选（与《阳宅集成》互参）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：宅外形、井灶门路、院落采光通风、尺白与古代礼制禁忌辨析。</li></ol>\n<h2 id=\"sec-3-阅读提醒\">阅读提醒</h2>\n<p>进入本阶段时，请始终带着一个问题：<strong>古代木构合院住宅（一进、二进、带天井与独立院墙）的法则，哪些可以合理转译为现代高层公寓，哪些其实完全不适用？</strong></p>\n<h2 id=\"sec-4-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+      "html": "<h1 id=\"sec-1-阶段三-阳宅文献专题-再-3-全部完成\">阶段三：阳宅文献专题（再 3 · 全部完成）</h1>\n<blockquote><p>本阶段目标：聚焦贴近日常生活的<strong>民居、庭院与建筑空间</strong>文献，理清古代阳宅理论如何从宏观环境落地到“门、主、灶”与现代居住对照。</p></blockquote>\n<h2 id=\"sec-2-精读序列-3-3-已就绪\">精读序列（3/3 已就绪）</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-01\">01 · 《黄帝宅经》选段精读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-02\">02 · 《阳宅三要》与《八宅明镜》精读</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"03-03\">03 · 《阳宅十书》与传统民居空间精读</button></strong></li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-01\">下一阶段：理气体系对比</button></li></ul>"
+    },
+    {
+      "id": "04-01",
+      "stageId": "stage-4",
+      "relPath": "04-理气体系对比/01-三合派框架拆解-地理五诀.md",
+      "title": "01 · 三合派框架拆解：《地理五诀》",
+      "shortTitle": "三合地理五诀",
+      "category": "阶段四",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-三合派的三大核心齿轮",
+          "level": 2,
+          "text": "一、三合派的三大核心齿轮"
+        },
+        {
+          "id": "sec-3-二-必懂核心-四大水口与四大局",
+          "level": 2,
+          "text": "二、必懂核心：四大水口与四大局"
+        },
+        {
+          "id": "sec-4-三-三合派的优点与致命局限",
+          "level": 2,
+          "text": "三、三合派的优点与致命局限"
+        },
+        {
+          "id": "sec-5-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-6-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-01-三合派框架拆解-地理五诀\">01 · 三合派框架拆解：《地理五诀》</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段四 · 理气体系对比（第 1 讲）</li><li class=\"\"><strong>原典出处</strong>：清·赵九峰《地理五诀》（上承宋·赖文俊《催官篇》及唐宋水法传统）</li><li class=\"\"><strong>适用语境</strong>：<strong>三合派</strong>理气代表作——把龙、穴、砂、水、向五件事归纳为套路清晰、极易上手的“<strong>四大水口局</strong>”模型。</li></ul>\n<blockquote><p><strong>学习策略</strong>：理气派分歧极深。学习三合派的关键，是看懂它如何把<strong>“地支三合局 + 十二长生 + 罗盘三盘三针”</strong>组装成一套空间判别公式，同时看清它的盲区在哪里。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-三合派的三大核心齿轮\">一、三合派的三大核心齿轮</h2>\n<ol><li class=\"\"><strong>罗盘三盘分工</strong>（呼应阶段一）：</li><li class=\"sub-li\"><strong>地盘正针</strong>：格龙、立向；</li><li class=\"sub-li\"><strong>人盘中针（左偏 7.5°）</strong>：消砂（测四周山峰高楼）；</li><li class=\"sub-li\"><strong>天盘缝针（右偏 7.5°）</strong>：纳水（测来水与去水口）。</li><li class=\"\"><strong>十二长生生命周期模型</strong>：</li></ol>\n<p>将五行之气在圆盘上的 12 个节点标记为：<code>长生 → 沐浴 → 冠带 → 临官 → 帝旺 → 衰 → 病 → 死 → 墓 → 绝 → 胎 → 养</code>。</p>\n<ul><li class=\"sub-li\"><strong>吉位</strong>：长生、冠带、临官、帝旺（宜来水、立向）；</li><li class=\"sub-li\"><strong>收束位</strong>：墓库（宜作<strong>水口</strong>收水之处）。</li></ul>\n<ol><li class=\"\"><strong>四大水口定四大局（三合派最核心公式）</strong></li></ol>\n<hr>\n<h2 id=\"sec-3-二-必懂核心-四大水口与四大局\">二、必懂核心：四大水口与四大局</h2>\n<p>三合派看一处山水，第一眼用<strong>天盘缝针</strong>测出水流最终流出盆地的方向（<strong>水口</strong>），直接反推出本局属于“火、水、金、木”哪一大局：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">三合大局</th><th style=\"text-align:left\">组成三支（生 · 旺 · 墓）</th><th style=\"text-align:left\">墓库水口方位</th><th style=\"text-align:left\">经典口诀（《地理五诀》）</th><th style=\"text-align:left\">常见水口双山示例</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>火局</strong></td><td style=\"text-align:left\"><strong>寅</strong>（生）· <strong>午</strong>（旺）· <strong>戌</strong>（墓）</td><td style=\"text-align:left\"><strong>戌</strong>（西北偏西）</td><td style=\"text-align:left\"><strong>乙丙交而趋戌</strong></td><td style=\"text-align:left\">辛戌、乾亥、壬子附近合局（右水倒左等）</td></tr><tr><td style=\"text-align:left\"><strong>水局</strong></td><td style=\"text-align:left\"><strong>申</strong>（生）· <strong>子</strong>（旺）· <strong>辰</strong>（墓）</td><td style=\"text-align:left\"><strong>辰</strong>（东南偏东）</td><td style=\"text-align:left\"><strong>辛壬会而聚辰</strong></td><td style=\"text-align:left\">乙辰、巽巳、丙午前收口</td></tr><tr><td style=\"text-align:left\"><strong>金局</strong></td><td style=\"text-align:left\"><strong>巳</strong>（生）· <strong>酉</strong>（旺）· <strong>丑</strong>（墓）</td><td style=\"text-align:left\"><strong>丑</strong>（东北偏北）</td><td style=\"text-align:left\"><strong>斗牛纳丁庚之气</strong>（斗牛 = 丑艮方）</td><td style=\"text-align:left\">癸丑、艮寅收口</td></tr><tr><td style=\"text-align:left\"><strong>木局</strong></td><td style=\"text-align:left\"><strong>亥</strong>（生）· <strong>卯</strong>（旺）· <strong>未</strong>（墓）</td><td style=\"text-align:left\"><strong>未</strong>（西南偏南）</td><td style=\"text-align:left\"><strong>金羊收癸甲之灵</strong>（金羊 = 未坤方）</td><td style=\"text-align:left\">丁未、坤申收口</td></tr></tbody></table></div>\n<p><em>(注：所谓“乙丙交而趋戌”，即阳木乙长生在午、阳火丙长生在寅，同趋火库戌；三合派以此把 24 山双双配对为 12 宫，形成规整的水法查表。)</em></p>\n<hr>\n<h2 id=\"sec-4-三-三合派的优点与致命局限\">三、三合派的优点与致命局限</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">维度</th><th style=\"text-align:left\">客观评价</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>优点（为何流传广）</strong></td><td style=\"text-align:left\">体系高度标准化、逻辑自洽、重视真实山水来去方向（与形势派天然贴合），初学者查表即可得出明确结论。</td></tr><tr><td style=\"text-align:left\"><strong>局限 1（缺时间维度）</strong></td><td style=\"text-align:left\">只讲空间方向“生旺墓”，默认某山某水永远吉或永远凶，<strong>不考虑建筑建造年份与时代周期变化</strong>（玄空派最猛烈批评此点）。</td></tr><tr><td style=\"text-align:left\"><strong>局限 2（过于依赖大山水）</strong></td><td style=\"text-align:left\">在现代城市无明显天然河流山谷的环境下，硬找“水口”往往流于牵强附会。</td></tr><tr><td style=\"text-align:left\"><strong>局限 3（三针僵化）</strong></td><td style=\"text-align:left\">忽视了三盘错开 7.5° 本是历史磁偏角演变的事实，机械规定“必用天盘测水”。</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-5-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">在三合派中，测“来水与去水口”应当读取罗盘的哪一盘？</li><li class=\"\">经典口诀“斗牛纳丁庚之气”和“金羊收癸甲之灵”分别对应哪一个三合大局及墓库地支？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>天盘缝针</strong>（顺时针右偏 7.5°）。</li><li class=\"\">“斗牛纳丁庚之气”对应 <strong>金局（巳酉丑，墓在丑）</strong>；“金羊收癸甲之灵”对应 <strong>木局（亥卯未，墓在未）</strong>。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-6-下一讲\">下一讲</h2>\n<p>进入三合派最大“死对头”的数理宇宙：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-02\">02-三元玄空派框架拆解</button>——彻底看懂三元九运、九紫离火运、运盘/山盘/向盘与下卦替卦。</p>"
+    },
+    {
+      "id": "04-02",
+      "stageId": "stage-4",
+      "relPath": "04-理气体系对比/02-三元玄空派框架拆解.md",
+      "title": "02 · 三元玄空派框架拆解",
+      "shortTitle": "三元玄空飞星",
+      "category": "阶段四",
+      "readMinutes": 9,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-时间引擎-三元九运-180-年周期",
+          "level": 2,
+          "text": "一、时间引擎：三元九运（180 年周期）"
+        },
+        {
+          "id": "sec-3-二-空间引擎-运盘-山盘-向盘三盘飞布",
+          "level": 2,
+          "text": "二、空间引擎：运盘、山盘、向盘三盘飞布"
+        },
+        {
+          "id": "sec-4-三-玄空四大高频格局术语",
+          "level": 2,
+          "text": "三、玄空四大高频格局术语"
+        },
+        {
+          "id": "sec-5-四-理性去魅-如何看待玄空飞星",
+          "level": 2,
+          "text": "四、理性去魅：如何看待玄空飞星？"
+        },
+        {
+          "id": "sec-6-五-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "五、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-7-下一讲",
+          "level": 2,
+          "text": "下一讲"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-02-三元玄空派框架拆解\">02 · 三元玄空派框架拆解</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段四 · 理气体系对比（第 2 讲）</li><li class=\"\"><strong>原典脉络</strong>：《青囊奥语》《天玉经》（旧题唐·杨筠松）→ 清·蒋大鸿《地理辨正》（确立玄空隐秘传承）→ 清末·沈竹礽《沈氏玄空学》（彻底公开飞星排盘法）</li><li class=\"\"><strong>适用语境</strong>：<strong>三元玄空飞星派</strong>——近百年来在港台、东南沿海及当代城市阳宅中最具影响力的理气体系。</li></ul>\n<blockquote><p><strong>一句话抓住玄空与三合的本质区别</strong>：<br>三合派只算 <strong>“空间（方位）”</strong>；<br>三元玄空派把 <strong>“时间（三元九运）× 空间（洛书九宫飞星）”</strong> 乘在了一起！</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-时间引擎-三元九运-180-年周期\">一、时间引擎：三元九运（180 年周期）</h2>\n<p>古人以 <strong>60 甲子</strong> 为一元，上、中、下三元共 <strong>180 年</strong>；每一元含三运，每运 <strong>20 年</strong>，由洛书 <strong>紫白九星</strong> 依次掌管：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">元</th><th style=\"text-align:left\">运次与当令星</th><th style=\"text-align:center\">对应年份</th><th style=\"text-align:center\">五行 / 卦</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>上元</strong></td><td style=\"text-align:left\">一白贪狼运</td><td style=\"text-align:center\">1864–1883</td><td style=\"text-align:center\">水 · 坎</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\">二黑巨门运</td><td style=\"text-align:center\">1884–1903</td><td style=\"text-align:center\">土 · 坤</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\">三碧禄存运</td><td style=\"text-align:center\">1904–1923</td><td style=\"text-align:center\">木 · 震</td></tr><tr><td style=\"text-align:left\"><strong>中元</strong></td><td style=\"text-align:left\">四绿文曲运</td><td style=\"text-align:center\">1924–1943</td><td style=\"text-align:center\">木 · 巽</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\">五黄廉贞运</td><td style=\"text-align:center\">1944–1963</td><td style=\"text-align:center\">土 · 中</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\">六白武曲运</td><td style=\"text-align:center\">1964–1983</td><td style=\"text-align:center\">金 · 乾</td></tr><tr><td style=\"text-align:left\"><strong>下元</strong></td><td style=\"text-align:left\">七赤破军运</td><td style=\"text-align:center\">1984–2003</td><td style=\"text-align:center\">金 · 兑</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\">八白左辅运</td><td style=\"text-align:center\">2004–2023</td><td style=\"text-align:center\">土 · 艮</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"><strong>九紫右弼运（当前！）</strong></td><td style=\"text-align:center\"><strong>2024–2043</strong></td><td style=\"text-align:center\"><strong>火 · 离</strong></td></tr></tbody></table></div>\n<blockquote><p><strong>关键认知</strong>：所谓网上传得沸沸扬扬的 <strong>“九紫离火运（2024–2043）”</strong>，本质就是 180 年干支轮回中轮到 <strong>洛书数 9（离卦，属火）</strong> 当令的 20 年周期。</p></blockquote>\n<hr>\n<h2 id=\"sec-3-二-空间引擎-运盘-山盘-向盘三盘飞布\">二、空间引擎：运盘、山盘、向盘三盘飞布</h2>\n<p>玄空飞星只用罗盘的 <strong>地盘正针</strong>，根据<strong>建筑建成年份（定运）</strong>与<strong>坐山朝向（定山向）</strong>，按洛书固定轨迹（<code>中 → 乾 → 兑 → 艮 → 离 → 坎 → 坤 → 震 → 巽</code>）顺飞或逆飞，叠出三张 3×3 九宫盘：</p>\n<ol><li class=\"\"><strong>运盘</strong>（底盘）：把当运数字（如当前九运 <code>9</code>）放入中宫，<strong>永远顺飞</strong>填满九宫。</li><li class=\"\"><strong>山盘</strong>（主管健康、靠山、静态人丁）：取<strong>坐山</strong>格内的运星放入中宫，依该元龙阴阳决定顺飞或逆飞。</li><li class=\"\"><strong>向盘</strong>（主管财源、门窗、动态水路）：取<strong>朝向</strong>格内的运星放入中宫，依该元龙阴阳决定顺飞或逆飞。</li></ol>\n<p><em>(注：若立向正中 <code>±3°</code> 内称为<strong>下卦</strong>；若偏出 <code>±3°</code> 兼到邻山称为<strong>替卦</strong>，部分宫位需按替星口诀微调入中星数。)</em></p>\n<hr>\n<h2 id=\"sec-4-三-玄空四大高频格局术语\">三、玄空四大高频格局术语</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">格局名称</th><th style=\"text-align:left\">数学条件</th><th style=\"text-align:left\">传统理想配合</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>旺山旺向</strong></td><td style=\"text-align:left\">当运令星（如 9）的山星飞到坐山、向星飞到朝向</td><td style=\"text-align:left\">最理想：后方有山/高楼（山星落位），前方有水/开阔路（向星落位）</td></tr><tr><td style=\"text-align:left\"><strong>上山下水</strong></td><td style=\"text-align:left\">当运令星的山星飞到朝向、向星飞到坐山</td><td style=\"text-align:left\">颠倒格局：若依旧“后山前水”，玄空视为背离令星；往往需靠地形反用（前有高山后有水）化解</td></tr><tr><td style=\"text-align:left\"><strong>双星会坐</strong></td><td style=\"text-align:left\">当运令星的山星与向星<strong>双双聚在坐山</strong></td><td style=\"text-align:left\">例如<strong>九运坐子向午</strong>（坎位运 <code>5</code> · 山 <code>9</code> · 向 <code>9</code>），宜后方见池水再见靠山</td></tr><tr><td style=\"text-align:left\"><strong>双星会向</strong></td><td style=\"text-align:left\">当运令星的山星与向星<strong>双双聚在朝向</strong></td><td style=\"text-align:left\">例如<strong>九运坐午向子</strong>（坎位运 <code>5</code> · 山 <code>9</code> · 向 <code>9</code> 落在前方朝向），宜前方既有明堂水景又有案山呼应</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-5-四-理性去魅-如何看待玄空飞星\">四、理性去魅：如何看待玄空飞星？</h2>\n<ul><li class=\"\"><strong>值得欣赏的思维</strong>：引入了<strong>时间演化视角</strong>（没有任何建筑格局能永远固定不变），并试图建立一套可复现的<strong>离散数学网格模型</strong>。</li><li class=\"\"><strong>必须警惕的附会</strong>：把一个 20 年轮换一次的洛书数字周期，夸大成“九紫离火运注定某行业暴富、某属相倒霉、放盏红灯就能转运”，就彻底滑向商业焦虑营销了。真正决定居住体验和商业成败的，依然是<strong>真实采光通风、空间品质、市场需求与个人执行力</strong>。</li></ul>\n<hr>\n<h2 id=\"sec-6-五-课后微思考-含折叠参考答案\">五、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">当前（2024–2043 年）处于三元九运的哪一运？对应洛书数几、什么卦象与五行？</li><li class=\"\">玄空飞星“旺山旺向”与“上山下水”的核心区别是什么？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>下元九运（九紫右弼运）</strong>，对应洛书数 <strong>9</strong>、后天 <strong>离卦</strong>、五行属 <strong>火</strong>。</li><li class=\"\"><strong>旺山旺向</strong>是当令山星到坐山、向星到朝向（与传统后山前水吻合）；<strong>上山下水</strong>则刚好颠倒（山星到向、向星到坐）。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-7-下一讲\">下一讲</h2>\n<p>来一场最痛快的“圆桌对决”：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-03\">03-四大流派同案横评专题</button>——把<strong>形势、八宅、三合、玄空</strong>请进同一套房子，看看它们哪里打架、哪里达成共识！</p>"
+    },
+    {
+      "id": "04-03",
+      "stageId": "stage-4",
+      "relPath": "04-理气体系对比/03-四大流派同案横评专题.md",
+      "title": "03 · 四大流派同案横评专题",
+      "shortTitle": "四派同案横评",
+      "category": "阶段四",
+      "readMinutes": 7,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-统一测试案例设定",
+          "level": 2,
+          "text": "一、统一测试案例设定"
+        },
+        {
+          "id": "sec-3-二-四家流派同台会诊对照表",
+          "level": 2,
+          "text": "二、四家流派同台会诊对照表"
+        },
+        {
+          "id": "sec-4-三-深度洞察-为什么读完这张表反而彻底清醒了",
+          "level": 2,
+          "text": "三、深度洞察：为什么读完这张表反而彻底清醒了？"
+        },
+        {
+          "id": "sec-5-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-6-恭喜通关阶段四",
+          "level": 2,
+          "text": "恭喜通关阶段四！"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-03-四大流派同案横评专题\">03 · 四大流派同案横评专题</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段四 · 理气体系对比（第 3 讲 · 阶段四收官）</li><li class=\"\"><strong>目的</strong>：破除“哪个派系才是唯一正宗”的执念。把同一座真实条件清晰的房子交给四个流派分别评估，直观看到<strong>重叠共识区</strong>与<strong>互相打架区</strong>。</li></ul>\n<hr>\n<h2 id=\"sec-2-一-统一测试案例设定\">一、统一测试案例设定</h2>\n<blockquote><p><strong>假设案例</strong>：一座位于中国东部季风区、<strong>2025 年（下元九运）</strong>新建成的住宅——</p>\n<ul><li class=\"\"><strong>立向</strong>：正背正北 <strong>子山</strong>（0°）、正面正南 <strong>午向</strong>（180°），即标准的 <strong>「坐子向午（坐北朝南）」</strong>；</li><li class=\"\"><strong>周边环境</strong>：北面有平稳靠山挡风（玄武），东西两侧有缓坡/低楼环抱（青龙、白虎），南面明堂开阔、有一条东西向缓流河湾呈环抱内侧（凸岸），东南偏东（辰位）为下游水口流出。</li></ul></blockquote>\n<hr>\n<h2 id=\"sec-3-二-四家流派同台会诊对照表\">二、四家流派同台会诊对照表</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">流派</th><th style=\"text-align:left\">依赖工具</th><th style=\"text-align:left\">第一眼看什么？</th><th style=\"text-align:left\">对本案例的评价倾向</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>形势派（峦头）</strong></td><td style=\"text-align:left\">双眼 + 地形直觉</td><td style=\"text-align:left\">背山、左右环抱、前明堂、河湾凸岸、土质稳固</td><td style=\"text-align:left\"><strong>极佳（上等格局）</strong>：完美符合《葬书》“藏风得水”与《发微论》“环抱有情”。</td></tr><tr><td style=\"text-align:left\"><strong>八宅派</strong></td><td style=\"text-align:left\">坐山卦 + 游年表</td><td style=\"text-align:left\">坎宅（东四宅）；门在正南离位（延年吉位）</td><td style=\"text-align:left\"><strong>吉</strong>：南门落延年、东南巽为生气、正东震为天医（<em>但若户主恰好是西四命，该派会纠结“宅命不相配”</em>）。</td></tr><tr><td style=\"text-align:left\"><strong>三合派</strong></td><td style=\"text-align:left\">天盘缝针 + 长生四大局</td><td style=\"text-align:left\">辰位（东南偏东）收水口 → <strong>申子辰水局</strong></td><td style=\"text-align:left\"><strong>吉（合水局）</strong>：坐子（帝旺位）、前有环抱有情水并归辰库收口，格局规整。</td></tr><tr><td style=\"text-align:left\"><strong>三元玄空派</strong></td><td style=\"text-align:left\">九运（2024–2043）+ 飞星盘</td><td style=\"text-align:left\">九运 <code>9</code> 入中顺飞：坐山坎位得 <strong>运 <code>5</code> · 山 <code>9</code> · 向 <code>9</code></strong>（<strong>双星会坐</strong>）；朝向离位得运 <code>4</code> · 山 <code>1</code> · 向 <code>8</code></td><td style=\"text-align:left\"><strong>结论分化！</strong> 虽肯定背山面水的大形势，但指出本盘为<strong>双星会坐</strong>（当令双 <code>9</code> 聚于北侧坐山），认为南侧明堂并非令星 <code>9</code> 到向，若论极致催旺反而主张后方见水或兼顾八白辅星。</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-4-三-深度洞察-为什么读完这张表反而彻底清醒了\">三、深度洞察：为什么读完这张表反而彻底清醒了？</h2>\n<ol><li class=\"\"><strong>最大共识区（最值得信赖！）</strong>：</li></ol>\n<p>无论哪个流派，只要是稍微讲理的学者，全都承认——<strong>背风靠山、两侧围合、向阳采光、前有开阔明堂、避开反弓水冲、土质稳固排水顺畅</strong>是不可动摇的底盘！这就是<strong>形势派的核心价值：千百年不易</strong>。</p>\n<ol><li class=\"\"><strong>核心分歧区（应保持批判距离！）</strong>：</li></ol>\n<p>一旦进入<strong>“命卦配不配”</strong>（八宅）和<strong>“哪一年建成所以双 <code>9</code> 落在了北还是南”</strong>（玄空），不同派系之间就会给出截然相反的断语。</p>\n<ul><li class=\"sub-li\"><strong>试想一下</strong>：同一栋楼，2023 年底封顶（八运）和 2024 年初封顶（九运），玄空飞星盘瞬间大洗牌——但砖瓦、日照、山川、河流、通风可是一毫米都没动！</li></ul>\n<ol><li class=\"\"><strong>最高段位的学习者心态</strong>：</li><li class=\"sub-li\"><strong>以形势为体（70% 权重）</strong>：先用地形、微气候、采光、通风、水文与心理舒适度把关；</li><li class=\"sub-li\"><strong>以理气为文化与思维工具（30% 权重，且理性存疑）</strong>：看得懂各家术语与历史逻辑，不被任何一家“一票否决”的焦虑话术吓住。</li></ol>\n<hr>\n<h2 id=\"sec-5-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">在九运“坐子向午、后山前水”的案例中，哪一派最可能提出与传统形势派不完全一致的“双星会坐”评价？</li><li class=\"\">面对各理气派系相互矛盾的断语，最理性的判断权重应该怎么分配？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>三元玄空飞星派</strong>（因九运 <code>9</code> 入中后，坐山坎宫恰得山星 <code>9</code>、向星 <code>9</code> 双双聚坐）。</li><li class=\"\">应<strong>以形势（真实地形、微气候、采光通风、水文安全与心理感受）为核心底盘</strong>，而把八宅命卦、三合水口、玄空飞星当作理解传统文化逻辑的参考视角，不被互相打架的绝对化断语制造焦虑。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-6-恭喜通关阶段四\">恭喜通关阶段四！</h2>\n<p>你已经彻底看穿了中国风水学最神秘的几大门派！下一步进入终局阶段 <strong>阶段五 · 跨学科与实景案例复盘</strong>：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"05-01\">01-古村落与古都选址实景复盘</button>。</p>"
     },
     {
       "id": "04-readme",
@@ -793,9 +1162,9 @@
       "isLesson": false,
       "toc": [
         {
-          "id": "sec-2-计划精读序列",
+          "id": "sec-2-精读序列-3-3-已就绪",
           "level": 2,
-          "text": "计划精读序列"
+          "text": "精读序列（3/3 已就绪）"
         },
         {
           "id": "sec-3-返回导航",
@@ -803,7 +1172,98 @@
           "text": "返回导航"
         }
       ],
-      "html": "<h1 id=\"sec-1-阶段四-理气体系对比\">阶段四：理气体系对比</h1>\n<blockquote><p>本阶段目标：看清后世争论最激烈的两大理气阵营——<strong>三合派</strong>与<strong>三元玄空派</strong>各自的计算前提、推演工具与盲区，彻底破除“非此即彼”的门派迷雾。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>三合派框架拆解：《地理五诀》（清·赵九峰）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：十二长生在圆盘上的排布、龙水向四大局（水、火、木、金）、来水与水口断法、玄空派对三合的批评。</li><li class=\"\"><strong>三元玄空派框架拆解：《青囊奥语》→《地理辨正》→《沈氏玄空学》</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：三元九运（180 年周期）、下卦与替卦、山星与向星飞布、令星/旺衰/上山下水/七星打劫概念去魅。</li><li class=\"\"><strong>同案横评专题</strong> <em>(待生成)</em></li><li class=\"sub-li\">选取同一个标准户型或古建筑，并列展示<strong>形势派、八宅派、三合派、玄空派</strong>四家分别怎么分析、结论在哪里重合、又在哪里矛盾。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+      "html": "<h1 id=\"sec-1-阶段四-理气体系对比-全部完成\">阶段四：理气体系对比（全部完成）</h1>\n<blockquote><p>本阶段目标：看清后世争论最激烈的两大理气阵营——<strong>三合派</strong>与<strong>三元玄空派</strong>各自的计算前提、推演工具与盲区，彻底破除门派迷雾。</p></blockquote>\n<h2 id=\"sec-2-精读序列-3-3-已就绪\">精读序列（3/3 已就绪）</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-01\">01 · 三合派框架拆解：《地理五诀》</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-02\">02 · 三元玄空派框架拆解</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"04-03\">03 · 四大流派同案横评专题</button></strong></li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"05-01\">下一阶段：跨学科与实景案例</button></li></ul>"
+    },
+    {
+      "id": "05-01",
+      "stageId": "stage-5",
+      "relPath": "05-跨学科与实景案例/01-古村落与古都选址实景复盘.md",
+      "title": "01 · 古村落与古都选址实景复盘",
+      "shortTitle": "宏村与北京",
+      "category": "阶段五",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-微观聚落典范-安徽宏村-发微论-裁成辅相-巅峰",
+          "level": 2,
+          "text": "一、微观聚落典范：安徽宏村（《发微论》“裁成辅相”巅峰）"
+        },
+        {
+          "id": "sec-3-1-宏观地形与微气候-印证-葬书",
+          "level": 3,
+          "text": "1. 宏观地形与微气候（印证《葬书》）"
+        },
+        {
+          "id": "sec-4-2-人工水网奇迹-印证-发微论-饶减裁成",
+          "level": 3,
+          "text": "2. 人工水网奇迹（印证《发微论》“饶减裁成”）"
+        },
+        {
+          "id": "sec-5-二-宏观都城典范-北京城-千尺为势-与礼制结合",
+          "level": 2,
+          "text": "二、宏观都城典范：北京城（“千尺为势”与礼制结合）"
+        },
+        {
+          "id": "sec-6-1-区域大势-印证-葬书-千尺为势",
+          "level": 3,
+          "text": "1. 区域大势（印证《葬书》“千尺为势”）"
+        },
+        {
+          "id": "sec-7-2-礼制空间叠合-周礼-考工记",
+          "level": 3,
+          "text": "2. 礼制空间叠合（《周礼·考工记》）"
+        },
+        {
+          "id": "sec-8-三-四大现代生态规划智慧总结",
+          "level": 2,
+          "text": "三、四大现代生态规划智慧总结"
+        },
+        {
+          "id": "sec-9-四-课后微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、课后微思考（含折叠参考答案）"
+        },
+        {
+          "id": "sec-10-下一讲-全课程收官篇",
+          "level": 2,
+          "text": "下一讲（全课程收官篇）"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-01-古村落与古都选址实景复盘\">01 · 古村落与古都选址实景复盘</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段五 · 跨学科与实景案例（第 1 讲）</li><li class=\"\"><strong>视角</strong>：把前面四阶段学到的《葬书》《发微论》《黄帝宅经》原典原则，放到真实的中国世界遗产与历史名城里做一次<strong>跨学科实景验证</strong>。</li></ul>\n<hr>\n<h2 id=\"sec-2-一-微观聚落典范-安徽宏村-发微论-裁成辅相-巅峰\">一、微观聚落典范：安徽宏村（《发微论》“裁成辅相”巅峰）</h2>\n<h3 id=\"sec-3-1-宏观地形与微气候-印证-葬书\">1. 宏观地形与微气候（印证《葬书》）</h3>\n<ul><li class=\"\"><strong>玄武靠山</strong>：村北背靠<strong>雷岗山</strong>，有效阻挡冬季来自北方的寒冷气流，并在夏季山谷风作用下带来清新空气。</li><li class=\"\"><strong>朱雀开阔</strong>：南面地势平缓开阔、日照极佳，临近羊栈河与西溪流域。</li><li class=\"\"><strong>排水顺畅</strong>：整个村落呈西北高、东南低的缓坡，完美契合《黄帝宅经》“宅水沟东南流”的自然坡降。</li></ul>\n<h3 id=\"sec-4-2-人工水网奇迹-印证-发微论-饶减裁成\">2. 人工水网奇迹（印证《发微论》“饶减裁成”）</h3>\n<p>宏村先民面临天然缺水穿村的微瑕，没有听天由命，而是花了几百年修建了一套惊艳世界的<strong>三级活水生态系统</strong>：</p>\n<ol><li class=\"\"><strong>西溪拦水引水</strong>：在村西北高处筑石堰截引清澈山泉；</li><li class=\"\"><strong>水圳（动脉）</strong>：挖出宽约 1 米的石渠九曲十弯穿过家家户户门前（早间洗菜浣衣分段定时管理，体现社区自治）；</li><li class=\"\"><strong>月沼（心脏）</strong>：村中心半月形公共池塘，既是饮水洗涤与<strong>中心消防蓄水库</strong>，又是村落社交核心与夏季降温水面；</li><li class=\"\"><strong>南湖（外明堂）</strong>：村南大型人工湖泊，沉淀过滤并调节全村湿度，湖光倒影形成极美的景观收束（水口）。</li></ol>\n<blockquote><p><strong>现代生态学评价</strong>：这套系统在几百年前就同时实现了<strong>给水、排水、消防、微气候降温、农业灌溉与景观美学</strong>六重功能——这才是真正令人佩服的中国古代环境智慧！</p></blockquote>\n<hr>\n<h2 id=\"sec-5-二-宏观都城典范-北京城-千尺为势-与礼制结合\">二、宏观都城典范：北京城（“千尺为势”与礼制结合）</h2>\n<h3 id=\"sec-6-1-区域大势-印证-葬书-千尺为势\">1. 区域大势（印证《葬书》“千尺为势”）</h3>\n<ul><li class=\"\"><strong>西北屏风</strong>：远有<strong>燕山</strong>横亘北方、<strong>太行山</strong>纵列西方，像巨大的双臂半环抱住华北平原西北隅（宏大版的玄武与白虎护卫），有效削弱了来自蒙古高原的强冷风与风沙。</li><li class=\"\"><strong>东南开阔</strong>：面向广袤华北平原，水系与漕运向东南渤海延展，利于通商与农耕补给。</li><li class=\"\"><strong>水脉支撑</strong>：西部西山玉泉山充沛泉水汇入昆明湖与什刹海、中南海，为古老京城提供稳定的水源补给。</li></ul>\n<h3 id=\"sec-7-2-礼制空间叠合-周礼-考工记\">2. 礼制空间叠合（《周礼·考工记》）</h3>\n<p>北京城不仅是自然选址的杰作，更叠合了先秦都城规划经典《周礼·考工记》的政治礼制：</p>\n<ul><li class=\"\"><strong>中轴线贯穿南北</strong>（约 7.8 公里），以景山为紫禁城后屏（人工堆叠镇山），体现庄严秩序；</li><li class=\"\"><strong>左祖右社</strong>（太庙在东、社稷坛在西）；</li><li class=\"\"><strong>前朝后市</strong>（前面议政朝堂、后面商业市井）。</li></ul>\n<hr>\n<h2 id=\"sec-8-三-四大现代生态规划智慧总结\">三、四大现代生态规划智慧总结</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">传统概念</th><th style=\"text-align:left\">宏村 / 北京实景体现</th><th style=\"text-align:left\">现代规划 / 生态学术语</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>背山挡风</strong></td><td style=\"text-align:left\">雷岗山、燕山太行屏障</td><td style=\"text-align:left\">冬季主导风向防风屏障、局地微气候保温</td></tr><tr><td style=\"text-align:left\"><strong>得水与水口</strong></td><td style=\"text-align:left\">月沼南湖水圳、三海水系</td><td style=\"text-align:left\">海绵城市、雨水调蓄、消防储备与蒸散降温</td></tr><tr><td style=\"text-align:left\"><strong>势来形止</strong></td><td style=\"text-align:left\">华北平原西北隅、宏村山脚缓坡</td><td style=\"text-align:left\">宏观区位交通枢纽 + 微观工程地质稳固</td></tr><tr><td style=\"text-align:left\"><strong>裁成辅相</strong></td><td style=\"text-align:left\">引溪凿湖、叠山理水</td><td style=\"text-align:left\">低影响开发（LID）、景观生态补偿工程</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-9-四-课后微思考-含折叠参考答案\">四、课后微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">安徽宏村的“水圳—月沼—南湖”三级水系，主要印证了蔡元定《发微论》中的哪一个核心思想？</li><li class=\"\">北京城西北侧的两大山脉（燕山、太行山）在自然微气候上起到了什么现实作用？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">印证了 <strong>《饶减》《裁成》（裁成辅相）</strong>——顺应天然西北高东南低的地势，以克制而巧妙的人工工程补足原本无穿村活水的短板，并兼顾给排水、消防、降温与美学。</li><li class=\"\">形成巨大的半环抱防风屏障，显著削弱来自西北/北方的冬季强冷风与风沙侵袭。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-10-下一讲-全课程收官篇\">下一讲（全课程收官篇）</h2>\n<p>把千年经典落地到你今天的日常生活：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"05-02\">02-现代城市高层住宅批判性复盘指南</button>——附可直接拿去看房的 <strong>10 项理性打分清单</strong>！</p>"
+    },
+    {
+      "id": "05-02",
+      "stageId": "stage-5",
+      "relPath": "05-跨学科与实景案例/02-现代城市高层住宅批判性复盘指南.md",
+      "title": "02 · 现代城市高层住宅批判性复盘指南",
+      "shortTitle": "现代看房指南",
+      "category": "阶段五",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-高频传统概念-现代居住科学转译表",
+          "level": 2,
+          "text": "一、高频传统概念 → 现代居住科学转译表"
+        },
+        {
+          "id": "sec-3-二-现代看房-租房-10-项理性打分清单-满分-100-",
+          "level": 2,
+          "text": "二、现代看房 / 租房「10 项理性打分清单」（满分 100 分）"
+        },
+        {
+          "id": "sec-4-三-全课程毕业寄语-你的三重思维升级",
+          "level": 2,
+          "text": "三、全课程毕业寄语：你的三重思维升级"
+        },
+        {
+          "id": "sec-5-四-毕业微思考-含折叠参考答案",
+          "level": 2,
+          "text": "四、毕业微思考（含折叠参考答案）"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-02-现代城市高层住宅批判性复盘指南\">02 · 现代城市高层住宅批判性复盘指南</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段五 · 跨学科与实景案例（第 2 讲 · 全课程收官篇）</li><li class=\"\"><strong>目标</strong>：把五阶段学到的全部经典文献浓缩为<strong>一看就懂、不被忽悠、真正改善居住品质</strong>的现代建筑物理与环境心理学工具。</li></ul>\n<hr>\n<h2 id=\"sec-2-一-高频传统概念-现代居住科学转译表\">一、高频传统概念 → 现代居住科学转译表</h2>\n<p>以后在网上看到任何人吓唬你说“你家犯了某某煞”，直接拿这张表对照，瞬间看穿本质：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">传统高频说法</th><th style=\"text-align:left\">现代物理 / 工程 / 心理学真相</th><th style=\"text-align:left\">该怎么理性处理？</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>穿堂煞</strong>（入户门正对阳台/大窗）</td><td style=\"text-align:left\"><strong>强穿堂风 + 隐私一览无余</strong>（冬天灌冷风、夏天风压大、开门缺乏缓冲安全感）</td><td style=\"text-align:left\">设置通透玄关、屏风、鞋柜或绿植软隔断即可缓解气流与视线</td></tr><tr><td style=\"text-align:left\"><strong>明堂压迫</strong>（窗前紧贴高墙/塔楼）</td><td style=\"text-align:left\"><strong>楼间距不足 → 采光时间短、日照差、视野闭塞压抑</strong></td><td style=\"text-align:left\">买房/租房优先选南向无遮挡、楼间距 ≥ 楼高 1 倍以上</td></tr><tr><td style=\"text-align:left\"><strong>反弓路 / 路冲</strong></td><td style=\"text-align:left\"><strong>低楼层面临车灯直射、噪声集中、粉尘与车辆失控风险</strong>（20 楼以上大幅减弱）</td><td style=\"text-align:left\">低楼层关注绿化带隔离、双层中空夹胶隔音窗与遮光帘</td></tr><tr><td style=\"text-align:left\"><strong>天斩煞</strong>（两栋高楼之间极窄缝隙正对窗户）</td><td style=\"text-align:left\"><strong>城市峡谷效应（狭管效应）</strong>：强风在此加速呼啸、产生风噪及冷硬视觉割裂感</td><td style=\"text-align:left\">检查大风天窗口风压与噪音；普通窗帘/阳台封闭即可缓解</td></tr><tr><td style=\"text-align:left\"><strong>横梁压顶</strong>（床头/书桌正上方有粗梁）</td><td style=\"text-align:left\"><strong>空间压迫心理（天花过低易产生潜意识紧张）</strong></td><td style=\"text-align:left\">调整床/书桌位置，或用柔和圆弧吊顶/局部柜体弱化梁体视觉</td></tr><tr><td style=\"text-align:left\"><strong>门冲床</strong>（房门直对床头）</td><td style=\"text-align:left\"><strong>动线噪音与视觉缺乏隐私安全感</strong>（有人进出视线直落头部，浅眠者易惊醒）</td><td style=\"text-align:left\">优先错开床头与门洞直线，或加装软隔断/床尾布帘</td></tr><tr><td style=\"text-align:left\"><strong>厨卫居中 / 暗卫</strong></td><td style=\"text-align:left\"><strong>潮湿、霉菌、油烟与异味无自然对流向外扩散</strong></td><td style=\"text-align:left\">优先选明厨明卫；若为暗卫，务必装大排量止逆阀排风扇 + 除湿机</td></tr><tr><td style=\"text-align:left\"><strong>缺角（西北乾角缺=伤父等）</strong></td><td style=\"text-align:left\"><strong>不规则异形户型导致边角面积浪费、通风死角多、家具难摆</strong></td><td style=\"text-align:left\">从空间利用率与采光通风评估，<strong>绝非诅咒某个家庭成员</strong></td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-3-二-现代看房-租房-10-项理性打分清单-满分-100-\">二、现代看房 / 租房「10 项理性打分清单」（满分 100 分）</h2>\n<p>每项 0–10 分，比找“大师看罗盘”靠谱十倍：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:center\">序号</th><th style=\"text-align:left\">评估维度</th><th style=\"text-align:left\">对应传统源流</th><th style=\"text-align:left\">满分标准（10 分）</th></tr></thead><tbody><tr><td style=\"text-align:center\">1</td><td style=\"text-align:left\"><strong>日照与朝向</strong></td><td style=\"text-align:left\">阴阳寒暖 / 朱雀向阳</td><td style=\"text-align:left\">主卧与客厅朝南，冬季正午阳光直入 ≥ 2 小时</td></tr><tr><td style=\"text-align:center\">2</td><td style=\"text-align:left\"><strong>自然通风</strong></td><td style=\"text-align:left\">藏风聚气 / 避免死气</td><td style=\"text-align:left\">南北或双面通透，无闷热潮湿死角</td></tr><tr><td style=\"text-align:center\">3</td><td style=\"text-align:left\"><strong>楼间距与视野</strong></td><td style=\"text-align:left\">明堂开阔 / 朝案有情</td><td style=\"text-align:left\">窗前无紧贴壁立高墙，可见天空、绿化或水面</td></tr><tr><td style=\"text-align:center\">4</td><td style=\"text-align:left\"><strong>噪声与光污染</strong></td><td style=\"text-align:left\">静谧安稳 / 避反弓直冲</td><td style=\"text-align:left\">关窗室内安静（远离主干道急弯、高架、广场舞、变电噪声）</td></tr><tr><td style=\"text-align:center\">5</td><td style=\"text-align:left\"><strong>防风与微气候</strong></td><td style=\"text-align:left\">玄武靠山 / 避狭管穿堂</td><td style=\"text-align:left\">冬季不直灌强北风，阳台非强风狭管口</td></tr><tr><td style=\"text-align:center\">6</td><td style=\"text-align:left\"><strong>给排水与干燥度</strong></td><td style=\"text-align:left\">五土“润而不泽” / 井厕分离</td><td style=\"text-align:left\">无渗水发霉返臭迹象，卫生间干湿分离、排风顺畅</td></tr><tr><td style=\"text-align:center\">7</td><td style=\"text-align:left\"><strong>动静分区</strong></td><td style=\"text-align:left\">《发微论》动静篇</td><td style=\"text-align:left\">客餐厨活动区与卧室睡眠区清晰分开，互不干扰</td></tr><tr><td style=\"text-align:center\">8</td><td style=\"text-align:left\"><strong>隐私与入户缓冲</strong></td><td style=\"text-align:left\">《阳宅十书》门路缓冲</td><td style=\"text-align:left\">入户门不直视床头或马桶，有独立玄关过渡</td></tr><tr><td style=\"text-align:center\">9</td><td style=\"text-align:left\"><strong>空间规整与安全</strong></td><td style=\"text-align:left\">《刚柔篇》 / 避梁压</td><td style=\"text-align:left\">户型方正实用，无多余奇形死角与明显结构隐患</td></tr><tr><td style=\"text-align:center\">10</td><td style=\"text-align:left\"><strong>周边生态与便利</strong></td><td style=\"text-align:left\">水脉交通 / 人伦轨模</td><td style=\"text-align:left\">附近有公园绿地、顺畅路网、医疗与日常采买便利</td></tr></tbody></table></div>\n<blockquote><p><strong>参考标准</strong>：≥ 80 分极佳；65–79 分舒适实用；&lt; 60 分则优先排查采光、潮湿、噪声三大硬伤！</p></blockquote>\n<hr>\n<h2 id=\"sec-4-三-全课程毕业寄语-你的三重思维升级\">三、全课程毕业寄语：你的三重思维升级</h2>\n<p>恭喜你走完从<strong>前置工具箱 → 形势派五大原典 → 阳宅三大体系 → 理气两大阵营对决 → 古今实景复盘</strong>的完整旅程！回头看，你已经同时拥有了三副透镜：</p>\n<ol><li class=\"\"><strong>文献考辨的透镜</strong>：分清哪句是托古伪书、哪句是后世注家私货、哪句是雅正原典；</li><li class=\"\"><strong>传统体系的透镜</strong>：懂罗盘、懂二十四山、懂河洛先后天、懂峦头/八宅/三合/玄空各自的逻辑与盲区；</li><li class=\"\"><strong>现代科学的透镜</strong>：能随时把古人的环境智慧翻译成地形地貌、微气候、水文力学、建筑物理与环境心理学，<strong>既不盲信迷信，也不傲慢否定古人的长期观察</strong>。</li></ol>\n<hr>\n<h2 id=\"sec-5-四-毕业微思考-含折叠参考答案\">四、毕业微思考（含折叠参考答案）</h2>\n<ol><li class=\"\">如果朋友担心自家“户型缺西北角会导致父亲运势不好”，你会用本课程学到的哪套理性话术帮他宽心并给出实用评估？</li><li class=\"\">「天斩煞」在现代城市风环境学中对应什么物理效应？</li></ol>\n<details class=\"md-details\"><summary>点击展开参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\">告诉他：传统“缺角伤某成员”是把后天八卦家族取象机械套用在现代建筑平面上的过度附会；现实中真正需要关注的是<strong>异形户型是否带来面积浪费、采光遮挡、通风死角与家具不好摆</strong>，只要居住亮堂舒适、家人和睦，完全无需焦虑。</li><li class=\"\">对应<strong>城市峡谷效应（狭管效应）</strong>——气流挤过两栋高楼间的狭窄缝隙时会局部加速、风噪增大，带来冷硬风感与视觉压迫。</li></ol></div></details>"
     },
     {
       "id": "05-readme",
@@ -816,9 +1276,9 @@
       "isLesson": false,
       "toc": [
         {
-          "id": "sec-2-计划复盘案例",
+          "id": "sec-2-案例与指南-2-2-已就绪",
           "level": 2,
-          "text": "计划复盘案例"
+          "text": "案例与指南（2/2 已就绪）"
         },
         {
           "id": "sec-3-推荐配合阅读的现代著作",
@@ -831,7 +1291,7 @@
           "text": "返回导航"
         }
       ],
-      "html": "<h1 id=\"sec-1-阶段五-跨学科与实景案例复盘\">阶段五：跨学科与实景案例复盘</h1>\n<blockquote><p>本阶段目标：跳出古籍纸面，结合<strong>地形地貌学、微气候学、水文工程、中国建筑史、礼制文化与环境心理学</strong>，对经典聚落、古都与现代住宅做理性拆解与验证。</p></blockquote>\n<h2 id=\"sec-2-计划复盘案例\">计划复盘案例</h2>\n<ol><li class=\"\"><strong>古村落生态与水系典范</strong> <em>(待生成)</em></li><li class=\"sub-li\">安徽宏村（牛形水系、南湖/月沼微气候与消防/蓄水系统）、西递等徽州聚落。</li><li class=\"\"><strong>古代都城选址与礼制空间</strong> <em>(待生成)</em></li><li class=\"sub-li\">长安、洛阳、北京（背靠燕山/太行、面向华北平原、中轴线礼制与四象格局的现实含义）。</li><li class=\"\"><strong>现代城市住宅/高层户型批判性复盘</strong> <em>(待生成)</em></li><li class=\"sub-li\">穿堂风与“穿心煞”、采光通风与“明堂”、动静分区与噪声心理、电梯/楼道等现代建筑构造的理性评估。</li></ol>\n<h2 id=\"sec-3-推荐配合阅读的现代著作\">推荐配合阅读的现代著作</h2>\n<ul><li class=\"\">王其亨 主编《风水理论研究》</li><li class=\"\">亢亮、亢羽《风水与建筑》</li><li class=\"\">何晓昕《风水探源》</li><li class=\"\">刘沛林《风水——中国人的环境观》</li><li class=\"\">汉宝德《风水与环境》</li></ul>\n<h2 id=\"sec-4-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+      "html": "<h1 id=\"sec-1-阶段五-跨学科与实景案例-全部完成\">阶段五：跨学科与实景案例（全部完成）</h1>\n<blockquote><p>本阶段目标：跳出古籍纸面，结合<strong>地形地貌学、微气候学、水文工程、中国建筑史、礼制文化与环境心理学</strong>，对经典聚落、古都与现代住宅做理性拆解与验证。</p></blockquote>\n<h2 id=\"sec-2-案例与指南-2-2-已就绪\">案例与指南（2/2 已就绪）</h2>\n<ol><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"05-01\">01 · 古村落与古都选址实景复盘（宏村 · 北京）</button></strong></li><li class=\"\"><strong>✅ <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"05-02\">02 · 现代城市高层住宅批判性复盘指南（含 10 项看房打分表）</button></strong></li></ol>\n<h2 id=\"sec-3-推荐配合阅读的现代著作\">推荐配合阅读的现代著作</h2>\n<ul><li class=\"\">王其亨 主编《风水理论研究》</li><li class=\"\">亢亮、亢羽《风水与建筑》</li><li class=\"\">何晓昕《风水探源》</li><li class=\"\">刘沛林《风水——中国人的环境观》</li><li class=\"\">汉宝德《风水与环境》</li></ul>\n<h2 id=\"sec-4-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
     },
     {
       "id": "99-template",
@@ -1213,6 +1673,182 @@
       "definition": "语出《周易·泰卦》，《发微论》引申为顺应自然做克制的人工修补（如植树挡风、凿池蓄水、整地削坡）。",
       "school": "通用 /《发微论》",
       "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-043",
+      "term": "明堂",
+      "pinyin": "míng táng",
+      "definition": "穴/宅正前方平坦开阔、聚气向阳的地带，分内明堂（门前）、中明堂（村/小区前）与外明堂（远方）。",
+      "school": "形势派 /《雪心赋》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-044",
+      "term": "朝山 / 案山",
+      "pinyin": "cháo shān / àn shān",
+      "definition": "明堂前方双层对景：近处低平横卧如桌案者为案山（收束视线微气候），远处高秀呼应者为朝山。",
+      "school": "形势派 /《雪心赋》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-045",
+      "term": "水口",
+      "pinyin": "shuǐ kǒu",
+      "definition": "两条以上水流交汇并流出盆地或山谷的狭窄出口，是区域天然排水关口与大局界限。",
+      "school": "形势派 / 三合派",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-046",
+      "term": "过峡",
+      "pinyin": "guò xiá",
+      "definition": "两段高大山岭之间收窄低凹的过渡鞍部（又称“蜂腰鹤膝”），常见于垭口与古道。",
+      "school": "形势派 /《撼龙经》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-047",
+      "term": "剥换",
+      "pinyin": "bō huàn",
+      "definition": "山脉由粗犷陡峻岩山逐渐风化过渡为土层丰厚、草木葱郁秀润低山的演化过程。",
+      "school": "形势派 /《撼龙经》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-048",
+      "term": "杨公九星",
+      "pinyin": "yáng gōng jiǔ xīng",
+      "definition": "《撼龙经》九种山形原型：贪狼、巨门、禄存、文曲、廉贞、武曲、破军、左辅、右弼。",
+      "school": "形势派 /《撼龙经》",
+      "module": "模块二：原典总纲与形势派"
+    },
+    {
+      "id": "term-049",
+      "term": "五虚五实",
+      "pinyin": "wǔ xū wǔ shí",
+      "definition": "《黄帝宅经》总结的五种失衡不利（如宅大人少、墙院不完）与五种协调宜居状态（如宅水沟东南流）。",
+      "school": "阳宅 /《黄帝宅经》",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-050",
+      "term": "门主灶",
+      "pinyin": "mén zhǔ zào",
+      "definition": "《阳宅三要》三大空间核心：大门/入户门、主屋/主卧、厨房灶位。",
+      "school": "八宅派 / 阳宅",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-051",
+      "term": "东四宅 / 西四宅",
+      "pinyin": "dōng sì zhái / xī sì zhái",
+      "definition": "按坐山卦划分：东四宅（坎离震巽），西四宅（乾坤艮兑）。",
+      "school": "八宅派",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-052",
+      "term": "游年九星",
+      "pinyin": "yóu nián jiǔ xīng",
+      "definition": "八宅派方位吉凶标签：四吉（生气、延年、天医、伏位）与四凶（绝命、五鬼、六煞、祸害）。",
+      "school": "八宅派",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-053",
+      "term": "命卦 / 宅卦",
+      "pinyin": "mìng guà / zhái guà",
+      "definition": "宅卦由坐山定，命卦由立春换年与性别公式推算，传统用来配对东四/西四。",
+      "school": "八宅派",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-054",
+      "term": "鲁班尺（门公尺）",
+      "pinyin": "lǔ bān chǐ",
+      "definition": "明清木匠结合人体工学与吉利彩头（财病离义官劫害本）使用的测量工具，古今寸长不一。",
+      "school": "传统营建",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-055",
+      "term": "穿堂风",
+      "pinyin": "chuān táng fēng",
+      "definition": "入户门直对阳台或大窗形成的直灌气流（俗称“穿堂煞”），设玄关/屏风即可缓冲。",
+      "school": "现代居住物理",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-056",
+      "term": "天井",
+      "pinyin": "tiān jǐng",
+      "definition": "传统合院中用于采光、雨水收集与热压通风的露天内庭。",
+      "school": "传统民居",
+      "module": "模块三：阳宅文献专题"
+    },
+    {
+      "id": "term-057",
+      "term": "四大水口",
+      "pinyin": "sì dà shuǐ kǒu",
+      "definition": "三合派以天盘测墓库水口定四大局：火局趋戌、水局聚辰、金局纳丑、木局收未。",
+      "school": "三合派 /《地理五诀》",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-058",
+      "term": "三元九运",
+      "pinyin": "sān yuán jiǔ yùn",
+      "definition": "180 年大周期（三元 × 60 甲子，每运 20 年），2024–2043 年为下元九紫离火运。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-059",
+      "term": "紫白九星",
+      "pinyin": "zǐ bái jiǔ xīng",
+      "definition": "洛书 1–9 配九色星名（一白贪狼至九紫右弼），是玄空飞星与时间周期的核心符号。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-060",
+      "term": "玄空飞星",
+      "pinyin": "xuán kōng fēi xīng",
+      "definition": "将当运星与坐向运星按洛书轨迹顺逆飞布，叠加时空吉凶矩阵的推演方法。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-061",
+      "term": "运盘 / 山盘 / 向盘",
+      "pinyin": "yùn pán / shān pán / xiàng pán",
+      "definition": "玄空三盘：运盘为时间底盘，山盘主静态靠山健康，向盘主动态水路门窗财源。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-062",
+      "term": "旺山旺向",
+      "pinyin": "wàng shān wàng xiàng",
+      "definition": "当令山星飞到坐山、当令向星飞到朝向，与传统“后山前水”格局完全契合。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-063",
+      "term": "上山下水",
+      "pinyin": "shàng shān xià shuǐ",
+      "definition": "当令山星飞到朝向、向星飞到坐山，与传统“后山前水”刚好颠倒。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
+    },
+    {
+      "id": "term-064",
+      "term": "下卦 / 替卦",
+      "pinyin": "xià guà / tì guà",
+      "definition": "玄空立向正中 ±3° 内按原运星排盘称下卦；偏出 ±3° 兼邻山需用替星微调称替卦。",
+      "school": "三元玄空派",
+      "module": "模块四：理气体系对比"
     }
   ],
   "quizzes": [
@@ -1695,6 +2331,516 @@
       ],
       "answerIndex": 2,
       "explanation": "蔡元定反对江湖术士的唯风水宿命论：和谐环境能养身心、护家人（如现代环境心理学），但修身立德与个人努力永远是根本。"
+    },
+    {
+      "id": "q-06-01",
+      "stage": "02",
+      "lessonId": "02-04",
+      "topic": "《雪心赋》观察顺序",
+      "question": "《雪心赋》名句“入山寻水口，登穴看明堂”说明考察地形先后关注哪两处？",
+      "options": [
+        "先看屋顶瓦色，再看门锁材质",
+        "先找区域水流收束出口（水口），再看落点前方开阔空间（明堂）",
+        "先查户主八字，再买实体罗盘",
+        "先测北极星高度，再看周围树种"
+      ],
+      "answerIndex": 1,
+      "explanation": "水口界定整个流域的排水关口与大局范围，明堂决定落点正前方的采光、视野与聚气舒适度。"
+    },
+    {
+      "id": "q-06-02",
+      "stage": "02",
+      "lessonId": "02-04",
+      "topic": "朝山与案山",
+      "question": "站在基地面朝前方明堂望去，“案山”与“朝山”的区别是？",
+      "options": [
+        "案山在背后，朝山在前方",
+        "案山较近且较低平（如桌案），朝山较远且较高秀",
+        "案山较远且极高，朝山在脚边",
+        "二者指同一座山"
+      ],
+      "answerIndex": 1,
+      "explanation": "“近案远朝”构成双层景深：案山收束视线与微气候，朝山提供远方风景对景与空间纵深。"
+    },
+    {
+      "id": "q-06-03",
+      "stage": "02",
+      "lessonId": "02-04",
+      "topic": "山管人丁水管财",
+      "question": "从理性空间视角转译，“山管人丁水管财”中“山”与“水”分别象征？",
+      "options": [
+        "山象征摆假山必生子，水象征养金鱼必暴富",
+        "山象征安全庇护与健康稳固，水象征水源灌溉与物资流通活力",
+        "山象征交通便利，水象征挡风保暖",
+        "二者均无任何现实地理意义"
+      ],
+      "answerIndex": 1,
+      "explanation": "山提供挡风、安全与稳定住居环境；水提供饮水、灌溉、航运与商贸流通条件。"
+    },
+    {
+      "id": "q-06-04",
+      "stage": "02",
+      "lessonId": "02-04",
+      "topic": "明堂三层尺度",
+      "question": "形势派常把穴/宅正前方的“明堂”按远近分成哪三个层次？",
+      "options": [
+        "上明堂、中明堂、下明堂",
+        "内明堂（院/门前）、中明堂（村/小区前）、外明堂（远方平原/水面）",
+        "东明堂、西明堂、北明堂",
+        "春明堂、夏明堂、冬明堂"
+      ],
+      "answerIndex": 1,
+      "explanation": "三层明堂对应现代规划中的入户前区、社区中庭广场与城市远景开敞空间。"
+    },
+    {
+      "id": "q-07-01",
+      "stage": "02",
+      "lessonId": "02-05",
+      "topic": "剥换与过峡",
+      "question": "《撼龙经》中“剥换”与“过峡”分别对应现代地貌学中的什么现象？",
+      "options": [
+        "剥换 = 粗犷陡岩过渡为秀润土山；过峡 = 两岭间收窄低凹的鞍部/垭口",
+        "剥换 = 河流改道；过峡 = 瀑布跌落",
+        "剥换 = 人工采石；过峡 = 挖掘隧道",
+        "剥换 = 海平面上升；过峡 = 冰川消融"
+      ],
+      "answerIndex": 0,
+      "explanation": "剥换是风化侵蚀越发成熟宜居的过渡过程；过峡又称“蜂腰鹤膝”，对应地形上的鞍部或垭口。"
+    },
+    {
+      "id": "q-07-02",
+      "stage": "02",
+      "lessonId": "02-05",
+      "topic": "杨公九星对照五星",
+      "question": "《撼龙经》杨公九星中，哪一颗对应“圆顶浑圆如覆钟（金星）”且土层厚坡度稳？",
+      "options": [
+        "廉贞（尖锐如火）",
+        "破军（破碎崩裂）",
+        "武曲（浑圆如金）",
+        "贪狼（高耸如木）"
+      ],
+      "answerIndex": 2,
+      "explanation": "武曲星对应金星浑圆穹隆丘陵，坡稳土厚；破军呈破碎崩裂状，对应易滑坡崩塌的危险崖壁。"
+    },
+    {
+      "id": "q-07-03",
+      "stage": "02",
+      "lessonId": "02-05",
+      "topic": "《疑龙经》辨真假",
+      "question": "《疑龙经》教人辨别真假落点时，“看水定真假”强调什么核心原则？",
+      "options": [
+        "水越浑浊越好",
+        "山脉四周若无弯环汇聚的溪水界止，往往只是过路假脉",
+        "离水源越远越吉利",
+        "只需要看山顶颜色"
+      ],
+      "answerIndex": 1,
+      "explanation": "直接承袭《葬书》“界水则止”，无水界止与两侧缠护之山很难聚气停蓄。"
+    },
+    {
+      "id": "q-08-01",
+      "stage": "03",
+      "lessonId": "03-01",
+      "topic": "《黄帝宅经》辨伪",
+      "question": "《黄帝宅经》原书中的“阴阳二宅”，实际指的是什么？",
+      "options": [
+        "阳宅指活人住宅，阴宅专指祖先墓葬",
+        "把同一座活人住宅按二十四路时空分成动态的两类修造格局",
+        "南方为阳宅，北方为阴宅",
+        "木结构为阳宅，砖石结构为阴宅"
+      ],
+      "answerIndex": 1,
+      "explanation": "切忌以后世词义倒套古书：《黄帝宅经》成书于唐五代前后，专讲阳宅（居住建筑），书内“阴阳二宅”是指同一住宅的两种修造图局。"
+    },
+    {
+      "id": "q-08-02",
+      "stage": "03",
+      "lessonId": "03-01",
+      "topic": "有机生命体建筑观",
+      "question": "《黄帝宅经》“宅以形势为身体，以泉水为血脉，以土地为皮肉……”，其中“门户”被比喻成什么？",
+      "options": [
+        "毛发",
+        "衣服",
+        "冠带（帽子与腰带）",
+        "骨架"
+      ],
+      "answerIndex": 2,
+      "explanation": "草木为毛发、舍屋为衣服、门户为冠带；六层齐备协调体现古代朴素的生态人居观。"
+    },
+    {
+      "id": "q-08-03",
+      "stage": "03",
+      "lessonId": "03-01",
+      "topic": "五虚五实",
+      "question": "《黄帝宅经》“五实”里的“宅水沟东南流”，背后体现了什么自然地理规律？",
+      "options": [
+        "水往高处流的神秘法则",
+        "中国东部季风区多呈西北高、东南低，院内排水顺畅不积涝",
+        "必须把自来水管接成 S 形",
+        "所有河流都源自正南方"
+      ],
+      "answerIndex": 1,
+      "explanation": "排水顺畅防积水是古代居住卫生与房屋防潮的硬指标。"
+    },
+    {
+      "id": "q-09-01",
+      "stage": "03",
+      "lessonId": "03-02",
+      "topic": "阳宅三要",
+      "question": "清代赵九峰《阳宅三要》认为决定阳宅格局最关键的“三要”是？",
+      "options": [
+        "门、主、灶",
+        "床、桌、椅",
+        "窗、墙、顶",
+        "池、桥、树"
+      ],
+      "answerIndex": 0,
+      "explanation": "门（入户总口）、主（主屋/主卧休息区）、灶（厨房烟火区），对应现代住宅的入户动线、卧室静谧与厨卫排烟。"
+    },
+    {
+      "id": "q-09-02",
+      "stage": "03",
+      "lessonId": "03-02",
+      "topic": "东四宅与西四宅",
+      "question": "按八宅派划分，以下哪一组四个坐山卦全部属于“东四宅”？",
+      "options": [
+        "乾、坤、艮、兑",
+        "坎、离、震、巽",
+        "坎、乾、震、坤",
+        "离、兑、巽、艮"
+      ],
+      "answerIndex": 1,
+      "explanation": "东四宅为坎（北）、离（南）、震（东）、巽（东南）；西四宅为乾（西北）、坤（西南）、艮（东北）、兑（西）。"
+    },
+    {
+      "id": "q-09-03",
+      "stage": "03",
+      "lessonId": "03-02",
+      "topic": "游年九星与理性批判",
+      "question": "八宅派“四吉星”包括生气、延年、天医与哪一星？",
+      "options": [
+        "绝命",
+        "五鬼",
+        "伏位",
+        "六煞"
+      ],
+      "answerIndex": 2,
+      "explanation": "四吉星为生气、延年、天医、伏位（伏位永落坐山本卦）；四凶星为绝命、五鬼、六煞、祸害。"
+    },
+    {
+      "id": "q-09-04",
+      "stage": "03",
+      "lessonId": "03-02",
+      "topic": "八宅派逻辑盲区",
+      "question": "学习八宅派后，为什么不建议仅因为“东四命/西四命”就焦虑换房？",
+      "options": [
+        "因为一家几口人命卦常常彼此矛盾，且该公式忽略了采光、通风与时间变化",
+        "因为所有现代商品房都属于东四宅",
+        "因为命卦每隔一个月就会自动改变",
+        "因为八宅派不承认坐北朝南"
+      ],
+      "answerIndex": 0,
+      "explanation": "家庭成员命卦冲突悖论及忽略真实建筑物理环境，是机械套用八宅公式的最大局限。"
+    },
+    {
+      "id": "q-10-01",
+      "stage": "03",
+      "lessonId": "03-03",
+      "topic": "天井功能",
+      "question": "明清江南与徽派传统合院中的“天井”，相当于现代绿色建筑的什么构造？",
+      "options": [
+        "地下车库",
+        "中庭生态采光与热压通风井",
+        "信号发射塔",
+        "承重电梯井"
+      ],
+      "answerIndex": 1,
+      "explanation": "天井把自然阳光、雨水收集与拔风对流引入高墙围合的内院，兼顾防盗、防火与微气候调节。"
+    },
+    {
+      "id": "q-10-02",
+      "stage": "03",
+      "lessonId": "03-03",
+      "topic": "井厕分离",
+      "question": "《阳宅十书》严禁水井紧挨厕所或污沟，最核心的现实科学原因是？",
+      "options": [
+        "为了美观对称",
+        "防止浅层地下水被细菌渗漏污染，保障饮水卫生",
+        "避免影响罗盘磁针",
+        "怕水汽吹进客厅"
+      ],
+      "answerIndex": 1,
+      "explanation": "在缺乏现代自来水管网的时代，保持井厕卫生间距直接决定家庭饮水健康。"
+    },
+    {
+      "id": "q-10-03",
+      "stage": "03",
+      "lessonId": "03-03",
+      "topic": "鲁班尺去魅",
+      "question": "对待传统装修常提的“鲁班尺（门公尺）”，以下哪种态度最理性？",
+      "options": [
+        "差了 1 厘米落到“病”字必须砸墙重做",
+        "优先遵循国家建筑标准、人体工学与美观比例，了解其为讨彩头传统即可",
+        "所有门越窄越聚财",
+        "古今全国鲁班尺长度完全统一"
+      ],
+      "answerIndex": 1,
+      "explanation": "古今不同地区鲁班尺长度本就混杂不一，本质是缺乏工业模数时代工匠结合人体工学与吉利文化的行业习惯。"
+    },
+    {
+      "id": "q-11-01",
+      "stage": "04",
+      "lessonId": "04-01",
+      "topic": "四大水口口诀",
+      "question": "清代《地理五诀》三合派四大水口口诀中，“辛壬会而聚辰”对应哪一局？",
+      "options": [
+        "火局（墓在戌）",
+        "水局（墓在辰）",
+        "金局（墓在丑）",
+        "木局（墓在未）"
+      ],
+      "answerIndex": 1,
+      "explanation": "三合四大局：火局（寅午戌，乙丙交而趋戌）、水局（申子辰，辛壬会而聚辰）、金局（巳酉丑，斗牛纳丁庚之气）、木局（亥卯未，金羊收癸甲之灵）。"
+    },
+    {
+      "id": "q-11-02",
+      "stage": "04",
+      "lessonId": "04-01",
+      "topic": "三合派读盘工具",
+      "question": "三合派测算河流来水与去水口方位时，传统上规定使用罗盘的哪一圈？",
+      "options": [
+        "地盘正针",
+        "人盘中针（左偏 7.5°）",
+        "天盘缝针（右偏 7.5°）",
+        "先天八卦圈"
+      ],
+      "answerIndex": 2,
+      "explanation": "“地盘格龙立向、人盘消砂、天盘纳水”。"
+    },
+    {
+      "id": "q-11-03",
+      "stage": "04",
+      "lessonId": "04-01",
+      "topic": "三合派局限",
+      "question": "三元玄空派对三合派最核心的理论批评是什么？",
+      "options": [
+        "三合派完全不看山和水",
+        "三合派缺少“时间周期变化”维度，默认同一山水方位永远吉凶不变",
+        "三合派不使用罗盘",
+        "三合派字太难认"
+      ],
+      "answerIndex": 1,
+      "explanation": "三合偏重静态空间生旺墓，而玄空强调随“三元九运”时间推移气运流转。"
+    },
+    {
+      "id": "q-12-01",
+      "stage": "04",
+      "lessonId": "04-02",
+      "topic": "三元九运周期",
+      "question": "三元九运大周期是多少年？2024–2043 年处于哪一运？",
+      "options": [
+        "60 年；上元一运",
+        "120 年；中元六运",
+        "180 年；下元九运（九紫离火运）",
+        "180 年；下元八运（八白艮土运）"
+      ],
+      "answerIndex": 2,
+      "explanation": "上中下三元 × 60 甲子 = 180 年，每运 20 年；2024–2043 年为下元九紫右弼运（离卦属火）。"
+    },
+    {
+      "id": "q-12-02",
+      "stage": "04",
+      "lessonId": "04-02",
+      "topic": "玄空三盘分工",
+      "question": "三元玄空飞星的“运盘、山盘、向盘”中，通常用哪一盘来观察静态靠山与健康人丁？",
+      "options": [
+        "运盘",
+        "山盘",
+        "向盘",
+        "天盘缝针"
+      ],
+      "answerIndex": 1,
+      "explanation": "运盘为时间底盘，山盘管静态靠山与健康人丁，向盘管动态水路门窗与财源。"
+    },
+    {
+      "id": "q-12-03",
+      "stage": "04",
+      "lessonId": "04-02",
+      "topic": "旺山旺向与上山下水",
+      "question": "玄空术语“上山下水”指的是什么飞星组合？",
+      "options": [
+        "当令山星飞到坐山、当令向星飞到朝向",
+        "当令山星飞到朝向、当令向星飞到坐山（与传统后山前水颠倒）",
+        "房子建在山顶湖边",
+        "卫生间在卧室楼上"
+      ],
+      "answerIndex": 1,
+      "explanation": "山星到向、向星到坐与传统“后山前水”刚好颠倒，称为上山下水；反之称旺山旺向。"
+    },
+    {
+      "id": "q-12-04",
+      "stage": "04",
+      "lessonId": "04-02",
+      "topic": "公开玄空排盘著作",
+      "question": "清末哪一部著作彻底打破了蒋大鸿《地理辨正》的隐语壁垒，把玄空飞星排盘法条理化公开？",
+      "options": [
+        "《沈氏玄空学》（沈竹礽）",
+        "《黄帝宅经》",
+        "《发微论》",
+        "《阳宅十书》"
+      ],
+      "answerIndex": 0,
+      "explanation": "蒋大鸿刻意隐藏具体排盘步骤，清末沈竹礽所著《沈氏玄空学》才将其公开体系化。"
+    },
+    {
+      "id": "q-13-01",
+      "stage": "04",
+      "lessonId": "04-03",
+      "topic": "九运坐子向午横评",
+      "question": "在一座 2025 年（下元九运）建成的“坐子向午、后山前水”住宅案例中，玄空派会算出坐山坎宫得山星 9、向星 9，这叫什么格局？",
+      "options": [
+        "双星会坐",
+        "双星会向",
+        "完全无星",
+        "五虚之地"
+      ],
+      "answerIndex": 0,
+      "explanation": "九运 `9` 入中顺飞后，坐山坎宫得运星 `5`（子阴逆飞得 `9`）、向山离宫得运星 `4`（巽阳顺飞得 `9` 落坎），双 `9` 齐聚坐山称“双星会坐”。"
+    },
+    {
+      "id": "q-13-02",
+      "stage": "04",
+      "lessonId": "04-03",
+      "topic": "流派最大共识",
+      "question": "对比形势、八宅、三合、玄空四派后，以下哪一项是所有理性流派共同承认的最大共识？",
+      "options": [
+        "一家人必须按命卦分开住",
+        "背风靠山、向阳采光、明堂开阔、避反弓水冲、土质稳固排水顺畅",
+        "2024 年一到原有好朝向立刻作废",
+        "门宽多出 2 厘米必遭大祸"
+      ],
+      "answerIndex": 1,
+      "explanation": "真实地形、微气候、采光通风与水文安全是千百年不易的底盘（形势派核心价值）。"
+    },
+    {
+      "id": "q-13-03",
+      "stage": "04",
+      "lessonId": "04-03",
+      "topic": "跨流派判断权重",
+      "question": "面对不同理气派系相互矛盾的断语，最成熟的学习者应如何把握权重？",
+      "options": [
+        "哪个流派吓唬得最狠就听哪个",
+        "以形势（真实地形、气候、采光、通风、心理舒适）为体，以理气为文化参考视角并保持批判",
+        "把所有派系的忌讳叠加起来什么都不做",
+        "只看建筑封顶年份不管朝向"
+      ],
+      "answerIndex": 1,
+      "explanation": "以物理空间舒适与安全为主，理性看待传统符号周期模型。"
+    },
+    {
+      "id": "q-14-01",
+      "stage": "05",
+      "lessonId": "05-01",
+      "topic": "宏村水系案例",
+      "question": "安徽宏村顺应西北高东南低地势修建“水圳—月沼—南湖”三级活水网，印证了哪位宋代学者的核心思想？",
+      "options": [
+        "蔡元定《发微论》的《饶减》《裁成》（裁成辅相）",
+        "赵九峰的命卦公式",
+        "鲁班尺吉凶寸数",
+        "蒋大鸿的替卦口诀"
+      ],
+      "answerIndex": 0,
+      "explanation": "宏村以巧思人工工程弥补原本无穿村活水的微瑕，实现给排水、消防、降温与美学六重功能。"
+    },
+    {
+      "id": "q-14-02",
+      "stage": "05",
+      "lessonId": "05-01",
+      "topic": "北京城宏观选址",
+      "question": "古代北京城西北侧的燕山与太行山，在微气候上扮演了什么角色？",
+      "options": [
+        "阻断东南海风使夏季更闷热",
+        "构成巨大防风屏障，削弱冬季来自北方的强冷风与风沙",
+        "制造人工温泉",
+        "没有任何生态作用"
+      ],
+      "answerIndex": 1,
+      "explanation": "呼应《葬书》“千尺为势”与“藏风”，是宏大尺度的自然防风保温屏障。"
+    },
+    {
+      "id": "q-14-03",
+      "stage": "05",
+      "lessonId": "05-01",
+      "topic": "《周礼·考工记》礼制",
+      "question": "北京城布局除自然山水外，还叠合了《周礼·考工记》的哪项经典礼制格局？",
+      "options": [
+        "左祖右社，前朝后市",
+        "西山北湖，随机散布",
+        "环形无轴线规划",
+        "全部面向正北"
+      ],
+      "answerIndex": 0,
+      "explanation": "紫禁城东设太庙（左祖）、西设社稷坛（右社），前朝后市并贯穿南北中轴线。"
+    },
+    {
+      "id": "q-15-01",
+      "stage": "05",
+      "lessonId": "05-02",
+      "topic": "穿堂煞转译",
+      "question": "现代住宅常说的“穿堂煞”（入户门正对大阳台），从建筑物理与心理角度看实际是什么问题？",
+      "options": [
+        "会招来超自然鬼神",
+        "强穿堂风（冬灌冷风）且入户隐私一览无余、缺乏缓冲感",
+        "会导致混凝土钢筋生锈",
+        "会降低楼层海拔"
+      ],
+      "answerIndex": 1,
+      "explanation": "通过通透玄关、屏风、鞋柜或绿植软隔断缓冲气流与视线即可轻松化解。"
+    },
+    {
+      "id": "q-15-02",
+      "stage": "05",
+      "lessonId": "05-02",
+      "topic": "天斩煞物理效应",
+      "question": "两栋高楼之间极窄缝隙正对窗户（俗称“天斩煞”），对应现代城市风环境学中的什么效应？",
+      "options": [
+        "温室效应",
+        "城市峡谷效应（狭管效应）",
+        "热岛效应",
+        "多普勒效应"
+      ],
+      "answerIndex": 1,
+      "explanation": "气流挤过狭缝会局部加速、产生较大风压与风噪，并带来视觉割裂压迫感。"
+    },
+    {
+      "id": "q-15-03",
+      "stage": "05",
+      "lessonId": "05-02",
+      "topic": "缺角焦虑去魅",
+      "question": "对“现代高层户型缺西北角就必然伤父亲运势”的说法，最科学的评估角度是？",
+      "options": [
+        "马上卖房搬走",
+        "在西北角挂三面八卦镜",
+        "将其还原为异形户型是否浪费面积、影响采光通风与家具摆放，而非诅咒家庭成员",
+        "用红漆刷满整面墙"
+      ],
+      "answerIndex": 2,
+      "explanation": "缺角伤某成员属于把八卦家族取象机械套入现代户型的过度附会，关注实际居住舒适度才是根本。"
+    },
+    {
+      "id": "q-15-04",
+      "stage": "05",
+      "lessonId": "05-02",
+      "topic": "理性看房硬指标",
+      "question": "按本课程「10 项理性看房打分清单」，以下哪一项属于直接影响冬季保温与情绪健康的“核心硬指标”？",
+      "options": [
+        "开发商办公室朝向",
+        "主卧与客厅朝南，冬季正午阳光直入充足且南北通透、关窗安静",
+        "门框宽高是否刚好压在鲁班尺“财”字上",
+        "小区名称有几个字"
+      ],
+      "answerIndex": 1,
+      "explanation": "日照朝向、自然通风、楼间距视野、隔音防风与干湿防霉才是真正决定居住品质的底层硬指标。"
     }
   ],
   "referenceTools": {

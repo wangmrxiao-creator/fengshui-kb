@@ -44,21 +44,21 @@ const STAGES = [
     code: '03',
     title: '阳宅文献专题（再 3）',
     subtitle: '《黄帝宅经》《阳宅三要》《八宅明镜》《阳宅十书》',
-    status: 'planned'
+    status: 'ready'
   },
   {
     id: 'stage-4',
     code: '04',
     title: '理气体系对比',
     subtitle: '三合派 vs 三元玄空派',
-    status: 'planned'
+    status: 'ready'
   },
   {
     id: 'stage-5',
     code: '05',
     title: '跨学科与实景案例',
     subtitle: '古村落 · 古都选址 · 现代住宅',
-    status: 'planned'
+    status: 'ready'
   }
 ];
 
@@ -134,6 +134,26 @@ const DOC_MANIFEST = [
     isLesson: true
   },
   {
+    id: '02-04',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/04-雪心赋精选精读.md',
+    title: '04 · 《雪心赋》精选精读',
+    shortTitle: '雪心赋精读',
+    category: '阶段二',
+    readMinutes: 7,
+    isLesson: true
+  },
+  {
+    id: '02-05',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/05-撼龙经疑龙经精选导读.md',
+    title: '05 · 《撼龙经》《疑龙经》精选导读',
+    shortTitle: '撼龙疑龙经',
+    category: '阶段二',
+    readMinutes: 8,
+    isLesson: true
+  },
+  {
     id: '02-readme',
     stageId: 'stage-2',
     relPath: '02-原典总纲与形势派/README.md',
@@ -142,6 +162,36 @@ const DOC_MANIFEST = [
     category: '阶段二',
     readMinutes: 3,
     isLesson: false
+  },
+  {
+    id: '03-01',
+    stageId: 'stage-3',
+    relPath: '03-阳宅文献专题/01-黄帝宅经选段精读.md',
+    title: '01 · 《黄帝宅经》选段精读',
+    shortTitle: '黄帝宅经',
+    category: '阶段三',
+    readMinutes: 7,
+    isLesson: true
+  },
+  {
+    id: '03-02',
+    stageId: 'stage-3',
+    relPath: '03-阳宅文献专题/02-阳宅三要与八宅明镜精读.md',
+    title: '02 · 《阳宅三要》与《八宅明镜》精读',
+    shortTitle: '八宅三要',
+    category: '阶段三',
+    readMinutes: 9,
+    isLesson: true
+  },
+  {
+    id: '03-03',
+    stageId: 'stage-3',
+    relPath: '03-阳宅文献专题/03-阳宅十书与传统民居空间精读.md',
+    title: '03 · 《阳宅十书》与传统民居空间精读',
+    shortTitle: '阳宅十书',
+    category: '阶段三',
+    readMinutes: 7,
+    isLesson: true
   },
   {
     id: '03-readme',
@@ -154,6 +204,36 @@ const DOC_MANIFEST = [
     isLesson: false
   },
   {
+    id: '04-01',
+    stageId: 'stage-4',
+    relPath: '04-理气体系对比/01-三合派框架拆解-地理五诀.md',
+    title: '01 · 三合派框架拆解：《地理五诀》',
+    shortTitle: '三合地理五诀',
+    category: '阶段四',
+    readMinutes: 8,
+    isLesson: true
+  },
+  {
+    id: '04-02',
+    stageId: 'stage-4',
+    relPath: '04-理气体系对比/02-三元玄空派框架拆解.md',
+    title: '02 · 三元玄空派框架拆解',
+    shortTitle: '三元玄空飞星',
+    category: '阶段四',
+    readMinutes: 9,
+    isLesson: true
+  },
+  {
+    id: '04-03',
+    stageId: 'stage-4',
+    relPath: '04-理气体系对比/03-四大流派同案横评专题.md',
+    title: '03 · 四大流派同案横评专题',
+    shortTitle: '四派同案横评',
+    category: '阶段四',
+    readMinutes: 7,
+    isLesson: true
+  },
+  {
     id: '04-readme',
     stageId: 'stage-4',
     relPath: '04-理气体系对比/README.md',
@@ -162,6 +242,26 @@ const DOC_MANIFEST = [
     category: '阶段四',
     readMinutes: 3,
     isLesson: false
+  },
+  {
+    id: '05-01',
+    stageId: 'stage-5',
+    relPath: '05-跨学科与实景案例/01-古村落与古都选址实景复盘.md',
+    title: '01 · 古村落与古都选址实景复盘',
+    shortTitle: '宏村与北京',
+    category: '阶段五',
+    readMinutes: 8,
+    isLesson: true
+  },
+  {
+    id: '05-02',
+    stageId: 'stage-5',
+    relPath: '05-跨学科与实景案例/02-现代城市高层住宅批判性复盘指南.md',
+    title: '02 · 现代城市高层住宅批判性复盘指南',
+    shortTitle: '现代看房指南',
+    category: '阶段五',
+    readMinutes: 8,
+    isLesson: true
   },
   {
     id: '05-readme',
@@ -724,7 +824,7 @@ function build() {
     meta: {
       appName: '堪舆精读',
       subtitle: '中国风水学文献精读与随身巩固',
-      version: '1.3.0',
+      version: '2.0.0',
       builtAt: new Date().toISOString(),
       docCount: docs.length,
       lessonCount: docs.filter((d) => d.isLesson).length,
