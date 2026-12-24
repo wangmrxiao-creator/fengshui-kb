@@ -154,6 +154,16 @@ const DOC_MANIFEST = [
     isLesson: true
   },
   {
+    id: '02-06',
+    stageId: 'stage-2',
+    relPath: '02-原典总纲与形势派/06-形势派实战操作手册.md',
+    title: '06 · 形势派（峦头）实战操作手册',
+    shortTitle: '形势实操手册',
+    category: '阶段二',
+    readMinutes: 10,
+    isLesson: true
+  },
+  {
     id: '02-readme',
     stageId: 'stage-2',
     relPath: '02-原典总纲与形势派/README.md',
@@ -177,10 +187,10 @@ const DOC_MANIFEST = [
     id: '03-02',
     stageId: 'stage-3',
     relPath: '03-阳宅文献专题/02-阳宅三要与八宅明镜精读.md',
-    title: '02 · 《阳宅三要》与《八宅明镜》精读',
-    shortTitle: '八宅三要',
+    title: '02 · 《阳宅三要》与《八宅明镜》实操手册',
+    shortTitle: '八宅实操手册',
     category: '阶段三',
-    readMinutes: 9,
+    readMinutes: 14,
     isLesson: true
   },
   {
@@ -207,30 +217,30 @@ const DOC_MANIFEST = [
     id: '04-01',
     stageId: 'stage-4',
     relPath: '04-理气体系对比/01-三合派框架拆解-地理五诀.md',
-    title: '01 · 三合派框架拆解：《地理五诀》',
-    shortTitle: '三合地理五诀',
+    title: '01 · 三合派手把手实操手册（《地理五诀》）',
+    shortTitle: '三合实操手册',
     category: '阶段四',
-    readMinutes: 8,
+    readMinutes: 15,
     isLesson: true
   },
   {
     id: '04-02',
     stageId: 'stage-4',
     relPath: '04-理气体系对比/02-三元玄空派框架拆解.md',
-    title: '02 · 三元玄空派框架拆解',
-    shortTitle: '三元玄空飞星',
+    title: '02 · 三元玄空飞星手把手排盘手册',
+    shortTitle: '玄空排盘手册',
     category: '阶段四',
-    readMinutes: 9,
+    readMinutes: 16,
     isLesson: true
   },
   {
     id: '04-03',
     stageId: 'stage-4',
     relPath: '04-理气体系对比/03-四大流派同案横评专题.md',
-    title: '03 · 四大流派同案横评专题',
+    title: '03 · 四大流派同案横评（真实操作全景）',
     shortTitle: '四派同案横评',
     category: '阶段四',
-    readMinutes: 7,
+    readMinutes: 12,
     isLesson: true
   },
   {
@@ -824,7 +834,7 @@ function build() {
     meta: {
       appName: '堪舆精读',
       subtitle: '中国风水学文献精读与随身巩固',
-      version: '2.0.0',
+      version: '2.1.0',
       builtAt: new Date().toISOString(),
       docCount: docs.length,
       lessonCount: docs.filter((d) => d.isLesson).length,
