@@ -1,0 +1,204 @@
+{
+  "mountains": [
+    { "name": "子", "pinyin": "zǐ", "start": 352.5, "end": 7.5, "center": 0, "trigram": "坎", "direction": "正北", "category": "地支", "yuanLong": "天元龙" },
+    { "name": "癸", "pinyin": "guǐ", "start": 7.5, "end": 22.5, "center": 15, "trigram": "坎", "direction": "正北偏东", "category": "天干", "yuanLong": "人元龙" },
+    { "name": "丑", "pinyin": "chǒu", "start": 22.5, "end": 37.5, "center": 30, "trigram": "艮", "direction": "东北偏北", "category": "地支", "yuanLong": "地元龙" },
+    { "name": "艮", "pinyin": "gèn", "start": 37.5, "end": 52.5, "center": 45, "trigram": "艮", "direction": "东北", "category": "四维卦", "yuanLong": "天元龙" },
+    { "name": "寅", "pinyin": "yín", "start": 52.5, "end": 67.5, "center": 60, "trigram": "艮", "direction": "东北偏东", "category": "地支", "yuanLong": "人元龙" },
+    { "name": "甲", "pinyin": "jiǎ", "start": 67.5, "end": 82.5, "center": 75, "trigram": "震", "direction": "正东偏北", "category": "天干", "yuanLong": "地元龙" },
+    { "name": "卯", "pinyin": "mǎo", "start": 82.5, "end": 97.5, "center": 90, "trigram": "震", "direction": "正东", "category": "地支", "yuanLong": "天元龙" },
+    { "name": "乙", "pinyin": "yǐ", "start": 97.5, "end": 112.5, "center": 105, "trigram": "震", "direction": "正东偏南", "category": "天干", "yuanLong": "人元龙" },
+    { "name": "辰", "pinyin": "chén", "start": 112.5, "end": 127.5, "center": 120, "trigram": "巽", "direction": "东南偏东", "category": "地支", "yuanLong": "地元龙" },
+    { "name": "巽", "pinyin": "xùn", "start": 127.5, "end": 142.5, "center": 135, "trigram": "巽", "direction": "东南", "category": "四维卦", "yuanLong": "天元龙" },
+    { "name": "巳", "pinyin": "sì", "start": 142.5, "end": 157.5, "center": 150, "trigram": "巽", "direction": "东南偏南", "category": "地支", "yuanLong": "人元龙" },
+    { "name": "丙", "pinyin": "bǐng", "start": 157.5, "end": 172.5, "center": 165, "trigram": "离", "direction": "正南偏东", "category": "天干", "yuanLong": "地元龙" },
+    { "name": "午", "pinyin": "wǔ", "start": 172.5, "end": 187.5, "center": 180, "trigram": "离", "direction": "正南", "category": "地支", "yuanLong": "天元龙" },
+    { "name": "丁", "pinyin": "dīng", "start": 187.5, "end": 202.5, "center": 195, "trigram": "离", "direction": "正南偏西", "category": "天干", "yuanLong": "人元龙" },
+    { "name": "未", "pinyin": "wèi", "start": 202.5, "end": 217.5, "center": 210, "trigram": "坤", "direction": "西南偏南", "category": "地支", "yuanLong": "地元龙" },
+    { "name": "坤", "pinyin": "kūn", "start": 217.5, "end": 232.5, "center": 225, "trigram": "坤", "direction": "西南", "category": "四维卦", "yuanLong": "天元龙" },
+    { "name": "申", "pinyin": "shēn", "start": 232.5, "end": 247.5, "center": 240, "trigram": "坤", "direction": "西南偏西", "category": "地支", "yuanLong": "人元龙" },
+    { "name": "庚", "pinyin": "gēng", "start": 247.5, "end": 262.5, "center": 255, "trigram": "兑", "direction": "正西偏南", "category": "天干", "yuanLong": "地元龙" },
+    { "name": "酉", "pinyin": "yǒu", "start": 262.5, "end": 277.5, "center": 270, "trigram": "兑", "direction": "正西", "category": "地支", "yuanLong": "天元龙" },
+    { "name": "辛", "pinyin": "xīn", "start": 277.5, "end": 292.5, "center": 285, "trigram": "兑", "direction": "正西偏北", "category": "天干", "yuanLong": "人元龙" },
+    { "name": "戌", "pinyin": "xū", "start": 292.5, "end": 307.5, "center": 300, "trigram": "乾", "direction": "西北偏西", "category": "地支", "yuanLong": "地元龙" },
+    { "name": "乾", "pinyin": "qián", "start": 307.5, "end": 322.5, "center": 315, "trigram": "乾", "direction": "西北", "category": "四维卦", "yuanLong": "天元龙" },
+    { "name": "亥", "pinyin": "hài", "start": 322.5, "end": 337.5, "center": 330, "trigram": "乾", "direction": "西北偏北", "category": "地支", "yuanLong": "人元龙" },
+    { "name": "壬", "pinyin": "rén", "start": 337.5, "end": 352.5, "center": 345, "trigram": "坎", "direction": "正北偏西", "category": "天干", "yuanLong": "地元龙" }
+  ],
+  "luoshuGrid": [
+    { "id": "ht-xun", "trigram": "巽", "symbol": "☴", "number": 4, "direction": "东南", "nature": "风", "family": "长女", "element": "木", "mountains": "辰、巽、巳", "season": "春夏之交", "xiantianCounterpart": "先天同位为「兑（2 · 泽）」；后天巽卦的先天本位在西南。" },
+    { "id": "ht-li", "trigram": "离", "symbol": "☲", "number": 9, "direction": "正南", "nature": "火", "family": "中女", "element": "火", "mountains": "丙、午、丁", "season": "夏", "xiantianCounterpart": "先天同位为「乾（1 · 天）」；后天离卦的先天本位在正东。" },
+    { "id": "ht-kun", "trigram": "坤", "symbol": "☷", "number": 2, "direction": "西南", "nature": "地", "family": "老母", "element": "土", "mountains": "未、坤、申", "season": "夏秋之交", "xiantianCounterpart": "先天同位为「巽（5 · 风）」；后天坤卦的先天本位在正北。" },
+    { "id": "ht-zhen", "trigram": "震", "symbol": "☳", "number": 3, "direction": "正东", "nature": "雷", "family": "长男", "element": "木", "mountains": "甲、卯、乙", "season": "春", "xiantianCounterpart": "先天同位为「离（3 · 火）」；后天震卦的先天本位在东北。" },
+    { "id": "ht-center", "trigram": "中", "symbol": "✦", "number": 5, "direction": "中央", "nature": "太极", "family": "枢纽", "element": "土", "mountains": "戊己居中央", "season": "统摄四季", "xiantianCounterpart": "洛书五居中宫（五黄），玄空排盘与紫白飞星均从中宫起飞。" },
+    { "id": "ht-dui", "trigram": "兑", "symbol": "☱", "number": 7, "direction": "正西", "nature": "泽", "family": "少女", "element": "金", "mountains": "庚、酉、辛", "season": "秋", "xiantianCounterpart": "先天同位为「坎（6 · 水）」；后天兑卦的先天本位在东南。" },
+    { "id": "ht-gen", "trigram": "艮", "symbol": "☶", "number": 8, "direction": "东北", "nature": "山", "family": "少男", "element": "土", "mountains": "丑、艮、寅", "season": "冬春之交", "xiantianCounterpart": "先天同位为「震（4 · 雷）」；后天艮卦的先天本位在西北。" },
+    { "id": "ht-kan", "trigram": "坎", "symbol": "☵", "number": 1, "direction": "正北", "nature": "水", "family": "中男", "element": "水", "mountains": "壬、子、癸", "season": "冬", "xiantianCounterpart": "先天同位为「坤（8 · 地）」；后天坎卦的先天本位在正西。" },
+    { "id": "ht-qian", "trigram": "乾", "symbol": "☰", "number": 6, "direction": "西北", "nature": "天", "family": "老父", "element": "金", "mountains": "戌、乾、亥", "season": "秋冬之交", "xiantianCounterpart": "先天同位为「艮（7 · 山）」；后天乾卦的先天本位在正南。" }
+  ],
+  "xiantianGrid": [
+    { "id": "xt-dui", "trigram": "兑", "symbol": "☱", "number": 2, "direction": "东南", "nature": "泽", "family": "少女", "element": "金", "pair": "山泽通气（兑 2 ↔ 艮 7，和 = 9）", "note": "先天东南为兑，后天此位演变为巽（4）。" },
+    { "id": "xt-qian", "trigram": "乾", "symbol": "☰", "number": 1, "direction": "正南", "nature": "天", "family": "老父", "element": "金", "pair": "天地定位（乾 1 ↔ 坤 8，和 = 9）", "note": "纯阳三连居正南，象征阳气极盛；后天此位为离（9）。" },
+    { "id": "xt-xun", "trigram": "巽", "symbol": "☴", "number": 5, "direction": "西南", "nature": "风", "family": "长女", "element": "木", "pair": "雷风相薄（巽 5 ↔ 震 4，和 = 9）", "note": "先天西南为巽，后天此位演变为坤（2）。" },
+    { "id": "xt-li", "trigram": "离", "symbol": "☲", "number": 3, "direction": "正东", "nature": "火 / 日", "family": "中女", "element": "火", "pair": "水火不相射（离 3 ↔ 坎 6，和 = 9）", "note": "日出东方故离居东；后天此位演变为震（3）。" },
+    { "id": "xt-center", "trigram": "太极", "symbol": "☯", "number": "—", "direction": "中央", "nature": "阴阳平衡", "family": "本体", "element": "—", "pair": "相对两卦序数之和皆为 9", "note": "先天八卦重在表达静态对称的宇宙原型，称为「体」。" },
+    { "id": "xt-kan", "trigram": "坎", "symbol": "☵", "number": 6, "direction": "正西", "nature": "水 / 月", "family": "中男", "element": "水", "pair": "水火不相射（坎 6 ↔ 离 3，和 = 9）", "note": "月生西方故坎居西；后天此位演变为兑（7）。" },
+    { "id": "xt-zhen", "trigram": "震", "symbol": "☳", "number": 4, "direction": "东北", "nature": "雷", "family": "长男", "element": "木", "pair": "雷风相薄（震 4 ↔ 巽 5，和 = 9）", "note": "阳气初动于东北；后天此位演变为艮（8）。" },
+    { "id": "xt-kun", "trigram": "坤", "symbol": "☷", "number": 8, "direction": "正北", "nature": "地", "family": "老母", "element": "土", "pair": "天地定位（坤 8 ↔ 乾 1，和 = 9）", "note": "纯阴六断居正北，与乾相对；后天此位为坎（1）。" },
+    { "id": "xt-gen", "trigram": "艮", "symbol": "☶", "number": 7, "direction": "西北", "nature": "山", "family": "少男", "element": "土", "pair": "山泽通气（艮 7 ↔ 兑 2，和 = 9）", "note": "先天西北为艮，后天此位演变为乾（6）。" }
+  ],
+  "hetuItems": [
+    { "id": "hetu-south", "position": "正南（上）", "numbers": "二 · 七", "sheng": "地二生火", "cheng": "天七成之", "slogan": "二七同道", "element": "火", "gridArea": "south" },
+    { "id": "hetu-east", "position": "正东（左）", "numbers": "三 · 八", "sheng": "天三生木", "cheng": "地八成之", "slogan": "三八为朋", "element": "木", "gridArea": "east" },
+    { "id": "hetu-center", "position": "中央（中）", "numbers": "五 · 十", "sheng": "天五生土", "cheng": "地十成之", "slogan": "五十同途", "element": "土", "gridArea": "center" },
+    { "id": "hetu-west", "position": "正西（右）", "numbers": "四 · 九", "sheng": "地四生金", "cheng": "天九成之", "slogan": "四九为友", "element": "金", "gridArea": "west" },
+    { "id": "hetu-north", "position": "正北（下）", "numbers": "一 · 六", "sheng": "天一生水", "cheng": "地六成之", "slogan": "一六共宗", "element": "水", "gridArea": "north" }
+  ],
+  "wuxing": [
+    {
+      "name": "木",
+      "color": "#3a6b5c",
+      "direction": "东",
+      "generates": "火",
+      "generatedBy": "水",
+      "controls": "土",
+      "controlledBy": "金",
+      "seasonStatus": { "春": "旺", "夏": "休", "四季末": "囚", "秋": "死", "冬": "相" },
+      "starPeak": "木星峰：高直耸立、身形修长、顶圆如笔或树干（陡峭孤峰、柱状岩峰、笋峰）。"
+    },
+    {
+      "name": "火",
+      "color": "#b53a30",
+      "direction": "南",
+      "generates": "土",
+      "generatedBy": "木",
+      "controls": "金",
+      "controlledBy": "水",
+      "seasonStatus": { "春": "相", "夏": "旺", "四季末": "休", "秋": "囚", "冬": "死" },
+      "starPeak": "火星峰：尖锐峭拔、上尖下阔如火焰升腾或三角锥（尖顶角峰、陡峭三角形山峰）。"
+    },
+    {
+      "name": "土",
+      "color": "#b0741a",
+      "direction": "中",
+      "generates": "金",
+      "generatedBy": "火",
+      "controls": "水",
+      "controlledBy": "木",
+      "seasonStatus": { "春": "死", "夏": "相", "四季末": "旺", "秋": "休", "冬": "囚" },
+      "starPeak": "土星峰：顶部平坦、厚重端方如屏风、仓库或「一」字形（平顶山、台地、桌状山）。"
+    },
+    {
+      "name": "金",
+      "color": "#8a7a56",
+      "direction": "西",
+      "generates": "水",
+      "generatedBy": "土",
+      "controls": "木",
+      "controlledBy": "火",
+      "seasonStatus": { "春": "囚", "夏": "死", "四季末": "相", "秋": "旺", "冬": "休" },
+      "starPeak": "金星峰：轮廓浑圆平滑，如倒扣之钟、锅或馒头（圆顶丘陵、侵蚀成熟的穹隆山）。"
+    },
+    {
+      "name": "水",
+      "color": "#2f5f8a",
+      "direction": "北",
+      "generates": "木",
+      "generatedBy": "金",
+      "controls": "火",
+      "controlledBy": "土",
+      "seasonStatus": { "春": "休", "夏": "囚", "四季末": "死", "秋": "相", "冬": "旺" },
+      "starPeak": "水星峰：起伏蜿蜒、低缓流动如波浪或蛇行（连绵丘陵波浪、曲折山脊线）。"
+    }
+  ],
+  "stems": [
+    { "name": "甲", "pinyin": "jiǎ", "yinyang": "阳", "element": "木", "direction": "东", "combineWith": "己", "combineResult": "土", "combineName": "中正之合" },
+    { "name": "乙", "pinyin": "yǐ", "yinyang": "阴", "element": "木", "direction": "东", "combineWith": "庚", "combineResult": "金", "combineName": "仁义之合" },
+    { "name": "丙", "pinyin": "bǐng", "yinyang": "阳", "element": "火", "direction": "南", "combineWith": "辛", "combineResult": "水", "combineName": "威制之合" },
+    { "name": "丁", "pinyin": "dīng", "yinyang": "阴", "element": "火", "direction": "南", "combineWith": "壬", "combineResult": "木", "combineName": "淫慝之合" },
+    { "name": "戊", "pinyin": "wù", "yinyang": "阳", "element": "土", "direction": "中（不入二十四山）", "combineWith": "癸", "combineResult": "火", "combineName": "无情之合" },
+    { "name": "己", "pinyin": "jǐ", "yinyang": "阴", "element": "土", "direction": "中（不入二十四山）", "combineWith": "甲", "combineResult": "土", "combineName": "中正之合" },
+    { "name": "庚", "pinyin": "gēng", "yinyang": "阳", "element": "金", "direction": "西", "combineWith": "乙", "combineResult": "金", "combineName": "仁义之合" },
+    { "name": "辛", "pinyin": "xīn", "yinyang": "阴", "element": "金", "direction": "西", "combineWith": "丙", "combineResult": "水", "combineName": "威制之合" },
+    { "name": "壬", "pinyin": "rén", "yinyang": "阳", "element": "水", "direction": "北", "combineWith": "丁", "combineResult": "木", "combineName": "淫慝之合" },
+    { "name": "癸", "pinyin": "guǐ", "yinyang": "阴", "element": "水", "direction": "北", "combineWith": "戊", "combineResult": "火", "combineName": "无情之合" }
+  ],
+  "branches": [
+    { "name": "子", "pinyin": "zǐ", "yinyang": "阳", "element": "水", "direction": "正北", "zodiac": "鼠", "monthSolar": "十一月（大雪—小寒）", "hours": "23:00–01:00", "sanhe": "申子辰 · 水局（帝旺位）", "chong": "午", "liuhe": "丑（合土）" },
+    { "name": "丑", "pinyin": "chǒu", "yinyang": "阴", "element": "土", "direction": "东北偏北", "zodiac": "牛", "monthSolar": "十二月（小寒—立春）", "hours": "01:00–03:00", "sanhe": "巳酉丑 · 金局（墓库位）", "chong": "未", "liuhe": "子（合土）" },
+    { "name": "寅", "pinyin": "yín", "yinyang": "阳", "element": "木", "direction": "东北偏东", "zodiac": "虎", "monthSolar": "正月（立春—惊蛰）", "hours": "03:00–05:00", "sanhe": "寅午戌 · 火局（长生位）", "chong": "申", "liuhe": "亥（合木）" },
+    { "name": "卯", "pinyin": "mǎo", "yinyang": "阴", "element": "木", "direction": "正东", "zodiac": "兔", "monthSolar": "二月（惊蛰—清明）", "hours": "05:00–07:00", "sanhe": "亥卯未 · 木局（帝旺位）", "chong": "酉", "liuhe": "戌（合火）" },
+    { "name": "辰", "pinyin": "chén", "yinyang": "阳", "element": "土", "direction": "东南偏东", "zodiac": "龙", "monthSolar": "三月（清明—立夏）", "hours": "07:00–09:00", "sanhe": "申子辰 · 水局（墓库位）", "chong": "戌", "liuhe": "酉（合金）" },
+    { "name": "巳", "pinyin": "sì", "yinyang": "阴", "element": "火", "direction": "东南偏南", "zodiac": "蛇", "monthSolar": "四月（立夏—芒种）", "hours": "09:00–11:00", "sanhe": "巳酉丑 · 金局（长生位）", "chong": "亥", "liuhe": "申（合水）" },
+    { "name": "午", "pinyin": "wǔ", "yinyang": "阳", "element": "火", "direction": "正南", "zodiac": "马", "monthSolar": "五月（芒种—小暑）", "hours": "11:00–13:00", "sanhe": "寅午戌 · 火局（帝旺位）", "chong": "子", "liuhe": "未（合土）" },
+    { "name": "未", "pinyin": "wèi", "yinyang": "阴", "element": "土", "direction": "西南偏南", "zodiac": "羊", "monthSolar": "六月（小暑—立秋）", "hours": "13:00–15:00", "sanhe": "亥卯未 · 木局（墓库位）", "chong": "丑", "liuhe": "午（合土）" },
+    { "name": "申", "pinyin": "shēn", "yinyang": "阳", "element": "金", "direction": "西南偏西", "zodiac": "猴", "monthSolar": "七月（立秋—白露）", "hours": "15:00–17:00", "sanhe": "申子辰 · 水局（长生位）", "chong": "寅", "liuhe": "巳（合水）" },
+    { "name": "酉", "pinyin": "yǒu", "yinyang": "阴", "element": "金", "direction": "正西", "zodiac": "鸡", "monthSolar": "八月（白露—寒露）", "hours": "17:00–19:00", "sanhe": "巳酉丑 · 金局（帝旺位）", "chong": "卯", "liuhe": "辰（合金）" },
+    { "name": "戌", "pinyin": "xū", "yinyang": "阳", "element": "土", "direction": "西北偏西", "zodiac": "狗", "monthSolar": "九月（寒露—立冬）", "hours": "19:00–21:00", "sanhe": "寅午戌 · 火局（墓库位）", "chong": "辰", "liuhe": "卯（合火）" },
+    { "name": "亥", "pinyin": "hài", "yinyang": "阴", "element": "水", "direction": "西北偏北", "zodiac": "猪", "monthSolar": "十月（立冬—大雪）", "hours": "21:00–23:00", "sanhe": "亥卯未 · 木局（长生位）", "chong": "巳", "liuhe": "寅（合木）" }
+  ],
+  "pronunciations": [
+    { "group": "天干", "char": "壬", "pinyin": "rén", "tip": "同“人”，阳水，坎卦地元龙" },
+    { "group": "天干", "char": "癸", "pinyin": "guǐ", "tip": "同“鬼”，阴水，坎卦人元龙" },
+    { "group": "天干", "char": "庚", "pinyin": "gēng", "tip": "阳金，兑卦地元龙" },
+    { "group": "天干", "char": "丙", "pinyin": "bǐng", "tip": "阳火，离卦地元龙" },
+    { "group": "地支", "char": "寅", "pinyin": "yín", "tip": "同“银”，东北偏东，正月" },
+    { "group": "地支", "char": "卯", "pinyin": "mǎo", "tip": "正东木，勿读 liǔ" },
+    { "group": "地支", "char": "辰", "pinyin": "chén", "tip": "东南偏东，龙" },
+    { "group": "地支", "char": "巳", "pinyin": "sì", "tip": "同“四”，蛇；勿与己/已混" },
+    { "group": "地支", "char": "未", "pinyin": "wèi", "tip": "西南偏南，羊" },
+    { "group": "地支", "char": "酉", "pinyin": "yǒu", "tip": "同“友”，正西金，鸡" },
+    { "group": "地支", "char": "戌", "pinyin": "xū", "tip": "同“虚”，狗；勿读 wù（戊）" },
+    { "group": "地支", "char": "亥", "pinyin": "hài", "tip": "同“害”，西北偏北，猪" },
+    { "group": "八卦", "char": "乾", "pinyin": "qián", "tip": "西北老父；作“干湿”才读 gān" },
+    { "group": "八卦", "char": "坤", "pinyin": "kūn", "tip": "西南老母，属土" },
+    { "group": "八卦", "char": "艮", "pinyin": "gèn", "tip": "东北少男，属土；勿读 gēn" },
+    { "group": "八卦", "char": "巽", "pinyin": "xùn", "tip": "同“训”，东南长女，属木" },
+    { "group": "八卦", "char": "坎", "pinyin": "kǎn", "tip": "正北中男，属水" },
+    { "group": "八卦", "char": "离", "pinyin": "lí", "tip": "正南中女，属火" },
+    { "group": "八卦", "char": "震", "pinyin": "zhèn", "tip": "正东长男，属木" },
+    { "group": "八卦", "char": "兑", "pinyin": "duì", "tip": "正西少女，属金" },
+    { "group": "术语", "char": "堪舆", "pinyin": "kān yú", "tip": "风水古典正名，天地之道" },
+    { "group": "术语", "char": "峦头", "pinyin": "luán tóu", "tip": "即形势派，重山水实体" },
+    { "group": "术语", "char": "穴", "pinyin": "xué", "tip": "山脉生气聚结之处" },
+    { "group": "术语", "char": "砂", "pinyin": "shā", "tip": "穴场四周护卫的小山丘" },
+    { "group": "术语", "char": "煞", "pinyin": "shà", "tip": "冲射或不利环境态势" }
+  ],
+  "mnemonics": [
+    {
+      "id": "mn-24",
+      "title": "二十四山顺口溜（顺时针）",
+      "category": "罗盘刻度",
+      "text": "壬子癸，丑艮寅，甲卯乙，辰巽巳，丙午丁，未坤申，庚酉辛，戌乾亥。",
+      "clozeKeywords": ["壬子癸", "丑艮寅", "辰巽巳", "未坤申", "戌乾亥"]
+    },
+    {
+      "id": "mn-luoshu",
+      "title": "洛书九宫口诀",
+      "category": "河洛数理",
+      "text": "戴九履一，左三右七，二四为肩，六八为足，五居中央。",
+      "clozeKeywords": ["戴九履一", "左三右七", "二四为肩", "六八为足"]
+    },
+    {
+      "id": "mn-hetu",
+      "title": "河图五行生成诀",
+      "category": "河洛数理",
+      "text": "一六共宗（北水），二七同道（南火），三八为朋（东木），四九为友（西金），五十同途（中土）。",
+      "clozeKeywords": ["一六共宗", "二七同道", "三八为朋", "四九为友", "五十同途"]
+    },
+    {
+      "id": "mn-needles",
+      "title": "罗盘三盘三针分工诀",
+      "category": "罗盘刻度",
+      "text": "地盘正针格龙立向，人盘中针（左偏 7.5°）消砂，天盘缝针（右偏 7.5°）纳水。",
+      "clozeKeywords": ["格龙立向", "消砂", "纳水"]
+    },
+    {
+      "id": "mn-bagua",
+      "title": "八卦取象歌（朱熹）",
+      "category": "八卦基础",
+      "text": "乾三连，坤六断，震仰盂，艮覆碗，离中虚，坎中满，兑上缺，巽下断。",
+      "clozeKeywords": ["震仰盂", "艮覆碗", "离中虚", "坎中满", "兑上缺", "巽下断"]
+    }
+  ]
+}

@@ -2,6 +2,8 @@
  * 堪舆精读 · 移动端 PWA 交互核心（零外部依赖 ES Module）
  */
 
+import { renderToolsView, stopCompassSensor } from './tools.js';
+
 const STORAGE_KEY = 'fengshui_kb_state_v1';
 const FONT_ORDER = ['sm', 'md', 'lg'];
 const FONT_LABELS = { sm: 'A-', md: 'A', lg: 'A+' };
@@ -172,7 +174,8 @@ function getDoc(id) {
 }
 
 function switchTab(tab, options = {}) {
-  if (!['plan', 'read', 'practice', 'glossary'].includes(tab)) return;
+  if (!['plan', 'read', 'practice', 'tools', 'glossary'].includes(tab)) return;
+  if (tab !== 'tools') stopCompassSensor();
   clearTimeout(scrollSaveTimer);
   activeTab = tab;
   for (const sec of document.querySelectorAll('.tab-view')) {
@@ -191,6 +194,7 @@ function switchTab(tab, options = {}) {
     plan: '五阶段学习路线与打卡',
     read: '原典讲义阅读器',
     practice: '测验 · 错题 · 闪卡',
+    tools: '模拟罗盘与核心速查',
     glossary: '随身术语速查辞典'
   };
   if (sub) sub.textContent = subMap[tab] || '随身学习空间';
@@ -209,6 +213,9 @@ function switchTab(tab, options = {}) {
     requestAnimationFrame(() => window.scrollTo(0, savedY));
   } else if (tab === 'practice') {
     renderPractice();
+    if (!options.keepScroll) window.scrollTo(0, 0);
+  } else if (tab === 'tools') {
+    renderToolsView(document.getElementById('view-tools'), bundle, { showToast });
     if (!options.keepScroll) window.scrollTo(0, 0);
   } else if (tab === 'glossary') {
     renderGlossary();

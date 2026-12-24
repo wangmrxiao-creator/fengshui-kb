@@ -645,22 +645,68 @@ function build() {
     }
   }
 
+  // 3.5 校验随身工具静态参考数据
+  const toolsPath = path.join(ROOT, 'data/reference-tools.json');
+  if (!fs.existsSync(toolsPath)) {
+    throw new Error('缺失随身工具数据: data/reference-tools.json');
+  }
+  const referenceTools = JSON.parse(fs.readFileSync(toolsPath, 'utf8'));
+  const mList = referenceTools.mountains;
+  if (!Array.isArray(mList) || mList.length !== 24) {
+    throw new Error(`mountains 必须为 24 项，实际为 ${Array.isArray(mList) ? mList.length : '非数组'}`);
+  }
+  if (mList[0].name !== '子' || mList[0].center !== 0) {
+    throw new Error(`mountains[0] 必须为「子」(中心 0°)，实际为 ${mList[0].name}(${mList[0].center}°)`);
+  }
+  for (let idx = 0; idx < mList.length; idx += 1) {
+    const cur = mList[idx];
+    const next = mList[(idx + 1) % 24];
+    const span = (cur.end - cur.start + 360) % 360;
+    if (Math.abs(span - 15) > 1e-9) throw new Error(`二十四山跨度不为 15°: ${cur.name}`);
+    const expCenter = (cur.start + 7.5) % 360;
+    if (Math.abs(cur.center - expCenter) > 1e-9) throw new Error(`二十四山中心角错误: ${cur.name}`);
+    if (Math.abs(cur.end - next.start) > 1e-9) throw new Error(`二十四山区间不连续: ${cur.name} -> ${next.name}`);
+  }
+  if (!Array.isArray(referenceTools.luoshuGrid) || referenceTools.luoshuGrid.length !== 9) {
+    throw new Error('luoshuGrid 必须为 9 格');
+  }
+  if (!Array.isArray(referenceTools.xiantianGrid) || referenceTools.xiantianGrid.length !== 9) {
+    throw new Error('xiantianGrid 必须为 9 格');
+  }
+  if (!Array.isArray(referenceTools.wuxing) || referenceTools.wuxing.length !== 5) {
+    throw new Error('wuxing 必须为 5 项');
+  }
+  if (!Array.isArray(referenceTools.stems) || referenceTools.stems.length !== 10) {
+    throw new Error('stems 必须为 10 项');
+  }
+  if (!Array.isArray(referenceTools.branches) || referenceTools.branches.length !== 12) {
+    throw new Error('branches 必须为 12 项');
+  }
+  if (!Array.isArray(referenceTools.pronunciations) || referenceTools.pronunciations.length < 20) {
+    throw new Error('pronunciations 数量不足 20 项');
+  }
+  if (!Array.isArray(referenceTools.mnemonics) || referenceTools.mnemonics.length < 5) {
+    throw new Error('mnemonics 数量不足 5 组');
+  }
+
   // 4. 输出 bundle.json
   const bundle = {
     meta: {
       appName: '堪舆精读',
       subtitle: '中国风水学文献精读与随身巩固',
-      version: '1.0.0',
+      version: '1.1.0',
       builtAt: new Date().toISOString(),
       docCount: docs.length,
       lessonCount: docs.filter((d) => d.isLesson).length,
       glossaryCount: glossary.length,
-      quizCount: quizzes.length
+      quizCount: quizzes.length,
+      toolsVersion: '1.0.0'
     },
     stages: STAGES,
     docs,
     glossary,
-    quizzes
+    quizzes,
+    referenceTools
   };
   const bundlePath = path.join(DATA_OUT_DIR, 'bundle.json');
   fs.writeFileSync(bundlePath, JSON.stringify(bundle, null, 2), 'utf8');
@@ -694,7 +740,7 @@ function build() {
   fs.writeFileSync(path.join(ICONS_OUT_DIR, 'apple-touch-icon.png'), renderCompassIconPng(180));
 
   console.log(
-    `BUILD_OK docs=${bundle.meta.docCount} lessons=${bundle.meta.lessonCount} glossary=${bundle.meta.glossaryCount} quizzes=${bundle.meta.quizCount} bundleBytes=${fs.statSync(bundlePath).size}`
+    `BUILD_OK docs=${bundle.meta.docCount} lessons=${bundle.meta.lessonCount} glossary=${bundle.meta.glossaryCount} quizzes=${bundle.meta.quizCount} mountains=${referenceTools.mountains.length} pron=${referenceTools.pronunciations.length} bundleBytes=${fs.statSync(bundlePath).size}`
   );
 }
 

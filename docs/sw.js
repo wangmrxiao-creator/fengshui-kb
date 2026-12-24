@@ -1,9 +1,10 @@
-const CACHE_NAME = 'fengshui-kb-v1';
+const CACHE_NAME = 'fengshui-kb-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
   './app.css',
   './app.js',
+  './tools.js',
   './manifest.webmanifest',
   './data/bundle.json',
   './icons/icon.svg',
