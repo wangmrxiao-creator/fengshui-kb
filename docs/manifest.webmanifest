@@ -1,0 +1,26 @@
+{
+  "name": "堪舆精读 · 中国风水学",
+  "short_name": "堪舆精读",
+  "description": "中国风水学原典文献精读、五阶段计划打卡、随堂测验、错题本与术语闪卡",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#9E3B33",
+  "background_color": "#F7F3E9",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

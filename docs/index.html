@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-font="md">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#9E3B33" id="metaThemeColor">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="堪舆精读">
+  <meta name="description" content="中国风水学文献精读、五阶段计划打卡、随堂测验、错题本与术语闪卡">
+  <title>堪舆精读 · 中国风水学</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <span class="brand-seal" aria-hidden="true">堪</span>
+      <div class="brand-text">
+        <div class="brand-title">堪舆精读</div>
+        <div class="brand-sub" id="topbarSubtitle">随身学习空间</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button type="button" class="icon-btn" id="btnFontCycle" aria-label="切换字号" title="切换字号">A</button>
+      <button type="button" class="icon-btn" id="btnThemeToggle" aria-label="切换宣纸或夜间模式" title="切换主题">夜</button>
+    </div>
+  </header>
+
+  <main class="main-container" id="mainContainer">
+    <section id="view-plan" class="tab-view active" aria-label="学习计划"></section>
+    <section id="view-read" class="tab-view" aria-label="讲义阅读" hidden></section>
+    <section id="view-practice" class="tab-view" aria-label="测验巩固" hidden></section>
+    <section id="view-glossary" class="tab-view" aria-label="术语词典" hidden></section>
+  </main>
+
+  <nav class="tabbar" role="tablist" aria-label="底部主导航">
+    <button type="button" class="tab-item active" role="tab" aria-selected="true" data-tab="plan">
+      <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m-6 9 2 2 4-4"/></svg>
+      <span>计划</span>
+    </button>
+    <button type="button" class="tab-item" role="tab" aria-selected="false" data-tab="read">
+      <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.25C10.5 5 8.5 4.5 6 4.5S3 5 3 5v13s1.5-.5 3-.5 4.5.5 6 1.75c1.5-1.25 4.5-1.75 6-1.75s3 .5 3 .5V5s-1.5-.5-3-.5-4.5.5-6 1.75Zm0 0v13"/></svg>
+      <span>讲义</span>
+    </button>
+    <button type="button" class="tab-item" role="tab" aria-selected="false" data-tab="practice">
+      <span class="tab-icon-wrap">
+        <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.8-4.2 4.1 1 5.8L12 16.3 6.7 19l1-5.8-4.2-4.1 5.9-.8L12 3Z"/></svg>
+        <span class="tab-badge" id="wrongBadge" hidden>0</span>
+      </span>
+      <span>巩固</span>
+    </button>
+    <button type="button" class="tab-item" role="tab" aria-selected="false" data-tab="glossary">
+      <svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.3-4.3M11 19a8 8 0 1 1 0-16 8 8 0 0 1 0 16Z"/></svg>
+      <span>词典</span>
+    </button>
+  </nav>
+
+  <!-- 通用底部抽屉（讲义目录 / 章节切换） -->
+  <div class="sheet-backdrop" id="sheetBackdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-header">
+        <h2 class="sheet-title" id="sheetTitle">目录</h2>
+        <button type="button" class="icon-btn" id="btnSheetClose" aria-label="关闭">×</button>
+      </div>
+      <div class="sheet-body" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- 轻提示 Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- 隐藏导入文件输入框 -->
+  <input type="file" id="importFileInput" accept="application/json,.json" hidden>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

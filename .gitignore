@@ -1,0 +1,8 @@
+# 同步状态与流水线过程文件（仅本地保留，不提交至公开仓库）
+.gdrive-sync.json
+.agent-pipeline/
+
+# 系统与日志临时文件
+.DS_Store
+*.log
+npm-debug.log*

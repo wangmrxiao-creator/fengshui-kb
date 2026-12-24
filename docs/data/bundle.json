@@ -1,0 +1,964 @@
+{
+  "meta": {
+    "appName": "堪舆精读",
+    "subtitle": "中国风水学文献精读与随身巩固",
+    "version": "1.0.0",
+    "builtAt": "2026-12-24T05:38:02.350Z",
+    "docCount": 9,
+    "lessonCount": 4,
+    "glossaryCount": 25,
+    "quizCount": 18
+  },
+  "stages": [
+    {
+      "id": "stage-0",
+      "code": "00",
+      "title": "文献总目与辨伪",
+      "subtitle": "版本考辨 · 四大避坑原则",
+      "status": "ready"
+    },
+    {
+      "id": "stage-1",
+      "code": "01",
+      "title": "前置工具箱（先 2）",
+      "subtitle": "阴阳五行 · 河洛八卦 · 二十四山与罗盘",
+      "status": "ready"
+    },
+    {
+      "id": "stage-2",
+      "code": "02",
+      "title": "原典总纲与形势派（再 1）",
+      "subtitle": "《四库提要》《葬书》《发微论》《雪心赋》",
+      "status": "planned"
+    },
+    {
+      "id": "stage-3",
+      "code": "03",
+      "title": "阳宅文献专题（再 3）",
+      "subtitle": "《黄帝宅经》《阳宅三要》《八宅明镜》《阳宅十书》",
+      "status": "planned"
+    },
+    {
+      "id": "stage-4",
+      "code": "04",
+      "title": "理气体系对比",
+      "subtitle": "三合派 vs 三元玄空派",
+      "status": "planned"
+    },
+    {
+      "id": "stage-5",
+      "code": "05",
+      "title": "跨学科与实景案例",
+      "subtitle": "古村落 · 古都选址 · 现代住宅",
+      "status": "planned"
+    }
+  ],
+  "docs": [
+    {
+      "id": "00-catalog",
+      "stageId": "stage-0",
+      "relPath": "00-文献总目与版本考辨.md",
+      "title": "现存文献总目与版本考辨",
+      "shortTitle": "文献总目",
+      "category": "总纲",
+      "readMinutes": 6,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-流派分类速览",
+          "level": 2,
+          "text": "一、流派分类速览"
+        },
+        {
+          "id": "sec-3-二-核心文献总表-按四个历史板块编排",
+          "level": 2,
+          "text": "二、核心文献总表（按四个历史板块编排）"
+        },
+        {
+          "id": "sec-4-1-源流与奠基期-先秦-唐五代",
+          "level": 3,
+          "text": "1. 源流与奠基期（先秦—唐五代）"
+        },
+        {
+          "id": "sec-5-2-成熟与理学化期-宋-元",
+          "level": 3,
+          "text": "2. 成熟与理学化期（宋—元）"
+        },
+        {
+          "id": "sec-6-3-集大成与流派分化期-明-清",
+          "level": 3,
+          "text": "3. 集大成与流派分化期（明—清）"
+        },
+        {
+          "id": "sec-7-4-总库与近现代学术参考-纠偏与贯通必备",
+          "level": 3,
+          "text": "4. 总库与近现代学术参考（纠偏与贯通必备）"
+        },
+        {
+          "id": "sec-8-三-阅读风水古籍的四大辨伪与避坑原则",
+          "level": 2,
+          "text": "三、阅读风水古籍的四大辨伪与避坑原则"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-现存中国风水学核心文献总目与版本考辨\">现存中国风水学核心文献总目与版本考辨</h1>\n<blockquote><p>学习传统堪舆的最大陷阱，是把<strong>托名古人的后世伪书</strong>当成源头，把<strong>一家注疏的私货</strong>当成原典本义。本总目按历史分期整理现存核心文献，并附四大辨伪与避坑原则，作为整个知识库的检索总纲。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-流派分类速览\">一、流派分类速览</h2>\n<ul><li class=\"\"><strong>按方法论分</strong>：</li><li class=\"sub-li\"><strong>形势派（峦头派）</strong>：重山川地势、龙脉起伏、穴场围合、水流曲直与实景格局。代表人物托名郭璞、杨筠松，典籍以《葬书》《撼龙经》《雪心赋》为宗。</li><li class=\"sub-li\"><strong>理气派</strong>：重罗盘方位、八卦干支、星曜运行与时空推演。内部分支极多，影响最大者为<strong>三合派</strong>（重长生十二宫、龙水向四大局）与<strong>三元玄空派</strong>（重三元九运、飞星挨排）。</li><li class=\"\"><strong>按应用对象分</strong>：</li><li class=\"sub-li\"><strong>阴宅（相墓）</strong>：研究墓葬选址与周边山水格局，古典文献中理论最为深厚。</li><li class=\"sub-li\"><strong>阳宅（相宅）</strong>：研究都城、村落、民居与建筑空间布局，与现代居住体验最直接相关。</li></ul>\n<hr>\n<h2 id=\"sec-3-二-核心文献总表-按四个历史板块编排\">二、核心文献总表（按四个历史板块编排）</h2>\n<h3 id=\"sec-4-1-源流与奠基期-先秦-唐五代\">1. 源流与奠基期（先秦—唐五代）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">文献名称</th><th style=\"text-align:left\">题名作者与版本考辨</th><th style=\"text-align:left\">流派/分类</th><th style=\"text-align:left\">核心价值与阅读定位</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>先秦经史相关篇目</strong></td><td style=\"text-align:left\">《周易》及《尚书·召诰/洛诰》《诗经·公刘》《管子·度地》《周礼·考工记》</td><td style=\"text-align:left\">思想源头</td><td style=\"text-align:left\">确立河洛八卦数理母题，记录先秦“相土尝水、观流泉、度夕阳、辨方正位”的城邑选址实践。</td></tr><tr><td style=\"text-align:left\"><strong>《黄帝宅经》</strong></td><td style=\"text-align:left\">旧题黄帝，实为唐五代前后整理定型（存敦煌写本及《正统道藏》本、《四库全书》本）</td><td style=\"text-align:left\"><strong>阳宅总纲</strong></td><td style=\"text-align:left\">现存最早的阳宅专著，提出“宅以形势为身体，以泉水为血脉，以土地为皮肉”以及阴阳二宅互动、二十四路配卦模型。</td></tr><tr><td style=\"text-align:left\"><strong>《葬书》</strong></td><td style=\"text-align:left\">旧题晋·郭璞，实为唐宋间整理定型（元·吴澄、明·郑谧等有删定本；《四库》收删定体系）</td><td style=\"text-align:left\"><strong>风水总纲</strong></td><td style=\"text-align:left\"><strong>入门第一原典</strong>。“风水”一词最权威的经典定义即出于此，奠定“乘生气”“藏风得水”理论根基。</td></tr><tr><td style=\"text-align:left\"><strong>《撼龙经》《疑龙经》</strong></td><td style=\"text-align:left\">旧题唐·杨筠松，宋代流传定型（《四库全书》收录）</td><td style=\"text-align:left\"><strong>形势派（峦头）</strong></td><td style=\"text-align:left\">形势派最高经典。系统论述山脉（龙）的起祖、剥换、行度、过峡、结穴与九星形态。</td></tr><tr><td style=\"text-align:left\"><strong>《青囊奥语》《天玉经》《都天宝照经》</strong></td><td style=\"text-align:left\">旧题唐·杨筠松（多含宋明传抄与后人附益，清代蒋大鸿等强力阐发）</td><td style=\"text-align:left\"><strong>理气母本</strong></td><td style=\"text-align:left\">口诀体核心经文，隐语极多、字句简奥，是后世三合派与三元玄空派争夺解释权的焦点文本。</td></tr></tbody></table></div>\n<h3 id=\"sec-5-2-成熟与理学化期-宋-元\">2. 成熟与理学化期（宋—元）</h3>\n<p>宋代理学兴盛，士大夫深度参与堪舆理论重构，文风雅正、逻辑严密，极适合现代读者建立理性框架。</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">文献名称</th><th style=\"text-align:left\">作者与时代考辨</th><th style=\"text-align:left\">流派/分类</th><th style=\"text-align:left\">核心价值与阅读定位</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>《发微论》</strong></td><td style=\"text-align:left\">宋·蔡元定（西山先生，朱熹挚友，学问极正，《四库》收录）</td><td style=\"text-align:left\"><strong>地理哲学总论</strong></td><td style=\"text-align:left\"><strong>极力推荐精读</strong>。用刚柔、动静、聚散、向背、雌雄、强弱、顺逆、生死等成对哲学范畴讲透相地逻辑，几乎没有江湖附会。</td></tr><tr><td style=\"text-align:left\"><strong>《催官篇》</strong></td><td style=\"text-align:left\">宋·赖文俊（赖布衣；《四库》收录）</td><td style=\"text-align:left\">形势兼理气</td><td style=\"text-align:left\">阐述龙、穴、砂、水与二十四山方位的配合关系，在宋元以降堪舆实务中影响极大。</td></tr><tr><td style=\"text-align:left\"><strong>《管氏地理指蒙》</strong></td><td style=\"text-align:left\">旧题三国·管辂，实为宋人托名之作（《四库》存目或辨其伪）</td><td style=\"text-align:left\">形势为主</td><td style=\"text-align:left\">理学气息浓厚，论山川气韵、阴阳形胜有不少可读的哲学议论，阅读时须知非汉魏真书。</td></tr><tr><td style=\"text-align:left\"><strong>《玉髓真经》</strong></td><td style=\"text-align:left\">旧题宋·张子微（传为宋代汇编）</td><td style=\"text-align:left\">形势/星象喝形</td><td style=\"text-align:left\">以天星与物象拟山形，配图丰富，适合直观理解古人如何“喝形取象”观察地貌。</td></tr></tbody></table></div>\n<h3 id=\"sec-6-3-集大成与流派分化期-明-清\">3. 集大成与流派分化期（明—清）</h3>\n<p>明清时期出现百科全书式汇编与通俗手册，阳宅专著亦迎来爆发，同时三合、八宅、玄空等派系彻底分流。</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">文献名称</th><th style=\"text-align:left\">作者与时代</th><th style=\"text-align:left\">流派/分类</th><th style=\"text-align:left\">核心价值与阅读定位</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>《雪心赋》</strong></td><td style=\"text-align:left\">旧题唐·卜应天，实为宋明定型（明清注本极多，以徐试可、孟浩等注较常见）</td><td style=\"text-align:left\"><strong>形势派入门</strong></td><td style=\"text-align:left\">骈文体，朗朗上口，浓缩寻龙、察砂、观水、点穴的实务法则，是打开峦头大门的一把钥匙。</td></tr><tr><td style=\"text-align:left\"><strong>《地理人子须知》</strong></td><td style=\"text-align:left\">明·徐善继、徐善述</td><td style=\"text-align:left\"><strong>综合百科全书</strong></td><td style=\"text-align:left\">明代最详备、体例最清晰的堪舆教材，龙穴砂水向兼收并蓄，附大量图说与案例，极适合做长期案头参考书。</td></tr><tr><td style=\"text-align:left\"><strong>《地理五诀》</strong></td><td style=\"text-align:left\">清·赵九峰</td><td style=\"text-align:left\"><strong>三合派代表</strong></td><td style=\"text-align:left\">将龙、穴、砂、水、向归纳为四大局（水局、火局、木局、金局），体系规整、上手快；虽遭玄空派严厉批评，但了解三合派绕不开此书。</td></tr><tr><td style=\"text-align:left\"><strong>《地理辨正》与《沈氏玄空学》</strong></td><td style=\"text-align:left\">清·蒋大鸿《地理辨正》；清末·沈竹礽《沈氏玄空学》</td><td style=\"text-align:left\"><strong>三元玄空代表</strong></td><td style=\"text-align:left\">蒋大鸿借注“杨公诸经”立玄空之宗，但刻意隐藏排盘诀窍；沈竹礽将其条理化、公开化，是现代学习玄空飞星的必读桥梁。</td></tr><tr><td style=\"text-align:left\"><strong>《阳宅十书》</strong></td><td style=\"text-align:left\">明·王君荣编</td><td style=\"text-align:left\"><strong>阳宅总汇</strong></td><td style=\"text-align:left\">明代阳宅大成，涵括外形、门路、井灶、床榻、尺白与修造禁忌，保留大量明代民居空间细节。</td></tr><tr><td style=\"text-align:left\"><strong>《阳宅三要》</strong></td><td style=\"text-align:left\">清·赵九峰</td><td style=\"text-align:left\"><strong>八宅派代表</strong></td><td style=\"text-align:left\">以“门、主、灶”三要素为核心，推演东四宅、西四宅与游年九星（生气、延年、天医、伏位等），浅显易懂。</td></tr><tr><td style=\"text-align:left\"><strong>《阳宅集成》</strong></td><td style=\"text-align:left\">清·姚廷銮</td><td style=\"text-align:left\"><strong>阳宅汇编</strong></td><td style=\"text-align:left\">清代阳宅综合集本，汇集前人阳宅论说与图式，偏重实务与各派折中，适合与《阳宅十书》互参。</td></tr><tr><td style=\"text-align:left\"><strong>《八宅明镜》</strong></td><td style=\"text-align:left\">清·箬冠道人</td><td style=\"text-align:left\"><strong>八宅派代表</strong></td><td style=\"text-align:left\">八宅派最简明直白的操作手册，对命卦、宅卦、八门九星及室内分区有清晰表格与断语，常与《阳宅三要》并读。</td></tr></tbody></table></div>\n<h3 id=\"sec-7-4-总库与近现代学术参考-纠偏与贯通必备\">4. 总库与近现代学术参考（纠偏与贯通必备）</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">书目名称</th><th style=\"text-align:left\">编著者/时代</th><th style=\"text-align:left\">类型</th><th style=\"text-align:left\">核心价值</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>《四库全书·子部·术数类》及《四库全书总目提要》</strong></td><td style=\"text-align:left\">清·纪昀等官修</td><td style=\"text-align:left\">权威丛书与目录学</td><td style=\"text-align:left\">严选收录《宅经》《葬书》《撼龙经》《疑龙经》《发微论》《催官篇》《灵城精义》等最雅正典籍；<strong>《总目提要》是极佳的版本源流与真伪判据</strong>。</td></tr><tr><td style=\"text-align:left\"><strong>《古今图书集成·博物汇编·艺术典·堪舆部》</strong></td><td style=\"text-align:left\">清·陈梦雷、蒋廷锡等</td><td style=\"text-align:left\">大型类书</td><td style=\"text-align:left\">收录海量清前堪舆文献原文与图例，适合按专题横向检索对比。</td></tr><tr><td style=\"text-align:left\"><strong>《风水理论研究》</strong></td><td style=\"text-align:left\">王其亨 主编</td><td style=\"text-align:left\">现代建筑史研究</td><td style=\"text-align:left\">天津大学建筑学院经典论文集，用现代建筑学、环境史与测绘学视角拆解传统风水，破除玄学迷障必读。</td></tr><tr><td style=\"text-align:left\"><strong>《风水与建筑》</strong></td><td style=\"text-align:left\">亢亮、亢羽</td><td style=\"text-align:left\">现代建筑与环境</td><td style=\"text-align:left\">将传统相地原则与古代宫殿、村落、园林实例对照，通俗清晰。</td></tr><tr><td style=\"text-align:left\"><strong>《风水探源》</strong></td><td style=\"text-align:left\">何晓昕</td><td style=\"text-align:left\">历史与文化研究</td><td style=\"text-align:left\">系统梳理风水历史演变脉络与文献真伪，史学视角严谨。</td></tr><tr><td style=\"text-align:left\"><strong>《风水——中国人的环境观》</strong></td><td style=\"text-align:left\">刘沛林</td><td style=\"text-align:left\">文化地理学</td><td style=\"text-align:left\">从生态观、景观学与村落空间角度剖析传统聚落选址智慧。</td></tr><tr><td style=\"text-align:left\"><strong>《风水与环境》</strong></td><td style=\"text-align:left\">汉宝德</td><td style=\"text-align:left\">建筑美学随笔</td><td style=\"text-align:left\">建筑大家理性平实的思考，善于区分空间心理感受与机械迷信。</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-8-三-阅读风水古籍的四大辨伪与避坑原则\">三、阅读风水古籍的四大辨伪与避坑原则</h2>\n<ol><li class=\"\"><strong>警惕“托古伪书”现象</strong></li></ol>\n<p>中国术数传统极重“道统”，后世作者常把自己总结的经验托名于黄帝、郭璞、管辂、杨筠松、赖布衣等名家。读任何古籍前，先查《四库总目提要》或现代学术史考辨，<strong>把“内容是否有道理”与“题名作者是否真实”分开评估</strong>。</p>\n<ol><li class=\"\"><strong>严格区分“原典本文”与“注家夹带私货”</strong></li></ol>\n<p>理气派尤其如此：同一句《青囊奥语》或《葬书》，三合派注家会用长生四大局去解，玄空派注家会用三元九运和飞星去解，彼此常互相指责对方“伪注”。精读时一定要<strong>先看白文原句本身说了什么，再横向比较各家注疏</strong>。</p>\n<ol><li class=\"\"><strong>切忌混淆“阴宅语境”与“阳宅语境”</strong></li></ol>\n<p>古人论“龙穴砂水”多以广袤山野中的墓葬（阴宅）为背景；而现代人多居住在平地村镇或高层公寓（阳宅）。<strong>直接把阴宅断语原封不动套在商品房客厅或门窗上，是现代伪大师最常见的谬误。</strong> 学习时必须标明每条规则适用的空间尺度。</p>\n<ol><li class=\"\"><strong>辨别“环境经验内核”与“后世迷信附会”</strong></li></ol>\n<p>传统文献中既有古人长期观测积累的微气候、水文、日照、排水、防御与空间心理经验，也混杂了星象感应、宗族功名许愿、鬼神祸福恐吓乃至明清刻板禁忌。<strong>取其理性内核，存其历史语境，弃其荒诞附会</strong>，才是研究这门学问的正确姿态。</p>"
+    },
+    {
+      "id": "01-01",
+      "stageId": "stage-1",
+      "relPath": "01-前置工具箱/01-阴阳五行与干支体系.md",
+      "title": "01 · 阴阳五行与干支体系",
+      "shortTitle": "阴阳五行干支",
+      "category": "阶段一",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-阴阳观在风水中的落点",
+          "level": 2,
+          "text": "一、阴阳观在风水中的落点"
+        },
+        {
+          "id": "sec-3-二-五行生克-旺衰与五星峰",
+          "level": 2,
+          "text": "二、五行生克、旺衰与五星峰"
+        },
+        {
+          "id": "sec-4-1-相生与相克",
+          "level": 3,
+          "text": "1. 相生与相克"
+        },
+        {
+          "id": "sec-5-2-四季旺-相-休-囚-死简表",
+          "level": 3,
+          "text": "2. 四季旺、相、休、囚、死简表"
+        },
+        {
+          "id": "sec-6-3-五行形体-形势派-五星峰-伏笔",
+          "level": 3,
+          "text": "3. 五行形体——形势派“五星峰”伏笔"
+        },
+        {
+          "id": "sec-7-三-十天干",
+          "level": 2,
+          "text": "三、十天干"
+        },
+        {
+          "id": "sec-8-1-天干阴阳-五行与方位对照",
+          "level": 3,
+          "text": "1. 天干阴阳、五行与方位对照"
+        },
+        {
+          "id": "sec-9-2-天干五合-化合关系",
+          "level": 3,
+          "text": "2. 天干五合（化合关系）"
+        },
+        {
+          "id": "sec-10-四-十二地支",
+          "level": 2,
+          "text": "四、十二地支"
+        },
+        {
+          "id": "sec-11-1-十二地支全属性对照表",
+          "level": 3,
+          "text": "1. 十二地支全属性对照表"
+        },
+        {
+          "id": "sec-12-2-风水高频三组关系-三合局-六冲-六合",
+          "level": 3,
+          "text": "2. 风水高频三组关系：三合局、六冲、六合"
+        },
+        {
+          "id": "sec-16-五-六十甲子与十二长生-概念入门",
+          "level": 2,
+          "text": "五、六十甲子与十二长生（概念入门）"
+        },
+        {
+          "id": "sec-17-1-六十甲子",
+          "level": 3,
+          "text": "1. 六十甲子"
+        },
+        {
+          "id": "sec-18-2-十二长生-三合派的核心生命周期模型",
+          "level": 3,
+          "text": "2. 十二长生（三合派的核心生命周期模型）"
+        },
+        {
+          "id": "sec-19-下一讲预告",
+          "level": 2,
+          "text": "下一讲预告"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-01-阴阳五行与干支体系\">01 · 阴阳五行与干支体系</h1>\n<blockquote><p>本篇是【阶段一：前置工具箱】的第 1 讲。<br>目标：不把阴阳五行和干支当成抽象玄学去死记硬背，而是看懂它们在风水古籍里分别<strong>对应什么真实空间现象与推演关系</strong>。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-阴阳观在风水中的落点\">一、阴阳观在风水中的落点</h2>\n<p>古书里满屏都是“阴阳”，但在堪舆语境下，“阴阳”绝不是虚无缥缈的玄词，而是用来描述<strong>成对出现的空间特征与动态对比</strong>：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">对比维度</th><th style=\"text-align:left\">阴（静、敛、受）</th><th style=\"text-align:left\">阳（动、散、发）</th><th style=\"text-align:left\">堪舆中的常见表述</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>山水动静</strong></td><td style=\"text-align:left\"><strong>山</strong>（静止、实体、高隆）</td><td style=\"text-align:left\"><strong>水</strong>（流动、虚空、低洼）</td><td style=\"text-align:left\">山管人丁水管财；山水配合即阴阳交媾</td></tr><tr><td style=\"text-align:left\"><strong>地势起伏</strong></td><td style=\"text-align:left\">凸起、脊背、高处（实）</td><td style=\"text-align:left\">凹陷、谷底、平坡（虚）</td><td style=\"text-align:left\">峦头派常讲“阴脉/阳脉”或“突起为阴、凹伏为阳”</td></tr><tr><td style=\"text-align:left\"><strong>光照寒暖</strong></td><td style=\"text-align:left\">背阴、北坡、潮湿幽暗</td><td style=\"text-align:left\">向阳、南坡、干燥明亮</td><td style=\"text-align:left\">山南水北为“阳”（如洛阳、咸阳），山北水南为“阴”（如江阴、华阴）</td></tr><tr><td style=\"text-align:left\"><strong>空间聚散</strong></td><td style=\"text-align:left\">围合、藏蓄、内明堂</td><td style=\"text-align:left\">开阔、流通、外明堂</td><td style=\"text-align:left\">阴主聚、阳主散；“藏风”偏阴守，“得水”偏阳通</td></tr></tbody></table></div>\n<blockquote><p><strong>阅读提醒</strong>：不同流派对“哪边是阴、哪边是阳”的取象角度有时会相反（例如论山坡光照时南坡为阳，论山水形体动静时突出的山又可能归为阴静、凹陷的水口归为阳动）。<strong>读古文时一定要结合上下文，先弄清作者此刻是以“动静”“高低”还是“寒暖”来分阴阳。</strong></p></blockquote>\n<hr>\n<h2 id=\"sec-3-二-五行生克-旺衰与五星峰\">二、五行生克、旺衰与五星峰</h2>\n<p>五行（木、火、土、金、水）最初是中国古代描述<strong>五种运动态势与物性变化</strong>的模型，在风水中既用于理气推演，也用于给山川形态分类。</p>\n<h3 id=\"sec-4-1-相生与相克\">1. 相生与相克</h3>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">相生（滋养、递进）：木 → 火 → 土 → 金 → 水 → 木\n相克（制约、平衡）：木 → 土 → 水 → 火 → 金 → 木</code></pre></div>\n<ul><li class=\"\"><strong>相生记忆</strong>：木生火（钻木取火）、火生土（焚尽成灰）、土生金（矿藏于土）、金生水（金属凝露或融化）、水生木（润泽树木）。</li><li class=\"\"><strong>相克记忆</strong>：木克土（根固疏土）、土克水（筑堤挡水）、水克火（水能灭火）、火克金（熔炼金属）、金克木（斧锯伐木）。</li><li class=\"\"><strong>重要观念</strong>：风水中<strong>生未必全吉，克未必全凶</strong>。生得太过则臃肿壅滞，克得适中则有节有制（制化）。</li></ul>\n<h3 id=\"sec-5-2-四季旺-相-休-囚-死简表\">2. 四季旺、相、休、囚、死简表</h3>\n<p>用来表示某一行在不同季节的力量强弱（得令者旺，我生者相，生我者休，克我者囚，我克者死）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">季节</th><th style=\"text-align:left\">旺（最盛）</th><th style=\"text-align:left\">相（次盛）</th><th style=\"text-align:left\">休（休憩）</th><th style=\"text-align:left\">囚（受困）</th><th style=\"text-align:left\">死（最弱）</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>春（寅卯月）</strong></td><td style=\"text-align:left\">木</td><td style=\"text-align:left\">火</td><td style=\"text-align:left\">水</td><td style=\"text-align:left\">金</td><td style=\"text-align:left\">土</td></tr><tr><td style=\"text-align:left\"><strong>夏（巳午月）</strong></td><td style=\"text-align:left\">火</td><td style=\"text-align:left\">土</td><td style=\"text-align:left\">木</td><td style=\"text-align:left\">水</td><td style=\"text-align:left\">金</td></tr><tr><td style=\"text-align:left\"><strong>秋（申酉月）</strong></td><td style=\"text-align:left\">金</td><td style=\"text-align:left\">水</td><td style=\"text-align:left\">土</td><td style=\"text-align:left\">火</td><td style=\"text-align:left\">木</td></tr><tr><td style=\"text-align:left\"><strong>冬（亥子月）</strong></td><td style=\"text-align:left\">水</td><td style=\"text-align:left\">木</td><td style=\"text-align:left\">金</td><td style=\"text-align:left\">土</td><td style=\"text-align:left\">火</td></tr><tr><td style=\"text-align:left\"><strong>四季末（辰戌丑未月）</strong></td><td style=\"text-align:left\">土</td><td style=\"text-align:left\">金</td><td style=\"text-align:left\">火</td><td style=\"text-align:left\">木</td><td style=\"text-align:left\">水</td></tr></tbody></table></div>\n<h3 id=\"sec-6-3-五行形体-形势派-五星峰-伏笔\">3. 五行形体——形势派“五星峰”伏笔</h3>\n<p>古人抬头看山，没有现代地貌学术语，于是借用五行直观地给山峰“画像”，称为<strong>五星峰</strong>（阶段二读《撼龙经》《雪心赋》时天天都会见到）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">五行峰</th><th style=\"text-align:left\">直观外形特征</th><th style=\"text-align:left\">现代地貌联想</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>木星峰</strong></td><td style=\"text-align:left\">高直耸立、身形修长，顶圆如笔或如树干</td><td style=\"text-align:left\">陡峭耸立的孤峰、柱状岩峰、笋峰</td></tr><tr><td style=\"text-align:left\"><strong>火星峰</strong></td><td style=\"text-align:left\">尖锐峭拔、上尖下阔，如火焰升腾或三角锥</td><td style=\"text-align:left\">尖顶角峰、陡峭三角形山峰</td></tr><tr><td style=\"text-align:left\"><strong>土星峰</strong></td><td style=\"text-align:left\">顶部平坦、厚重端方，如屏风、仓库或“一”字形</td><td style=\"text-align:left\">平顶山、台地、桌状山、浑厚山梁</td></tr><tr><td style=\"text-align:left\"><strong>金星峰</strong></td><td style=\"text-align:left\">轮廓浑圆平滑，如倒扣的钟、锅或馒头</td><td style=\"text-align:left\">圆顶丘陵、侵蚀成熟的穹隆山</td></tr><tr><td style=\"text-align:left\"><strong>水星峰</strong></td><td style=\"text-align:left\">起伏蜿蜒、低缓流动，如波浪或蛇行</td><td style=\"text-align:left\">连绵低缓的丘陵波浪、曲折山脊线</td></tr></tbody></table></div>\n<blockquote><p><strong>小提示</strong>：真实山体很少是纯粹单一形状，古人常说“金水相生”“土金兼体”，其实就是复合地貌的形象描述。</p></blockquote>\n<hr>\n<h2 id=\"sec-7-三-十天干\">三、十天干</h2>\n<p>天干共十位：甲、乙、丙、丁、戊、己、庚、辛、壬、癸。在风水中，天干主要用来标记<strong>方位（二十四山中入盘八干，去戊己）</strong>与<strong>气运配合</strong>。</p>\n<h3 id=\"sec-8-1-天干阴阳-五行与方位对照\">1. 天干阴阳、五行与方位对照</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">天干</th><th style=\"text-align:center\">甲</th><th style=\"text-align:center\">乙</th><th style=\"text-align:center\">丙</th><th style=\"text-align:center\">丁</th><th style=\"text-align:center\">戊</th><th style=\"text-align:center\">己</th><th style=\"text-align:center\">庚</th><th style=\"text-align:center\">辛</th><th style=\"text-align:center\">壬</th><th style=\"text-align:center\">癸</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>阴阳</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">阴</td></tr><tr><td style=\"text-align:left\"><strong>五行</strong></td><td style=\"text-align:center\">木</td><td style=\"text-align:center\">木</td><td style=\"text-align:center\">火</td><td style=\"text-align:center\">火</td><td style=\"text-align:center\">土</td><td style=\"text-align:center\">土</td><td style=\"text-align:center\">金</td><td style=\"text-align:center\">金</td><td style=\"text-align:center\">水</td><td style=\"text-align:center\">水</td></tr><tr><td style=\"text-align:left\"><strong>方位</strong></td><td style=\"text-align:center\">东</td><td style=\"text-align:center\">东</td><td style=\"text-align:center\">南</td><td style=\"text-align:center\">南</td><td style=\"text-align:center\">中</td><td style=\"text-align:center\">中</td><td style=\"text-align:center\">西</td><td style=\"text-align:center\">西</td><td style=\"text-align:center\">北</td><td style=\"text-align:center\">北</td></tr></tbody></table></div>\n<blockquote><p>记住这个对称规律：<strong>甲乙东木、丙丁南火、戊己中土、庚辛西金、壬癸北水</strong>，奇数为阳、偶数为阴。</p></blockquote>\n<h3 id=\"sec-9-2-天干五合-化合关系\">2. 天干五合（化合关系）</h3>\n<p>古人以阳干配阴干、间隔五位而成“合”，在择日、水法与理气口诀中常出现：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">组合</th><th style=\"text-align:left\">合化五行</th><th style=\"text-align:left\">俗称</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>甲 — 己</strong></td><td style=\"text-align:left\">土</td><td style=\"text-align:left\">中正之合</td></tr><tr><td style=\"text-align:left\"><strong>乙 — 庚</strong></td><td style=\"text-align:left\">金</td><td style=\"text-align:left\">仁义之合</td></tr><tr><td style=\"text-align:left\"><strong>丙 — 辛</strong></td><td style=\"text-align:left\">水</td><td style=\"text-align:left\">威制之合</td></tr><tr><td style=\"text-align:left\"><strong>丁 — 壬</strong></td><td style=\"text-align:left\">木</td><td style=\"text-align:left\">淫慝之合</td></tr><tr><td style=\"text-align:left\"><strong>戊 — 癸</strong></td><td style=\"text-align:left\">火</td><td style=\"text-align:left\">无情之合</td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-10-四-十二地支\">四、十二地支</h2>\n<p>地支共十二位：子、丑、寅、卯、辰、巳、午、未、申、酉、戌、亥。它们在罗盘上<strong>全部入盘</strong>（占二十四山的一半），同时连接着季节、月份、时辰与生肖。</p>\n<h3 id=\"sec-11-1-十二地支全属性对照表\">1. 十二地支全属性对照表</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">地支</th><th style=\"text-align:center\">阴阳</th><th style=\"text-align:center\">五行</th><th style=\"text-align:left\">方位</th><th style=\"text-align:center\">生肖</th><th style=\"text-align:left\">农历月建（节气大致范围）</th><th style=\"text-align:left\">时辰</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>子</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">水</td><td style=\"text-align:left\">正北</td><td style=\"text-align:center\">鼠</td><td style=\"text-align:left\">十一月（大雪—小寒）</td><td style=\"text-align:left\">23:00–01:00</td></tr><tr><td style=\"text-align:left\"><strong>丑</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">东北偏北</td><td style=\"text-align:center\">牛</td><td style=\"text-align:left\">十二月（小寒—立春）</td><td style=\"text-align:left\">01:00–03:00</td></tr><tr><td style=\"text-align:left\"><strong>寅</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">木</td><td style=\"text-align:left\">东北偏东</td><td style=\"text-align:center\">虎</td><td style=\"text-align:left\">正月（立春—惊蛰）</td><td style=\"text-align:left\">03:00–05:00</td></tr><tr><td style=\"text-align:left\"><strong>卯</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">木</td><td style=\"text-align:left\">正东</td><td style=\"text-align:center\">兔</td><td style=\"text-align:left\">二月（惊蛰—清明）</td><td style=\"text-align:left\">05:00–07:00</td></tr><tr><td style=\"text-align:left\"><strong>辰</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">东南偏东</td><td style=\"text-align:center\">龙</td><td style=\"text-align:left\">三月（清明—立夏）</td><td style=\"text-align:left\">07:00–09:00</td></tr><tr><td style=\"text-align:left\"><strong>巳</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">火</td><td style=\"text-align:left\">东南偏南</td><td style=\"text-align:center\">蛇</td><td style=\"text-align:left\">四月（立夏—芒种）</td><td style=\"text-align:left\">09:00–11:00</td></tr><tr><td style=\"text-align:left\"><strong>午</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">火</td><td style=\"text-align:left\">正南</td><td style=\"text-align:center\">马</td><td style=\"text-align:left\">五月（芒种—小暑）</td><td style=\"text-align:left\">11:00–13:00</td></tr><tr><td style=\"text-align:left\"><strong>未</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">西南偏南</td><td style=\"text-align:center\">羊</td><td style=\"text-align:left\">六月（小暑—立秋）</td><td style=\"text-align:left\">13:00–15:00</td></tr><tr><td style=\"text-align:left\"><strong>申</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">金</td><td style=\"text-align:left\">西南偏西</td><td style=\"text-align:center\">猴</td><td style=\"text-align:left\">七月（立秋—白露）</td><td style=\"text-align:left\">15:00–17:00</td></tr><tr><td style=\"text-align:left\"><strong>酉</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">金</td><td style=\"text-align:left\">正西</td><td style=\"text-align:center\">鸡</td><td style=\"text-align:left\">八月（白露—寒露）</td><td style=\"text-align:left\">17:00–19:00</td></tr><tr><td style=\"text-align:left\"><strong>戌</strong></td><td style=\"text-align:center\">阳</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">西北偏西</td><td style=\"text-align:center\">狗</td><td style=\"text-align:left\">九月（寒露—立冬）</td><td style=\"text-align:left\">19:00–21:00</td></tr><tr><td style=\"text-align:left\"><strong>亥</strong></td><td style=\"text-align:center\">阴</td><td style=\"text-align:center\">水</td><td style=\"text-align:left\">西北偏北</td><td style=\"text-align:center\">猪</td><td style=\"text-align:left\">十月（立冬—大雪）</td><td style=\"text-align:left\">21:00–23:00</td></tr></tbody></table></div>\n<blockquote><p><strong>关键细节</strong>：风水与命理中的“年/月”交替以<strong>二十四节气中的“节”</strong>（如立春换年、立春换正月）为准，而不是农历正月初一。</p></blockquote>\n<h3 id=\"sec-12-2-风水高频三组关系-三合局-六冲-六合\">2. 风水高频三组关系：三合局、六冲、六合</h3>\n<h4 id=\"sec-13-1-地支三合局-三合派命名之源\">（1）地支三合局（三合派命名之源！）</h4>\n<p>每组三个地支在罗盘圆周上刚好构成一个<strong>正三角形</strong>（彼此相隔 120°），分别代表某一行“长生—帝旺—墓库”三个节点：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">三合局</th><th style=\"text-align:left\">组成（生 · 旺 · 墓）</th><th style=\"text-align:left\">合化五行</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>水局</strong></td><td style=\"text-align:left\"><strong>申</strong>（生）· <strong>子</strong>（旺）· <strong>辰</strong>（墓）</td><td style=\"text-align:left\">水</td></tr><tr><td style=\"text-align:left\"><strong>木局</strong></td><td style=\"text-align:left\"><strong>亥</strong>（生）· <strong>卯</strong>（旺）· <strong>未</strong>（墓）</td><td style=\"text-align:left\">木</td></tr><tr><td style=\"text-align:left\"><strong>火局</strong></td><td style=\"text-align:left\"><strong>寅</strong>（生）· <strong>午</strong>（旺）· <strong>戌</strong>（墓）</td><td style=\"text-align:left\">火</td></tr><tr><td style=\"text-align:left\"><strong>金局</strong></td><td style=\"text-align:left\"><strong>巳</strong>（生）· <strong>酉</strong>（旺）· <strong>丑</strong>（墓）</td><td style=\"text-align:left\">金</td></tr></tbody></table></div>\n<blockquote><p>记不住没关系，只要在圆盘上找到正北“子”、正东“卯”、正南“午”、正西“酉”，它们恰好都是各自三合局中间的“帝旺”位。</p></blockquote>\n<h4 id=\"sec-14-2-地支六冲-圆盘上正对-180\">（2）地支六冲（圆盘上正对 180°）</h4>\n<p>相对即为冲，常用于判断坐向对冲、路冲或气场激荡：</p>\n<ul><li class=\"\"><strong>子 ↔ 午</strong>（正北对正南）</li><li class=\"\"><strong>丑 ↔ 未</strong>（东北对西南）</li><li class=\"\"><strong>寅 ↔ 申</strong>（东北对西南）</li><li class=\"\"><strong>卯 ↔ 酉</strong>（正东对正西）</li><li class=\"\"><strong>辰 ↔ 戌</strong>（东南对西北）</li><li class=\"\"><strong>巳 ↔ 亥</strong>（东南对西北）</li></ul>\n<h4 id=\"sec-15-3-地支六合-圆盘上横向对称配对\">（3）地支六合（圆盘上横向对称配对）</h4>\n<ul><li class=\"\"><strong>子 — 丑</strong>（合土）</li><li class=\"\"><strong>寅 — 亥</strong>（合木）</li><li class=\"\"><strong>卯 — 戌</strong>（合火）</li><li class=\"\"><strong>辰 — 酉</strong>（合金）</li><li class=\"\"><strong>巳 — 申</strong>（合水）</li><li class=\"\"><strong>午 — 未</strong>（合土）</li></ul>\n<hr>\n<h2 id=\"sec-16-五-六十甲子与十二长生-概念入门\">五、六十甲子与十二长生（概念入门）</h2>\n<p>这两项在现阶段<strong>只需认得概念与作用，不必死背口诀</strong>，等进入阶段四理气派对比时再展开应用。</p>\n<h3 id=\"sec-17-1-六十甲子\">1. 六十甲子</h3>\n<ul><li class=\"\">十天干（阳干 5、阴干 5）与十二地支（阳支 6、阴支 6）按“阳配阳、阴配阴”依次相配，最小公倍数为 <strong>60</strong>，从“甲子”起至“癸亥”止，称为<strong>六十甲子</strong>。</li><li class=\"\">在风水中，它既是记录年份的周期（玄空派把 60 年称为一“元”，上、中、下三元共 180 年，即<strong>三元九运</strong>的由来），也是罗盘“透地六十龙”的刻度来源。</li></ul>\n<h3 id=\"sec-18-2-十二长生-三合派的核心生命周期模型\">2. 十二长生（三合派的核心生命周期模型）</h3>\n<p>古人把五行之气在空间方位上的强弱变化，比拟为一个人/一棵植物从孕育到消亡、再复萌的 12 个阶段：</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">长生 → 沐浴 → 冠带 → 临官 → 帝旺 → 衰 → 病 → 死 → 墓 → 绝 → 胎 → 养</code></pre></div>\n<ul><li class=\"\"><strong>吉/旺位（常用于来水、立向、起峰）</strong>：长生（新生萌发）、冠带（初具气象）、临官（当位掌权）、帝旺（强盛巅峰）。</li><li class=\"\"><strong>收束/库位</strong>：墓（库，常作水口收水之处，如“四大水口”概念）。</li><li class=\"\"><strong>弱/败位</strong>：沐浴（桃花/动荡）、衰、病、死、绝。</li></ul>\n<blockquote><p><strong>跨学科小思考</strong>：把抽象的五行能量投影成“生、长、旺、衰、墓、绝”的生命周期曲线，本质上是古代学者建立的一套<strong>定性状态机模型</strong>。读三合派古籍（如《地理五诀》）时，把它当成坐标系里的“盛衰标记”，很快就能脱敏理清。</p></blockquote>\n<hr>\n<h2 id=\"sec-19-下一讲预告\">下一讲预告</h2>\n<p>学完阴阳五行与干支，我们进入第 2 讲：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-02\">02-河洛八卦与先后天演变</button>——先建立“<strong>上南下北</strong>”的空间读图直觉，再彻底打通河图、洛书九宫与先后天八卦。</p>"
+    },
+    {
+      "id": "01-02",
+      "stageId": "stage-1",
+      "relPath": "01-前置工具箱/02-河洛八卦与先后天演变.md",
+      "title": "02 · 河洛八卦与先后天演变",
+      "shortTitle": "河洛八卦先后天",
+      "category": "阶段一",
+      "readMinutes": 8,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-读图第一铁律-上南下北-左东右西",
+          "level": 2,
+          "text": "一、读图第一铁律：上南下北，左东右西！"
+        },
+        {
+          "id": "sec-3-二-河图-先天之数与五行生成",
+          "level": 2,
+          "text": "二、河图：先天之数与五行生成"
+        },
+        {
+          "id": "sec-4-1-河图方位分布-上南下北-左东右西",
+          "level": 3,
+          "text": "1. 河图方位分布（上南下北，左东右西）"
+        },
+        {
+          "id": "sec-5-2-必记口诀与五行对应",
+          "level": 3,
+          "text": "2. 必记口诀与五行对应"
+        },
+        {
+          "id": "sec-6-三-洛书九宫-后天之数与飞星之基",
+          "level": 2,
+          "text": "三、洛书九宫：后天之数与飞星之基"
+        },
+        {
+          "id": "sec-7-1-口诀与九宫排布-上南下北-左东右西",
+          "level": 3,
+          "text": "1. 口诀与九宫排布（上南下北，左东右西）"
+        },
+        {
+          "id": "sec-8-2-洛书的三条核心特征",
+          "level": 3,
+          "text": "2. 洛书的三条核心特征"
+        },
+        {
+          "id": "sec-9-四-八卦基本卦象速查表",
+          "level": 2,
+          "text": "四、八卦基本卦象速查表"
+        },
+        {
+          "id": "sec-10-五-先天八卦-体-vs-后天八卦-用",
+          "level": 2,
+          "text": "五、先天八卦（体） vs 后天八卦（用）"
+        },
+        {
+          "id": "sec-11-1-先天八卦-伏羲八卦-静态对称的宇宙原型",
+          "level": 3,
+          "text": "1. 先天八卦（伏羲八卦）—— 静态对称的宇宙原型"
+        },
+        {
+          "id": "sec-12-2-后天八卦-文王八卦-现实四季与空间方位",
+          "level": 3,
+          "text": "2. 后天八卦（文王八卦）—— 现实四季与空间方位"
+        },
+        {
+          "id": "sec-13-3-一句话听懂-先天为体-后天为用",
+          "level": 3,
+          "text": "3. 一句话听懂“先天为体，后天为用”"
+        },
+        {
+          "id": "sec-14-下一讲预告",
+          "level": 2,
+          "text": "下一讲预告"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-02-河洛八卦与先后天演变\">02 · 河洛八卦与先后天演变</h1>\n<blockquote><p>本篇是【阶段一：前置工具箱】的第 2 讲。<br>目标：彻底克服现代人读古图最容易踩的方向陷阱，一次理清<strong>河图、洛书九宫、八卦卦象</strong>，以及风水中反复出现的口诀——“<strong>先天为体，后天为用</strong>”。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-读图第一铁律-上南下北-左东右西\">一、读图第一铁律：上南下北，左东右西！</h2>\n<p>现代人看世界地图、导航和手机指南针，习惯了“上北下南、左西右东”。但在中国<strong>所有传统堪舆图、八卦图、洛书九宫图、宅图和古星图</strong>中，方位一律是：</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">                南（离 · 午 · 夏）\n                      ↑\n  东（震 · 卯 · 春） ← 中 → 西（兑 · 酉 · 秋）\n                      ↓\n                北（坎 · 子 · 冬）</code></pre></div>\n<blockquote><p><strong>为什么这样画？</strong><br>古代帝王、圣贤与相地者居北面南而坐（坐北朝南），<strong>面前是南、背后是北、左手是东、右手是西</strong>。你把眼睛想象成站在北面、面向南方看风景，这张图就完全符合直觉了：太阳从左手（东）升起，移到正前方高处（南），再从右手（西）落下。</p>\n<p><strong>切记</strong>：以后看任何古代宅图、墓图或罗盘平铺示意图，先检查南北标签；如果自己拿现代户型图套八卦九宫，一定要先核对正北、正南的真实朝向，千万别把上下左右套反。</p></blockquote>\n<hr>\n<h2 id=\"sec-3-二-河图-先天之数与五行生成\">二、河图：先天之数与五行生成</h2>\n<p><strong>河图</strong>相传出于黄河龙马，是用 1 到 10 这十个自然数（奇数为白点/天数/阳，偶数为黑点/地数/阴）表达<strong>五行生成与静态圆满结构</strong>的数图。</p>\n<h3 id=\"sec-4-1-河图方位分布-上南下北-左东右西\">1. 河图方位分布（上南下北，左东右西）</h3>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">              二 · 七（南 · 火）\n                     ↑\n  三 · 八（东 · 木） ← 五 · 十（中 · 土） → 四 · 九（西 · 金）\n                     ↓\n              一 · 六（北 · 水）</code></pre></div>\n<h3 id=\"sec-5-2-必记口诀与五行对应\">2. 必记口诀与五行对应</h3>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">方位</th><th style=\"text-align:center\">天数（阳/生数或成数）</th><th style=\"text-align:center\">地数（阴/成数或生数）</th><th style=\"text-align:left\">口诀</th><th style=\"text-align:center\">五行</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>正北（下）</strong></td><td style=\"text-align:center\">1（生）</td><td style=\"text-align:center\">6（成）</td><td style=\"text-align:left\">天一生水，地六成之（<strong>一六共宗</strong>）</td><td style=\"text-align:center\">水</td></tr><tr><td style=\"text-align:left\"><strong>正南（上）</strong></td><td style=\"text-align:center\">7（成）</td><td style=\"text-align:center\">2（生）</td><td style=\"text-align:left\">地二生火，天七成之（<strong>二七同道</strong>）</td><td style=\"text-align:center\">火</td></tr><tr><td style=\"text-align:left\"><strong>正东（左）</strong></td><td style=\"text-align:center\">3（生）</td><td style=\"text-align:center\">8（成）</td><td style=\"text-align:left\">天三生木，地八成之（<strong>三八为朋</strong>）</td><td style=\"text-align:center\">木</td></tr><tr><td style=\"text-align:left\"><strong>正西（右）</strong></td><td style=\"text-align:center\">9（成）</td><td style=\"text-align:center\">4（生）</td><td style=\"text-align:left\">地四生金，天九成之（<strong>四九为友</strong>）</td><td style=\"text-align:center\">金</td></tr><tr><td style=\"text-align:left\"><strong>中央（中）</strong></td><td style=\"text-align:center\">5（生）</td><td style=\"text-align:center\">10（成）</td><td style=\"text-align:left\">天五生土，地十成之（<strong>五十同途</strong>）</td><td style=\"text-align:center\">土</td></tr></tbody></table></div>\n<blockquote><p><strong>观察规律</strong>：每个方位都是“<strong>生数 + 5 = 成数</strong>”（1+5=6、2+5=7、3+5=8、4+5=9、5+5=10），象征阳气与阴气在中央土（5）的统摄下配对生成。风水古籍里说“一六合水”“二七合火”“生成之数”或“夫妇相配”，源头都在河图。</p></blockquote>\n<hr>\n<h2 id=\"sec-6-三-洛书九宫-后天之数与飞星之基\">三、洛书九宫：后天之数与飞星之基</h2>\n<p><strong>洛书</strong>相传出于洛水神龟背纹，它把 1 到 9 这九个数字排成一个三阶幻方，是<strong>玄空飞星派、紫白九星与八宅游星的数学底座</strong>。</p>\n<h3 id=\"sec-7-1-口诀与九宫排布-上南下北-左东右西\">1. 口诀与九宫排布（上南下北，左东右西）</h3>\n<blockquote><p>口诀：<strong>“戴九履一，左三右七，二四为肩，六八为足，五居中央。”</strong></p></blockquote>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:center\">东南（左上肩）</th><th style=\"text-align:center\">正南（正上戴）</th><th style=\"text-align:center\">西南（右上肩）</th></tr></thead><tbody><tr><td style=\"text-align:center\"><strong>巽 4</strong></td><td style=\"text-align:center\"><strong>离 9</strong></td><td style=\"text-align:center\"><strong>坤 2</strong></td></tr><tr><td style=\"text-align:center\"><strong>震 3</strong></td><td style=\"text-align:center\"><strong>中 5</strong></td><td style=\"text-align:center\"><strong>兑 7</strong></td></tr><tr><td style=\"text-align:center\"><strong>艮 8</strong></td><td style=\"text-align:center\"><strong>坎 1</strong></td><td style=\"text-align:center\"><strong>乾 6</strong></td></tr><tr><td style=\"text-align:center\">东北（左下足）</td><td style=\"text-align:center\">正北（正下履）</td><td style=\"text-align:center\">西北（右下足）</td></tr></tbody></table></div>\n<h3 id=\"sec-8-2-洛书的三条核心特征\">2. 洛书的三条核心特征</h3>\n<ol><li class=\"\"><strong>三阶幻方平衡</strong>：横、竖、斜任意三个数相加，结果<strong>全部等于 15</strong>。</li><li class=\"sub-li\">横排：4+9+2 = 15，3+5+7 = 15，8+1+6 = 15</li><li class=\"sub-li\">竖排：4+3+8 = 15，9+5+1 = 15，2+7+6 = 15</li><li class=\"sub-li\">对角：4+5+6 = 15，2+5+8 = 15</li><li class=\"\"><strong>奇偶定位</strong>：四个正方（1、3、7、9）都是<strong>奇数（阳）</strong>；四个斜角（2、4、6、8）都是<strong>偶数（阴）</strong>；中央为 <strong>5</strong>。</li><li class=\"\"><strong>紫白九星/玄空飞星伏笔</strong>：</li></ol>\n<p>后世将这 9 个数字分别配以颜色与星名（一白贪狼、二黑巨门、三碧禄存、四绿文曲、五黄廉贞、六白武曲、七赤破军、八白左辅、九紫右弼）。所谓“<strong>飞星</strong>”，本质上就是把当运的数字放进中宫，再按洛书固定的飞行轨迹（5→6→7→8→9→1→2→3→4）顺飞或逆飞填入其余八宫，后续阶段四会彻底拆解。</p>\n<hr>\n<h2 id=\"sec-9-四-八卦基本卦象速查表\">四、八卦基本卦象速查表</h2>\n<p>每一卦由三爻（阳爻 <code>—</code> 或阴爻 <code>--</code>）叠成，自下而上读。阳宅文献（如《阳宅三要》《八宅明镜》）极其喜欢用八卦的<strong>家族成员对应关系</strong>来解释房间功能（例如西北乾位为父、西南坤位为母）。</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">卦名</th><th style=\"text-align:center\">卦符</th><th style=\"text-align:center\">卦象（自然）</th><th style=\"text-align:center\">家族成员</th><th style=\"text-align:center\">五行</th><th style=\"text-align:left\">记忆口诀（朱熹《八卦取象歌》）</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>乾</strong></td><td style=\"text-align:center\">☰</td><td style=\"text-align:center\">天</td><td style=\"text-align:center\">老父</td><td style=\"text-align:center\">金</td><td style=\"text-align:left\">乾三连（三阳爻）</td></tr><tr><td style=\"text-align:left\"><strong>坤</strong></td><td style=\"text-align:center\">☷</td><td style=\"text-align:center\">地</td><td style=\"text-align:center\">老母</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">坤六断（三阴爻）</td></tr><tr><td style=\"text-align:left\"><strong>震</strong></td><td style=\"text-align:center\">☳</td><td style=\"text-align:center\">雷</td><td style=\"text-align:center\">长男</td><td style=\"text-align:center\">木</td><td style=\"text-align:left\">震仰盂（下阳上二阴，像朝上的碗）</td></tr><tr><td style=\"text-align:left\"><strong>艮</strong></td><td style=\"text-align:center\">☶</td><td style=\"text-align:center\">山</td><td style=\"text-align:center\">少男</td><td style=\"text-align:center\">土</td><td style=\"text-align:left\">艮覆碗（上阳下二阴，像倒扣的碗）</td></tr><tr><td style=\"text-align:left\"><strong>离</strong></td><td style=\"text-align:center\">☲</td><td style=\"text-align:center\">火</td><td style=\"text-align:center\">中女</td><td style=\"text-align:center\">火</td><td style=\"text-align:left\">离中虚（中间为阴爻，外实内虚）</td></tr><tr><td style=\"text-align:left\"><strong>坎</strong></td><td style=\"text-align:center\">☵</td><td style=\"text-align:center\">水</td><td style=\"text-align:center\">中男</td><td style=\"text-align:center\">水</td><td style=\"text-align:left\">坎中满（中间为阳爻，外虚内实）</td></tr><tr><td style=\"text-align:left\"><strong>兑</strong></td><td style=\"text-align:center\">☱</td><td style=\"text-align:center\">泽</td><td style=\"text-align:center\">少女</td><td style=\"text-align:center\">金</td><td style=\"text-align:left\">兑上缺（最上爻为阴，上部开口）</td></tr><tr><td style=\"text-align:left\"><strong>巽</strong></td><td style=\"text-align:center\">☴</td><td style=\"text-align:center\">风</td><td style=\"text-align:center\">长女</td><td style=\"text-align:center\">木</td><td style=\"text-align:left\">巽下断（最下爻为阴，下部断开）</td></tr></tbody></table></div>\n<blockquote><p><strong>快速记忆法</strong>：</p>\n<ul><li class=\"\">阳卦（父与三男）：<strong>乾</strong>（三阳）、<strong>震</strong>（一阳在初）、<strong>坎</strong>（一阳居中）、<strong>艮</strong>（一阳在上）——除乾纯阳外，一阳居哪一位就是第几个儿子。</li><li class=\"\">阴卦（母与三女）：<strong>坤</strong>（三阴）、<strong>巽</strong>（一阴在初）、<strong>离</strong>（一阴居中）、<strong>兑</strong>（一阴在上）——除坤纯阴外，一阴居哪一位就是第几个女儿。</li></ul></blockquote>\n<hr>\n<h2 id=\"sec-10-五-先天八卦-体-vs-后天八卦-用\">五、先天八卦（体） vs 后天八卦（用）</h2>\n<p>这是堪舆学理最关键的一次“版本切换”。两者<strong>卦名完全一样，但排在东南西北的方位完全不同</strong>。</p>\n<h3 id=\"sec-11-1-先天八卦-伏羲八卦-静态对称的宇宙原型\">1. 先天八卦（伏羲八卦）—— 静态对称的宇宙原型</h3>\n<blockquote><p>口诀（《周易·说卦传》）：<strong>“天地定位，山泽通气，雷风相薄，水火不相射。”</strong></p></blockquote>\n<p>方位排布（<strong>上南下北，左东右西</strong>；括号内为先天卦序数）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:center\">东南</th><th style=\"text-align:center\">正南</th><th style=\"text-align:center\">西南</th></tr></thead><tbody><tr><td style=\"text-align:center\"><strong>兑 (2)</strong></td><td style=\"text-align:center\"><strong>乾 (1)</strong></td><td style=\"text-align:center\"><strong>巽 (5)</strong></td></tr><tr><td style=\"text-align:center\"><strong>离 (3)</strong></td><td style=\"text-align:center\"><strong>（中）</strong></td><td style=\"text-align:center\"><strong>坎 (6)</strong></td></tr><tr><td style=\"text-align:center\"><strong>震 (4)</strong></td><td style=\"text-align:center\"><strong>坤 (8)</strong></td><td style=\"text-align:center\"><strong>艮 (7)</strong></td></tr><tr><td style=\"text-align:center\">东北</td><td style=\"text-align:center\">正北</td><td style=\"text-align:center\">西北</td></tr></tbody></table></div>\n<ul><li class=\"\"><strong>特征</strong>：<strong>两两相对，严格阴阳互补</strong>，且相对两卦的先天卦序数之和皆为 9：</li><li class=\"sub-li\">天地定位：<strong>乾（1，纯阳）南 ↔ 坤（8，纯阴）北</strong></li><li class=\"sub-li\">山泽通气：<strong>兑（2，泽）东南 ↔ 艮（7，山）西北</strong></li><li class=\"sub-li\">水火不相射：<strong>离（3，火/日）东 ↔ 坎（6，水/月）西</strong></li><li class=\"sub-li\">雷风相薄：<strong>震（4，雷）东北 ↔ 巽（5，风）西南</strong></li><li class=\"\"><strong>意义</strong>：表达太阳升落与天地阴阳消长最理想化的静态平衡结构，称为“<strong>体</strong>”。</li></ul>\n<h3 id=\"sec-12-2-后天八卦-文王八卦-现实四季与空间方位\">2. 后天八卦（文王八卦）—— 现实四季与空间方位</h3>\n<p>后天八卦直接与<strong>洛书九宫数字</strong>一一重合，是我们今天看风水说“正南是离、正北是坎、西北是乾、西南是坤”时<strong>真正使用的方位盘</strong>。</p>\n<p>方位排布（<strong>上南下北，左东右西</strong>；括号内为洛书九宫数）：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:center\">东南</th><th style=\"text-align:center\">正南</th><th style=\"text-align:center\">西南</th></tr></thead><tbody><tr><td style=\"text-align:center\"><strong>巽 (4)</strong></td><td style=\"text-align:center\"><strong>离 (9)</strong></td><td style=\"text-align:center\"><strong>坤 (2)</strong></td></tr><tr><td style=\"text-align:center\"><strong>震 (3)</strong></td><td style=\"text-align:center\"><strong>（中 5）</strong></td><td style=\"text-align:center\"><strong>兑 (7)</strong></td></tr><tr><td style=\"text-align:center\"><strong>艮 (8)</strong></td><td style=\"text-align:center\"><strong>坎 (1)</strong></td><td style=\"text-align:center\"><strong>乾 (6)</strong></td></tr><tr><td style=\"text-align:center\">东北</td><td style=\"text-align:center\">正北</td><td style=\"text-align:center\">西北</td></tr></tbody></table></div>\n<ul><li class=\"\"><strong>季节流转逻辑</strong>（沿顺时针东→南→西→北看）：</li><li class=\"sub-li\"><strong>震（正东，春）</strong> → 万物萌发；</li><li class=\"sub-li\"><strong>巽（东南，春夏之交）</strong> → 草木繁盛、风暖气齐；</li><li class=\"sub-li\"><strong>离（正南，夏）</strong> → 烈日当空、光热极盛；</li><li class=\"sub-li\"><strong>坤（西南，夏秋之交）</strong> → 大地孕育成熟；</li><li class=\"sub-li\"><strong>兑（正西，秋）</strong> → 收获肃杀；</li><li class=\"sub-li\"><strong>乾（西北，秋冬之交）</strong> → 阳气敛藏、西北寒风起；</li><li class=\"sub-li\"><strong>坎（正北，冬）</strong> → 天寒地冻、水气潜藏；</li><li class=\"sub-li\"><strong>艮（东北，冬春之交）</strong> → 旧岁终、新岁始，万物待发。</li></ul>\n<h3 id=\"sec-13-3-一句话听懂-先天为体-后天为用\">3. 一句话听懂“先天为体，后天为用”</h3>\n<ul><li class=\"\"><strong>先天八卦（体）</strong>描述的是<strong>本质结构与静态平衡法则</strong>（就像物理定律或人体解剖结构——乾坤相对、水火相济）。</li><li class=\"\"><strong>后天八卦（用）</strong>描述的是<strong>现实地球北半球随四季冷暖流转的具体方位秩序</strong>（就像实际操作手册——夏天热在南、冬天冷在北、西北来寒风、东南来暖风）。</li><li class=\"\">读理气派古籍时，常常遇到“<strong>先后天互用</strong>”或“某卦的先天位在某处”（例如“正南后天离位，其先天本是乾位”），只要把上面两张 3×3 表格并排放在手边对比，立刻豁然开朗！</li></ul>\n<hr>\n<h2 id=\"sec-14-下一讲预告\">下一讲预告</h2>\n<p>有了八卦八个方位（每卦 45°），古人觉得还是不够精细，于是把每个卦一分为三，变成<strong>二十四山（每山 15°）</strong>，再装进罗盘里。请进入第 3 讲：<button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-03\">03-二十四山与罗盘基础圈层</button>。</p>"
+    },
+    {
+      "id": "01-03",
+      "stageId": "stage-1",
+      "relPath": "01-前置工具箱/03-二十四山与罗盘基础圈层.md",
+      "title": "03 · 二十四山与罗盘基础圈层",
+      "shortTitle": "二十四山与罗盘",
+      "category": "阶段一",
+      "readMinutes": 10,
+      "isLesson": true,
+      "toc": [
+        {
+          "id": "sec-2-一-二十四山的构成公式",
+          "level": 2,
+          "text": "一、二十四山的构成公式"
+        },
+        {
+          "id": "sec-3-二-二十四山完整对照总表-精确至-0-5",
+          "level": 2,
+          "text": "二、二十四山完整对照总表（精确至 0.5°）"
+        },
+        {
+          "id": "sec-4-三-坐山-朝向与-空亡",
+          "level": 2,
+          "text": "三、坐山、朝向与“空亡”"
+        },
+        {
+          "id": "sec-5-1-什么叫-坐-x-向-y",
+          "level": 3,
+          "text": "1. 什么叫“坐 X 向 Y”？"
+        },
+        {
+          "id": "sec-6-2-什么叫-大空亡-与-小空亡",
+          "level": 3,
+          "text": "2. 什么叫“大空亡”与“小空亡”？"
+        },
+        {
+          "id": "sec-7-四-罗盘基础圈层入门-化繁为简",
+          "level": 2,
+          "text": "四、罗盘基础圈层入门（化繁为简）"
+        },
+        {
+          "id": "sec-8-1-中心-天池",
+          "level": 3,
+          "text": "1. 中心：天池"
+        },
+        {
+          "id": "sec-9-2-核心-三盘三针-必记分工口诀",
+          "level": 3,
+          "text": "2. 核心：三盘三针（必记分工口诀）"
+        },
+        {
+          "id": "sec-10-3-进阶层-先认名字-阶段四再展开",
+          "level": 3,
+          "text": "3. 进阶层（先认名字，阶段四再展开）"
+        },
+        {
+          "id": "sec-11-4-跨学科科学视角-三盘错开-7-5-的去魅解释",
+          "level": 3,
+          "text": "4. 跨学科科学视角：三盘错开 7.5° 的去魅解释"
+        },
+        {
+          "id": "sec-12-五-阶段一-前置工具箱-课后自测题",
+          "level": 2,
+          "text": "五、阶段一（前置工具箱）课后自测题"
+        },
+        {
+          "id": "sec-13-下一步-进入阶段二",
+          "level": 2,
+          "text": "下一步：进入阶段二"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-03-二十四山与罗盘基础圈层\">03 · 二十四山与罗盘基础圈层</h1>\n<blockquote><p>本篇是【阶段一：前置工具箱】的第 3 讲（收官讲）。<br>目标：彻底掌握罗盘最核心的刻度系统——<strong>二十四山</strong>，分清“坐山与朝向”、知道“三盘三针”各干什么，并在文末完成阶段一自测题。</p></blockquote>\n<hr>\n<h2 id=\"sec-2-一-二十四山的构成公式\">一、二十四山的构成公式</h2>\n<p>后天八卦把圆周分成 <strong>8 个大方位</strong>（四正：坎离震兑；四维：艮巽坤乾），每卦占 <strong>45°</strong>（360° ÷ 8 = 45°）。</p>\n<p>在实际选址与立向中，45° 太粗了，于是古人把<strong>每一卦再三等分</strong>，得到 <strong>24 个精确方位</strong>，称为<strong>二十四山</strong>，每一山占 <strong>15°</strong>（360° ÷ 24 = 15°）。</p>\n<p>那这 24 个名字是从哪里凑齐的？公式极其巧妙：</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">  12 个地支（全部入盘：子丑寅卯辰巳午未申酉戌亥）\n+  8 个天干（十天干去掉居中的“戊己”：甲乙丙丁庚辛壬癸）\n+  4 个卦名（后天八卦取四维卦：乾、坤、艮、巽）\n──────────────────────────────────────────────\n= 24 山（每山 15°，共 360°）</code></pre></div>\n<blockquote><p><strong>为什么去掉“戊己”，只留四维卦？</strong></p>\n<ul><li class=\"\">天干里“戊己”属土，位居<strong>中央</strong>，不偏向东西南北，所以不占圆周边缘。</li><li class=\"\">八卦里四正卦“坎离震兑”的位置已经被地支“子午卯酉”稳稳占据了（正北子、正南午、正东卯、正西酉），所以只需要补入斜角四维的 <strong>艮（东北）、巽（东南）、坤（西南）、乾（西北）</strong> 四卦即可。</li></ul></blockquote>\n<hr>\n<h2 id=\"sec-3-二-二十四山完整对照总表-精确至-0-5\">二、二十四山完整对照总表（精确至 0.5°）</h2>\n<p>角度采用现代罗盘/指南针通行的<strong>顺时针度数（正北为 0° / 360°，正东 90°，正南 180°，正西 270°）</strong>。同时标出玄空派常用的<strong>三元龙（地、天、人）</strong>，为阶段四提前留个锚点：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">所属后天卦</th><th style=\"text-align:left\">卦域度数范围（共 45°）</th><th style=\"text-align:center\">二十四山</th><th style=\"text-align:center\">精确度数范围（每山 15°）</th><th style=\"text-align:center\">中心度数</th><th style=\"text-align:center\">组成类别</th><th style=\"text-align:center\">三元龙属性</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>坎（正北）</strong></td><td style=\"text-align:left\">337.5° – 22.5°</td><td style=\"text-align:center\"><strong>壬</strong></td><td style=\"text-align:center\">337.5° – 352.5°</td><td style=\"text-align:center\">345°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>子</strong></td><td style=\"text-align:center\">352.5° – 7.5°</td><td style=\"text-align:center\">0°（正北）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>癸</strong></td><td style=\"text-align:center\">7.5° – 22.5°</td><td style=\"text-align:center\">15°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>艮（东北）</strong></td><td style=\"text-align:left\">22.5° – 67.5°</td><td style=\"text-align:center\"><strong>丑</strong></td><td style=\"text-align:center\">22.5° – 37.5°</td><td style=\"text-align:center\">30°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>艮</strong></td><td style=\"text-align:center\">37.5° – 52.5°</td><td style=\"text-align:center\">45°（东北）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>寅</strong></td><td style=\"text-align:center\">52.5° – 67.5°</td><td style=\"text-align:center\">60°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>震（正东）</strong></td><td style=\"text-align:left\">67.5° – 112.5°</td><td style=\"text-align:center\"><strong>甲</strong></td><td style=\"text-align:center\">67.5° – 82.5°</td><td style=\"text-align:center\">75°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>卯</strong></td><td style=\"text-align:center\">82.5° – 97.5°</td><td style=\"text-align:center\">90°（正东）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>乙</strong></td><td style=\"text-align:center\">97.5° – 112.5°</td><td style=\"text-align:center\">105°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>巽（东南）</strong></td><td style=\"text-align:left\">112.5° – 157.5°</td><td style=\"text-align:center\"><strong>辰</strong></td><td style=\"text-align:center\">112.5° – 127.5°</td><td style=\"text-align:center\">120°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>巽</strong></td><td style=\"text-align:center\">127.5° – 142.5°</td><td style=\"text-align:center\">135°（东南）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>巳</strong></td><td style=\"text-align:center\">142.5° – 157.5°</td><td style=\"text-align:center\">150°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>离（正南）</strong></td><td style=\"text-align:left\">157.5° – 202.5°</td><td style=\"text-align:center\"><strong>丙</strong></td><td style=\"text-align:center\">157.5° – 172.5°</td><td style=\"text-align:center\">165°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>午</strong></td><td style=\"text-align:center\">172.5° – 187.5°</td><td style=\"text-align:center\">180°（正南）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>丁</strong></td><td style=\"text-align:center\">187.5° – 202.5°</td><td style=\"text-align:center\">195°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>坤（西南）</strong></td><td style=\"text-align:left\">202.5° – 247.5°</td><td style=\"text-align:center\"><strong>未</strong></td><td style=\"text-align:center\">202.5° – 217.5°</td><td style=\"text-align:center\">210°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>坤</strong></td><td style=\"text-align:center\">217.5° – 232.5°</td><td style=\"text-align:center\">225°（西南）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>申</strong></td><td style=\"text-align:center\">232.5° – 247.5°</td><td style=\"text-align:center\">240°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>兑（正西）</strong></td><td style=\"text-align:left\">247.5° – 292.5°</td><td style=\"text-align:center\"><strong>庚</strong></td><td style=\"text-align:center\">247.5° – 262.5°</td><td style=\"text-align:center\">255°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>酉</strong></td><td style=\"text-align:center\">262.5° – 277.5°</td><td style=\"text-align:center\">270°（正西）</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>辛</strong></td><td style=\"text-align:center\">277.5° – 292.5°</td><td style=\"text-align:center\">285°</td><td style=\"text-align:center\">天干</td><td style=\"text-align:center\">人元龙</td></tr><tr><td style=\"text-align:left\"><strong>乾（西北）</strong></td><td style=\"text-align:left\">292.5° – 337.5°</td><td style=\"text-align:center\"><strong>戌</strong></td><td style=\"text-align:center\">292.5° – 307.5°</td><td style=\"text-align:center\">300°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">地元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>乾</strong></td><td style=\"text-align:center\">307.5° – 322.5°</td><td style=\"text-align:center\">315°（西北）</td><td style=\"text-align:center\">四维卦</td><td style=\"text-align:center\">天元龙</td></tr><tr><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:center\"><strong>亥</strong></td><td style=\"text-align:center\">322.5° – 337.5°</td><td style=\"text-align:center\">330°</td><td style=\"text-align:center\">地支</td><td style=\"text-align:center\">人元龙</td></tr></tbody></table></div>\n<blockquote><p><strong>记忆妙招</strong>：<br>每一卦中间那个永远是<strong>天元龙</strong>（子、艮、卯、巽、午、坤、酉、乾，即四正地支 + 四维卦）；顺时针它前面那个是<strong>地元龙</strong>，后面那个是<strong>人元龙</strong>。<br>记住顺口溜顺序：<strong>壬子癸、丑艮寅、甲卯乙、辰巽巳、丙午丁、未坤申、庚酉辛、戌乾亥</strong>，念顺了就能在脑子里画罗盘！</p></blockquote>\n<hr>\n<h2 id=\"sec-4-三-坐山-朝向与-空亡\">三、坐山、朝向与“空亡”</h2>\n<h3 id=\"sec-5-1-什么叫-坐-x-向-y\">1. 什么叫“坐 X 向 Y”？</h3>\n<ul><li class=\"\"><strong>坐（山）</strong>：建筑或墓碑<strong>背靠</strong>的方向；</li><li class=\"\"><strong>向（朝向）</strong>：建筑或墓碑<strong>面对</strong>的方向。两者在圆盘上严格相隔 <strong>180°</strong>。</li></ul>\n<p>例如我们日常说的“坐北朝南”，用二十四山细分就会有三种常见立向：</p>\n<ul><li class=\"\"><strong>坐子向午</strong>（正背正北 0° → 正面正南 180°）</li><li class=\"\"><strong>坐壬向丙</strong>（背 345° → 面 165°）</li><li class=\"\"><strong>坐癸向丁</strong>（背 15° → 面 195°）</li></ul>\n<p>同理，“坐西朝东”细分为：坐庚向甲、坐酉向卯、坐辛向乙；“坐西北朝东南”细分为：坐戌向辰、坐乾向巽、坐亥向巳。</p>\n<h3 id=\"sec-6-2-什么叫-大空亡-与-小空亡\">2. 什么叫“大空亡”与“小空亡”？</h3>\n<p>立向时如果恰好落在两格交界线上，古人认为气场驳杂不纯，称为<strong>骑缝/出卦/空亡</strong>：</p>\n<ul><li class=\"\"><strong>大空亡</strong>：落在<strong>八卦交界线</strong>上（例如癸 22.5° 与丑 22.5° 之间，坎卦与艮卦交界），共 8 条。古书极忌讳，视为“出卦”。</li><li class=\"\"><strong>小空亡</strong>：落在<strong>同一卦内部相邻两山交界线</strong>上（例如子与癸之间 7.5°），共 16 条。</li></ul>\n<blockquote><p><strong>理性看待</strong>：在古代测量工具粗糙（手工罗盘精度有限、缺乏现代全站仪）的条件下，要求“不要压在边界线上”，其实相当于留出角度容差、避免在后续按卦/山分派判定时陷入模棱两可。</p></blockquote>\n<hr>\n<h2 id=\"sec-7-四-罗盘基础圈层入门-化繁为简\">四、罗盘基础圈层入门（化繁为简）</h2>\n<p>市面上动辄二三十层的“三合大综合盘”看起来眼花缭乱，但其实只要抓住<strong>从内到外最核心的 5 个概念</strong>，就看懂了一大半。</p>\n<div class=\"code-wrap\"><pre><code class=\"lang-text\">  [中心：天池（磁针 + 海底红线）]\n     ↓\n  [内层：先天八卦 → 后天八卦 / 洛书]\n     ↓\n  [核心层：三盘三针（地盘正针 · 人盘中针 · 天盘缝针）]\n     ↓\n  [进阶层：穿山七十二龙 · 透地六十龙 · 一百二十分金]\n     ↓\n  [外层：二十八宿、分度、各派辅助层]</code></pre></div>\n<h3 id=\"sec-8-1-中心-天池\">1. 中心：天池</h3>\n<ul><li class=\"\">装有磁针的小圆槽，底部画有一条带两点（形似“Y”或双红点）的红线，称为<strong>海底线</strong>。</li><li class=\"\">测量时必须把罗盘端平，轻轻转动内盘，让磁针与海底线完全重合。</li><li class=\"\"><strong>使用特别提醒</strong>：不同年代、不同厂家罗盘的磁针标记略有差异——传统堪舆罗盘多以<strong>尖端/红端指北（或部分老式盘以红端指南、带孔端指北）</strong>，上手前务必先核对盘面“午（南）/子（北）”或用已知太阳方向/手机校准，切勿想当然！</li></ul>\n<h3 id=\"sec-9-2-核心-三盘三针-必记分工口诀\">2. 核心：三盘三针（必记分工口诀）</h3>\n<p>传统综合罗盘上最显眼的特征，是<strong>二十四山被画了三圈，且彼此错开了半个山（7.5°）</strong>：</p>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">盘名</th><th style=\"text-align:center\">相对地盘偏移</th><th style=\"text-align:left\">古称发明/归属</th><th style=\"text-align:left\">核心分工口诀</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>地盘正针</strong></td><td style=\"text-align:center\"><strong>0°（基准）</strong></td><td style=\"text-align:left\">汉唐正统基准</td><td style=\"text-align:left\"><strong>格龙、立向</strong>（测山脉来势、定建筑坐向；玄空、八宅几乎只用这一层）</td></tr><tr><td style=\"text-align:left\"><strong>人盘中针</strong></td><td style=\"text-align:center\"><strong>逆时针（向左）偏 7.5°</strong></td><td style=\"text-align:left\">宋·赖布衣</td><td style=\"text-align:left\"><strong>消砂</strong>（测周边山峰、高楼吉凶方位）</td></tr><tr><td style=\"text-align:left\"><strong>天盘缝针</strong></td><td style=\"text-align:center\"><strong>顺时针（向右）偏 7.5°</strong></td><td style=\"text-align:left\">唐·杨筠松</td><td style=\"text-align:left\"><strong>纳水</strong>（测来水、去水与水口方位）</td></tr></tbody></table></div>\n<blockquote><p>记不住左右偏移先别硬背，<strong>先牢记铁律：“地盘立向、人盘消砂、天盘纳水”</strong>。这 12 个字能帮你在后续阅读三合派古籍时少走一半弯路。</p></blockquote>\n<h3 id=\"sec-10-3-进阶层-先认名字-阶段四再展开\">3. 进阶层（先认名字，阶段四再展开）</h3>\n<ul><li class=\"\"><strong>穿山七十二龙 / 透地六十龙</strong>：将二十四山进一步细分到 60 或 72 格（结合六十甲子，去掉重复空位），用来更精细地判断山脉（来龙）与入首处的干支属性。</li><li class=\"\"><strong>一百二十分金</strong>：每山（15°）再细分为 5 格（每格 3°），24 × 5 = 120，是古代最细的“微调立向”刻度，常与“避开空亡、取旺舍衰”配合使用。</li></ul>\n<h3 id=\"sec-11-4-跨学科科学视角-三盘错开-7-5-的去魅解释\">4. 跨学科科学视角：三盘错开 7.5° 的去魅解释</h3>\n<p>为什么古人要在同一个罗盘上搞出三个互相错开 7.5° 的二十四山？<br>现代科技史与地磁学研究（如中国科学院与古地磁学者研究）指出一个非常有意思的历史现象：</p>\n<ul><li class=\"\">地球的<strong>磁北极与真北极（地理北极）并不重合</strong>，两者之间存在<strong>磁偏角</strong>，而且磁偏角会随<strong>年代与地理位置</strong>不断变化。</li><li class=\"\">北宋沈括《梦溪笔谈》早已发现“常微偏东，不全南也”。古代不同时期、不同地域的堪舆师各自测得了当时当地的磁偏角并刻在罗盘上（如唐宋时期约偏 7° 左右，恰为半山 7.5°），后世尊崇师承不愿废弃旧盘，便把不同时期的基准并列保留在罗盘上，并赋予了“格龙、消砂、纳水”三套功能分工。</li></ul>\n<blockquote><p>这一视角既不否定古人的观测经验，也帮我们破除了“三盘天生拥有神秘超自然力量”的迷信感。</p></blockquote>\n<hr>\n<h2 id=\"sec-12-五-阶段一-前置工具箱-课后自测题\">五、阶段一（前置工具箱）课后自测题</h2>\n<p>动笔或心里作答即可，核对文末答案，答对 ≥ 3 题就可以信心满满地进入<strong>阶段二：《葬书》与原典精读</strong>！</p>\n<ol><li class=\"\"><strong>读图方向</strong>：在一张传统的中国古宅风水图上，如果大门画在图纸的<strong>最上方</strong>，那么这座宅子实际是面向哪个方向？（  ）</li><li class=\"sub-li\">A. 正北　　B. 正南　　C. 正东　　D. 正西</li></ol>\n<ol><li class=\"\"><strong>二十四山构成</strong>：以下哪个天干或卦名<strong>没有</strong>出现在二十四山上？（  ）</li><li class=\"sub-li\">A. 甲、乙　　B. 戊、己　　C. 乾、坤　　D. 辰、巳</li></ol>\n<ol><li class=\"\"><strong>坐向换算</strong>：如果一座房子“坐亥向巳”，它大致属于现代人说的什么朝向？</li><li class=\"sub-li\">提示：先查上表亥、巳所属的后天八卦大方位。</li></ol>\n<ol><li class=\"\"><strong>罗盘分工</strong>：在三合派综合罗盘中，如果要测量一条河流的“来水与去水口”方位，传统上应该读取哪一盘？</li><li class=\"sub-li\">A. 地盘正针　　B. 人盘中针　　C. 天盘缝针</li></ol>\n<hr>\n<details class=\"md-details\"><summary>点击展开自测参考答案</summary><div class=\"md-details-body\"><ol><li class=\"\"><strong>B. 正南</strong>（传统堪舆图一律“上南下北、左东右西”）。</li><li class=\"\"><strong>B. 戊、己</strong>（二十四山 = 12 地支 + 8 天干去戊己 + 4 维卦乾坤艮巽）。</li><li class=\"\"><strong>坐西北朝东南</strong>（“亥”属乾卦西北 322.5°–337.5°，“巳”属巽卦东南 142.5°–157.5°，正好相隔 180°）。</li><li class=\"\"><strong>C. 天盘缝针</strong>（牢记口诀：地盘正针格龙立向、人盘中针消砂、天盘缝针纳水）。</li></ol></div></details>\n<hr>\n<h2 id=\"sec-13-下一步-进入阶段二\">下一步：进入阶段二</h2>\n<p>完成本阶段学习与自测后，请前往 <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"02-readme\">02-原典总纲与形势派</button>，正式开启第一篇原典精读——《四库全书总目提要》选读与《葬书》开篇！</p>"
+    },
+    {
+      "id": "02-readme",
+      "stageId": "stage-2",
+      "relPath": "02-原典总纲与形势派/README.md",
+      "title": "阶段二导读 · 原典总纲与形势派",
+      "shortTitle": "阶段二导读",
+      "category": "阶段二",
+      "readMinutes": 3,
+      "isLesson": false,
+      "toc": [
+        {
+          "id": "sec-2-计划精读序列",
+          "level": 2,
+          "text": "计划精读序列"
+        },
+        {
+          "id": "sec-3-返回导航",
+          "level": 2,
+          "text": "返回导航"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-阶段二-原典总纲与形势派-再-1\">阶段二：原典总纲与形势派（再 1）</h1>\n<blockquote><p>本阶段目标：用「六维文献精读法」精读堪舆史上最雅正、最具空间直觉的核心原典，彻底掌握<strong>龙、穴、砂、水、向</strong>五字诀，建立立体山水格局的观察眼光。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>《四库全书总目提要·术数类》堪舆部分选读</strong> <em>(待生成)</em></li><li class=\"sub-li\">目的：借清代顶级目录学家的法眼，先看清《宅经》《葬书》《撼龙经》《发微论》等的真伪与历史地位。</li><li class=\"\"><strong>《葬书》全文六维精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：“气乘风则散，界水则止”“藏风得水”“乘生气”“五土”“势与形”。</li><li class=\"\"><strong>《发微论》精读（宋·蔡元定）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：刚柔、动静、聚散、向背、雌雄、强弱、顺逆、生死等理学哲学范畴。</li><li class=\"\"><strong>《雪心赋》精选精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：寻龙、察砂、观水、点穴的骈文实务要诀。</li><li class=\"\"><strong>《撼龙经》《疑龙经》精选导读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：龙脉起祖、剥换、过峡、开帐与九星形态辨识。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"01-01\">回看阶段一：前置工具箱</button></li></ul>"
+    },
+    {
+      "id": "03-readme",
+      "stageId": "stage-3",
+      "relPath": "03-阳宅文献专题/README.md",
+      "title": "阶段三导读 · 阳宅文献专题",
+      "shortTitle": "阶段三导读",
+      "category": "阶段三",
+      "readMinutes": 3,
+      "isLesson": false,
+      "toc": [
+        {
+          "id": "sec-2-计划精读序列",
+          "level": 2,
+          "text": "计划精读序列"
+        },
+        {
+          "id": "sec-3-阅读提醒",
+          "level": 2,
+          "text": "阅读提醒"
+        },
+        {
+          "id": "sec-4-返回导航",
+          "level": 2,
+          "text": "返回导航"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-阶段三-阳宅文献专题-再-3\">阶段三：阳宅文献专题（再 3）</h1>\n<blockquote><p>本阶段目标：在掌握底层符号与形势大局后，聚焦贴近日常生活的<strong>民居、庭院与建筑空间</strong>文献，理清古代阳宅理论如何从宏观环境落地到“门、主、灶”与起居格局。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>《黄帝宅经》选段精读</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：“宅以形势为身体”的有机建筑观、阴阳二宅互动、二十四路修造理念。</li><li class=\"\"><strong>《阳宅三要》与《八宅明镜》核心法则对比</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：东四宅/西四宅、命卦与宅卦、游年九星（生气、延年、天医、伏位、祸害、六煞、五鬼、绝命）、“门、主、灶”三要素与理性评价。</li><li class=\"\"><strong>《阳宅十书》精选（与《阳宅集成》互参）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：宅外形、井灶门路、院落采光通风、尺白与古代礼制禁忌辨析。</li></ol>\n<h2 id=\"sec-3-阅读提醒\">阅读提醒</h2>\n<p>进入本阶段时，请始终带着一个问题：<strong>古代木构合院住宅（一进、二进、带天井与独立院墙）的法则，哪些可以合理转译为现代高层公寓，哪些其实完全不适用？</strong></p>\n<h2 id=\"sec-4-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+    },
+    {
+      "id": "04-readme",
+      "stageId": "stage-4",
+      "relPath": "04-理气体系对比/README.md",
+      "title": "阶段四导读 · 理气体系对比",
+      "shortTitle": "阶段四导读",
+      "category": "阶段四",
+      "readMinutes": 3,
+      "isLesson": false,
+      "toc": [
+        {
+          "id": "sec-2-计划精读序列",
+          "level": 2,
+          "text": "计划精读序列"
+        },
+        {
+          "id": "sec-3-返回导航",
+          "level": 2,
+          "text": "返回导航"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-阶段四-理气体系对比\">阶段四：理气体系对比</h1>\n<blockquote><p>本阶段目标：看清后世争论最激烈的两大理气阵营——<strong>三合派</strong>与<strong>三元玄空派</strong>各自的计算前提、推演工具与盲区，彻底破除“非此即彼”的门派迷雾。</p></blockquote>\n<h2 id=\"sec-2-计划精读序列\">计划精读序列</h2>\n<ol><li class=\"\"><strong>三合派框架拆解：《地理五诀》（清·赵九峰）</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：十二长生在圆盘上的排布、龙水向四大局（水、火、木、金）、来水与水口断法、玄空派对三合的批评。</li><li class=\"\"><strong>三元玄空派框架拆解：《青囊奥语》→《地理辨正》→《沈氏玄空学》</strong> <em>(待生成)</em></li><li class=\"sub-li\">核心议题：三元九运（180 年周期）、下卦与替卦、山星与向星飞布、令星/旺衰/上山下水/七星打劫概念去魅。</li><li class=\"\"><strong>同案横评专题</strong> <em>(待生成)</em></li><li class=\"sub-li\">选取同一个标准户型或古建筑，并列展示<strong>形势派、八宅派、三合派、玄空派</strong>四家分别怎么分析、结论在哪里重合、又在哪里矛盾。</li></ol>\n<h2 id=\"sec-3-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+    },
+    {
+      "id": "05-readme",
+      "stageId": "stage-5",
+      "relPath": "05-跨学科与实景案例/README.md",
+      "title": "阶段五导读 · 跨学科与实景案例",
+      "shortTitle": "阶段五导读",
+      "category": "阶段五",
+      "readMinutes": 3,
+      "isLesson": false,
+      "toc": [
+        {
+          "id": "sec-2-计划复盘案例",
+          "level": 2,
+          "text": "计划复盘案例"
+        },
+        {
+          "id": "sec-3-推荐配合阅读的现代著作",
+          "level": 2,
+          "text": "推荐配合阅读的现代著作"
+        },
+        {
+          "id": "sec-4-返回导航",
+          "level": 2,
+          "text": "返回导航"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-阶段五-跨学科与实景案例复盘\">阶段五：跨学科与实景案例复盘</h1>\n<blockquote><p>本阶段目标：跳出古籍纸面，结合<strong>地形地貌学、微气候学、水文工程、中国建筑史、礼制文化与环境心理学</strong>，对经典聚落、古都与现代住宅做理性拆解与验证。</p></blockquote>\n<h2 id=\"sec-2-计划复盘案例\">计划复盘案例</h2>\n<ol><li class=\"\"><strong>古村落生态与水系典范</strong> <em>(待生成)</em></li><li class=\"sub-li\">安徽宏村（牛形水系、南湖/月沼微气候与消防/蓄水系统）、西递等徽州聚落。</li><li class=\"\"><strong>古代都城选址与礼制空间</strong> <em>(待生成)</em></li><li class=\"sub-li\">长安、洛阳、北京（背靠燕山/太行、面向华北平原、中轴线礼制与四象格局的现实含义）。</li><li class=\"\"><strong>现代城市住宅/高层户型批判性复盘</strong> <em>(待生成)</em></li><li class=\"sub-li\">穿堂风与“穿心煞”、采光通风与“明堂”、动静分区与噪声心理、电梯/楼道等现代建筑构造的理性评估。</li></ol>\n<h2 id=\"sec-3-推荐配合阅读的现代著作\">推荐配合阅读的现代著作</h2>\n<ul><li class=\"\">王其亨 主编《风水理论研究》</li><li class=\"\">亢亮、亢羽《风水与建筑》</li><li class=\"\">何晓昕《风水探源》</li><li class=\"\">刘沛林《风水——中国人的环境观》</li><li class=\"\">汉宝德《风水与环境》</li></ul>\n<h2 id=\"sec-4-返回导航\">返回导航</h2>\n<ul><li class=\"\"><button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__plan__\">返回知识库总览</button></li></ul>"
+    },
+    {
+      "id": "99-template",
+      "stageId": "stage-0",
+      "relPath": "99-参考词典与模板/文献精读笔记模板.md",
+      "title": "六维文献精读笔记模板",
+      "shortTitle": "精读模板",
+      "category": "工具",
+      "readMinutes": 3,
+      "isLesson": false,
+      "toc": [
+        {
+          "id": "sec-2-1-版本与源流考辨",
+          "level": 2,
+          "text": "1. 版本与源流考辨"
+        },
+        {
+          "id": "sec-3-2-原文校读与白话今译",
+          "level": 2,
+          "text": "2. 原文校读与白话今译"
+        },
+        {
+          "id": "sec-4-3-核心术语卡片",
+          "level": 2,
+          "text": "3. 核心术语卡片"
+        },
+        {
+          "id": "sec-5-4-历代注家观点对比",
+          "level": 2,
+          "text": "4. 历代注家观点对比"
+        },
+        {
+          "id": "sec-6-5-现代跨学科转译",
+          "level": 2,
+          "text": "5. 现代跨学科转译"
+        },
+        {
+          "id": "sec-7-6-课后微思考与个人疑问",
+          "level": 2,
+          "text": "6. 课后微思考与个人疑问"
+        }
+      ],
+      "html": "<h1 id=\"sec-1-篇名-节选精读笔记-六维模板\">《篇名》· 节选精读笔记（六维模板）</h1>\n<ul><li class=\"\"><strong>所属阶段</strong>：阶段 X</li><li class=\"\"><strong>原典出处</strong>：《书名·卷次/篇名》</li><li class=\"\"><strong>适用语境</strong>：阴宅 / 阳宅 / 通用哲学</li><li class=\"\"><strong>学习日期</strong>：YYYY-MM-DD</li></ul>\n<hr>\n<h2 id=\"sec-2-1-版本与源流考辨\">1. 版本与源流考辨</h2>\n<ul><li class=\"\"><strong>题名作者与实际成书年代</strong>：</li><li class=\"\"><strong>权威收录与真伪评价</strong>（如《四库全书总目提要》观点）：</li><li class=\"\"><strong>作者立场与时代背景</strong>：</li></ul>\n<hr>\n<h2 id=\"sec-3-2-原文校读与白话今译\">2. 原文校读与白话今译</h2>\n<blockquote><p><strong>原文</strong>：（录完整断句原文，如有异文一并注出）</p></blockquote>\n<p><strong>白话今译</strong>：<br>（力求准确通顺，不随意用后世术数术语过度发挥）</p>\n<hr>\n<h2 id=\"sec-4-3-核心术语卡片\">3. 核心术语卡片</h2>\n<p><em>(同步补录至 <button type=\"button\" class=\"inline-doc-link\" data-doc-id=\"__glossary__\">术语辞典</button>)</em></p>\n<ul><li class=\"\"><strong>术语 A</strong>：释义与本句中的具体含义。</li><li class=\"\"><strong>术语 B</strong>：释义与本句中的具体含义。</li></ul>\n<hr>\n<h2 id=\"sec-5-4-历代注家观点对比\">4. 历代注家观点对比</h2>\n<div class=\"table-wrap\"><table><thead><tr><th style=\"text-align:left\">视角/流派</th><th style=\"text-align:left\">代表注家或文献</th><th style=\"text-align:left\">如何解释本段原文？</th><th style=\"text-align:left\">是否有“借古立论/夹带私货”？</th></tr></thead><tbody><tr><td style=\"text-align:left\"><strong>形势派（峦头）</strong></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td></tr><tr><td style=\"text-align:left\"><strong>三合派</strong></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td></tr><tr><td style=\"text-align:left\"><strong>三元玄空派</strong></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td></tr><tr><td style=\"text-align:left\"><strong>阳宅/其他视角</strong></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td><td style=\"text-align:left\"></td></tr></tbody></table></div>\n<hr>\n<h2 id=\"sec-6-5-现代跨学科转译\">5. 现代跨学科转译</h2>\n<ul><li class=\"\"><strong>可验证的合理内核</strong>（地形地貌 / 微气候 / 水文排水 / 日照通风 / 建筑礼制 / 环境心理学）：</li><li class=\"\"><strong>历史局限或后世附会</strong>（应剔除或存疑之处）：</li></ul>\n<hr>\n<h2 id=\"sec-7-6-课后微思考与个人疑问\">6. 课后微思考与个人疑问</h2>\n<ol><li class=\"\">问题 1：</li><li class=\"\">问题 2：</li><li class=\"\"><strong>我的笔记与待查疑问</strong>：</li></ol>"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "term-001",
+      "term": "堪舆",
+      "pinyin": "kān yú",
+      "definition": "风水学的古典正名。“堪”为天道，“舆”为地道（《淮南子》注），合指天地山川之理。",
+      "school": "通用正名",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-002",
+      "term": "形势（峦头）",
+      "pinyin": "xíng shì / luán tóu",
+      "definition": "观察山脉走向、地貌起伏、穴场围合、砂水形态的方法论体系，重在肉眼可见的实景格局。",
+      "school": "形势派（峦头派）",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-003",
+      "term": "理气",
+      "pinyin": "lǐ qì",
+      "definition": "借助罗盘方位、干支五行、河洛八卦与星曜周期推演时空吉凶的方法论体系。",
+      "school": "理气派（三合、玄空、八宅等）",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-004",
+      "term": "生气",
+      "pinyin": "shēng qì",
+      "definition": "古代哲学中孕育万物的生命能量与宜人微环境活力，非现代狭义“空气”。《葬书》核心概念。",
+      "school": "通用（尤其《葬书》）",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-005",
+      "term": "阴阳",
+      "pinyin": "yīn yáng",
+      "definition": "成对出现且动态平衡的空间属性对比，如山（静/阴）与水（动/阳）、背阴与向阳、凸与凹。",
+      "school": "通用",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-006",
+      "term": "五行",
+      "pinyin": "wǔ xíng",
+      "definition": "木、火、土、金、水五种运动态势与物性模型，兼具相生、相克、制化与旺衰变化。",
+      "school": "通用",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-007",
+      "term": "五星峰",
+      "pinyin": "wǔ xīng fēng",
+      "definition": "形势派对山峰外形的五种基本抽象：木直耸、火尖锐、土平厚、金浑圆、水波曲。",
+      "school": "形势派",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-008",
+      "term": "天干五合",
+      "pinyin": "tiān gān wǔ hé",
+      "definition": "阳干与阴干相隔五位配对合化：甲己土、乙庚金、丙辛水、丁壬木、戊癸火。",
+      "school": "理气/择日",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-009",
+      "term": "三合局",
+      "pinyin": "sān hé jú",
+      "definition": "圆盘上间隔 120° 成正三角形的三地支组合：申子辰水、亥卯未木、寅午戌火、巳酉丑金。",
+      "school": "三合派命名由来",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-010",
+      "term": "六冲",
+      "pinyin": "liù chōng",
+      "definition": "圆盘上正对 180° 的六组地支：子午、丑未、寅申、卯酉、辰戌、巳亥。",
+      "school": "理气/阳宅/择日",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-011",
+      "term": "地支六合",
+      "pinyin": "dì zhī liù hé",
+      "definition": "六组对称相合地支：子丑土、寅亥木、卯戌火、辰酉金、巳申水、午未土。",
+      "school": "理气/择日",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-012",
+      "term": "六十甲子",
+      "pinyin": "liù shí jiǎ zǐ",
+      "definition": "十天干与十二地支按阳配阳、阴配阴依次组合而成的 60 年/60 格周期序列。",
+      "school": "通用/三元九运/透地龙",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-013",
+      "term": "十二长生",
+      "pinyin": "shí èr cháng shēng",
+      "definition": "拟人化生命周期模型：长生、沐浴、冠带、临官、帝旺、衰、病、死、墓、绝、胎、养。",
+      "school": "三合派核心",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-014",
+      "term": "河图",
+      "pinyin": "hé tú",
+      "definition": "1–10 数图（一六北水、二七南火、三八东木、四九西金、五十中土），代表先天生成与五行本源。",
+      "school": "易学与理气之基",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-015",
+      "term": "洛书",
+      "pinyin": "luò shū",
+      "definition": "1–9 三阶幻方（戴九履一、左三右七、二四为肩、六八为足、五居中央），横竖斜之和皆为 15。",
+      "school": "玄空飞星/紫白九星之基",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-016",
+      "term": "先天八卦",
+      "pinyin": "xiān tiān bā guà",
+      "definition": "静态对称宇宙模型：乾南坤北、离东坎西、兑东南、艮西北、震东北、巽西南。“先天为体”。",
+      "school": "易学与理气",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-017",
+      "term": "后天八卦",
+      "pinyin": "hòu tiān bā guà",
+      "definition": "对应北半球四季与现实方位的卦盘：离南坎北、震东兑西、巽东南、坤西南、乾西北、艮东北。“后天为用”。",
+      "school": "通用方位盘",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-018",
+      "term": "二十四山",
+      "pinyin": "èr shí sì shān",
+      "definition": "将 360° 细分为 24 个 15° 方位，由 12 地支 + 8 天干（去戊己）+ 4 维卦（乾坤艮巽）构成。",
+      "school": "罗盘核心刻度",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-019",
+      "term": "三元龙",
+      "pinyin": "sān yuán lóng",
+      "definition": "每卦三山按“地元龙—天元龙—人元龙”排布（中间为天，前为地，后为人）。",
+      "school": "三元玄空派",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-020",
+      "term": "坐向",
+      "pinyin": "zuò xiàng",
+      "definition": "建筑或墓葬背靠之山为“坐”，面对之方为“向”，二者圆盘相隔 180°（如坐子向午）。",
+      "school": "通用",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-021",
+      "term": "空亡",
+      "pinyin": "kōng wáng",
+      "definition": "立向恰压在分界线上：压在八卦界线为“大空亡”（8 条），压在同卦山界线为“小空亡”（16 条）。",
+      "school": "罗盘立向",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-022",
+      "term": "天池",
+      "pinyin": "tiān chí",
+      "definition": "罗盘正中央装有磁针与“海底红线”的圆槽，用于定向基准。",
+      "school": "罗盘结构",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-023",
+      "term": "地盘正针",
+      "pinyin": "dì pán zhèng zhēn",
+      "definition": "罗盘三盘之基准圈（0°），用于“格龙、立向”。",
+      "school": "通用/玄空/八宅主盘",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-024",
+      "term": "人盘中针",
+      "pinyin": "rén pán zhōng zhēn",
+      "definition": "较地盘逆时针（左）偏 7.5° 的二十四山圈，用于“消砂”（测山峰/高物）。",
+      "school": "三合派",
+      "module": "模块一：总纲与前置工具箱"
+    },
+    {
+      "id": "term-025",
+      "term": "天盘缝针",
+      "pinyin": "tiān pán féng zhēn",
+      "definition": "较地盘顺时针（右）偏 7.5° 的二十四山圈，用于“纳水”（测来去水口）。",
+      "school": "三合派",
+      "module": "模块一：总纲与前置工具箱"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "q-01-01",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "阴阳落点",
+      "question": "在传统堪舆的“山水动静”维度中，山与水的阴阳属性分别是？",
+      "options": [
+        "山属阳，水属阴",
+        "山属阴，水属阳",
+        "山水同属阳",
+        "山水同属阴"
+      ],
+      "answerIndex": 1,
+      "explanation": "按动静取象：山静止、高隆、实体为阴；水流动、低洼、虚空为阳。“山水配合”即阴阳交媾。阅读古籍时需先分辨作者是以动静、高低还是光照寒暖来分阴阳。"
+    },
+    {
+      "id": "q-01-02",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "光照寒暖",
+      "question": "中国古代地名中，“洛阳”“咸阳”的“阳”遵循哪条地理阴阳命名规律？",
+      "options": [
+        "山北水南为阳",
+        "山南水北为阳",
+        "山顶为阳，山脚为阴",
+        "东岸为阳，西岸为阴"
+      ],
+      "answerIndex": 1,
+      "explanation": "北半球太阳偏南，山之南坡能直接受光，水之北岸面向南侧同样日照充足，因此“山南水北为阳，山北水南为阴”（如江阴、华阴）。"
+    },
+    {
+      "id": "q-01-03",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "五行生克",
+      "question": "以下五行关系中，属于“相克（制约平衡）”的一组是？",
+      "options": [
+        "水 → 木",
+        "木 → 火",
+        "土 → 水",
+        "金 → 水"
+      ],
+      "answerIndex": 2,
+      "explanation": "相生为木→火→土→金→水→木；相克为木→土→水→火→金→木。土能筑堤挡水，故土克水。风水中生未必全吉、克未必全凶，贵在适度“制化”。"
+    },
+    {
+      "id": "q-01-04",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "五星峰形态",
+      "question": "形势派常用“五星峰”形容山峰外形。顶部平坦、厚重端方如屏风或仓库的山体，称为？",
+      "options": [
+        "木星峰",
+        "火星峰",
+        "土星峰",
+        "金星峰"
+      ],
+      "answerIndex": 2,
+      "explanation": "五星峰口诀特征：木直耸、火尖锐、土平厚（如台地、桌状山、一字形山梁）、金浑圆（如倒扣之钟）、水波曲（如丘陵波浪）。"
+    },
+    {
+      "id": "q-01-05",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "地支三合局",
+      "question": "三合派命名的“地支三合局”中，由“亥、卯、未”三个地支构成的是哪一局？",
+      "options": [
+        "水局",
+        "木局",
+        "火局",
+        "金局"
+      ],
+      "answerIndex": 1,
+      "explanation": "四大三合局为：申子辰合水局、亥卯未合木局、寅午戌合火局、巳酉丑合金局。每组在圆盘上间隔 120° 构成正三角形，中字（子卯午酉）皆为帝旺位。"
+    },
+    {
+      "id": "q-01-06",
+      "stage": "01",
+      "lessonId": "01-01",
+      "topic": "节气纪年换月",
+      "question": "传统堪舆与术数体系中，年份与月份的交替以什么时间为分界？",
+      "options": [
+        "公历 1 月 1 日与每月 1 日",
+        "农历正月初一与初一朔日",
+        "二十四节气中的“节”（如立春换年、换正月）",
+        "冬至日零点统一换年换月"
+      ],
+      "answerIndex": 2,
+      "explanation": "传统干支纪年与月建严格以二十四节气中的“节”为准（如立春交寅月换年，惊蛰交卯月，清明交辰月），并非农历正月初一。"
+    },
+    {
+      "id": "q-02-01",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "读图方向铁律",
+      "question": "在一张传统中国古宅风水图上，如果大门画在图纸的“最上方”，且院落偏房画在“最左侧”，它们分别位于实际方向的？",
+      "options": [
+        "大门朝北，偏房在西",
+        "大门朝南，偏房在东",
+        "大门朝南，偏房在西",
+        "大门朝北，偏房在东"
+      ],
+      "answerIndex": 1,
+      "explanation": "中国传统堪舆图、八卦图与洛书九宫一律“上南下北、左东右西”（源于居北面南而坐的观测视角），与现代地图正好上下左右颠倒。"
+    },
+    {
+      "id": "q-02-02",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "河图生成数",
+      "question": "河图口诀“一六共宗，二七同道，三八为朋，四九为友，五十同途”中，“三八为朋”对应哪一方位与五行？",
+      "options": [
+        "正北 · 水",
+        "正南 · 火",
+        "正东 · 木",
+        "正西 · 金"
+      ],
+      "answerIndex": 2,
+      "explanation": "河图对应：一六北水、二七南火、三八东木、四九西金、五十中土。每个方位都满足“生数 + 5 = 成数”。"
+    },
+    {
+      "id": "q-02-03",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "洛书九宫",
+      "question": "按洛书口诀“戴九履一，左三右七，二四为肩，六八为足，五居中央”，九宫格正上（南）、正下（北）及横竖斜任意三数之和分别是？",
+      "options": [
+        "南 1、北 9、和 12",
+        "南 9、北 1、和 15",
+        "南 9、北 1、和 18",
+        "南 3、北 7、和 15"
+      ],
+      "answerIndex": 1,
+      "explanation": "洛书上南下北排布为：4-9-2、3-5-7、8-1-6。“戴九履一”即正南为 9、正北为 1，任意一行、一列、对角线三数相加皆等于 15。"
+    },
+    {
+      "id": "q-02-04",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "八卦家族取象",
+      "question": "阳宅八宅与玄空文献常以八卦对应家庭成员。若某住宅的“西北乾位”与“东北艮位”被重点提及，它们分别象征？",
+      "options": [
+        "老父与少男",
+        "老母与长女",
+        "中男与少女",
+        "长男与中女"
+      ],
+      "answerIndex": 0,
+      "explanation": "八卦家族取象：乾老父、坤老母、震长男、巽长女、坎中男、离中女、艮少男、兑少女。阳卦（除乾外）一阳居初/中/上依次为长/中/少男。"
+    },
+    {
+      "id": "q-02-05",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "先天八卦方位",
+      "question": "先天八卦（伏羲八卦）口诀“天地定位，山泽通气，雷风相薄，水火不相射”中，“天地定位”指的是？",
+      "options": [
+        "离南、坎北",
+        "乾南、坤北",
+        "震东、兑西",
+        "乾西北、坤西南"
+      ],
+      "answerIndex": 1,
+      "explanation": "先天八卦强调静态阴阳两两互补：乾（纯阳，天）居正南、坤（纯阴，地）居正北，离东坎西，兑东南艮西北，震东北巽西南，相对卦序之和皆为 9。"
+    },
+    {
+      "id": "q-02-06",
+      "stage": "01",
+      "lessonId": "01-02",
+      "topic": "先天为体，后天为用",
+      "question": "现实看风水时，我们说“正南为离、正北为坎、东南为巽、西北为乾”，实际使用的是哪套八卦盘？",
+      "options": [
+        "先天八卦（伏羲八卦）",
+        "后天八卦（文王八卦）",
+        "连山易卦",
+        "归藏易卦"
+      ],
+      "answerIndex": 1,
+      "explanation": "后天八卦与洛书九宫数字一一重合，贴合北半球四季寒暖与现实空间方位（震东春、离南夏、兑西秋、坎北冬），故称“先天为体，后天为用”。"
+    },
+    {
+      "id": "q-03-01",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "二十四山构成",
+      "question": "以下哪一项“没有”进入罗盘的二十四山刻度？",
+      "options": [
+        "子、午、卯、酉（四正地支）",
+        "戊、己（中央天干）",
+        "乾、坤、艮、巽（四维卦）",
+        "辰、戌、丑、未（四季地支）"
+      ],
+      "answerIndex": 1,
+      "explanation": "二十四山公式 = 12 地支全部入盘 + 8 天干（去掉居中央的戊、己）+ 后天八卦四维卦（乾、坤、艮、巽）。四正卦坎离震兑位置已被子午卯酉占据。"
+    },
+    {
+      "id": "q-03-02",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "度数与三元龙",
+      "question": "二十四山每山占多少度？正北坎卦包含“壬、子、癸”三山，其中哪一个是“天元龙”？",
+      "options": [
+        "12°；壬",
+        "15°；壬",
+        "15°；子",
+        "22.5°；癸"
+      ],
+      "answerIndex": 2,
+      "explanation": "360° ÷ 24 = 15°。每一卦三山顺时针依次为地元龙、天元龙、人元龙，中间那一山（子、艮、卯、巽、午、坤、酉、乾）永远是天元龙。"
+    },
+    {
+      "id": "q-03-03",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "坐向换算",
+      "question": "若一座建筑在罗盘上立向为“坐亥向巳”，它大致属于现代说法中的什么朝向？",
+      "options": [
+        "坐东北朝西南",
+        "坐西北朝东南",
+        "坐东南朝西北",
+        "坐西南朝东北"
+      ],
+      "answerIndex": 1,
+      "explanation": "“亥”属乾卦（西北，322.5°–337.5°），“巳”属巽卦（东南，142.5°–157.5°），二者严格相隔 180°，即背靠西北、面向东南。"
+    },
+    {
+      "id": "q-03-04",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "大空亡与小空亡",
+      "question": "立向时若指南线恰好压在“癸（坎卦）”与“丑（艮卦）”交界线（22.5°）上，古书将其称作什么？",
+      "options": [
+        "小空亡",
+        "大空亡（出卦）",
+        "天元正线",
+        "分金旺线"
+      ],
+      "answerIndex": 1,
+      "explanation": "压在八卦交界线上的 8 条线称“大空亡”（出卦）；压在同一卦内部相邻两山之间的 16 条线称“小空亡”。实质是在低精度罗盘时代预留角度容差。"
+    },
+    {
+      "id": "q-03-05",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "罗盘三盘三针分工",
+      "question": "在三合派综合罗盘中，如果要测量一条河流的“来水与去水口”方位，传统上应读取哪一圈？",
+      "options": [
+        "地盘正针",
+        "人盘中针",
+        "天盘缝针",
+        "先天八卦圈"
+      ],
+      "answerIndex": 2,
+      "explanation": "牢记罗盘三针 12 字分工口诀：“地盘正针格龙立向、人盘中针消砂、天盘缝针纳水”。"
+    },
+    {
+      "id": "q-03-06",
+      "stage": "01",
+      "lessonId": "01-03",
+      "topic": "地磁偏角去魅",
+      "question": "综合罗盘上“地盘、人盘、天盘”彼此错开半个山（7.5°），从现代科学史与地磁学角度看，最合理的解释是？",
+      "options": [
+        "地球自转轴每天都会跳动 7.5°",
+        "不同历史时期测得的地磁偏角记录被流派师承并列保留固化",
+        "为了防止木质罗盘热胀冷缩而设计的机械公差",
+        "古人没有掌握 360° 圆周划分方法"
+      ],
+      "answerIndex": 1,
+      "explanation": "磁北极与真北极存在随年代、地域变化的磁偏角（北宋沈括已明确记载）。唐宋等不同时期的堪舆师各自保留了当时的基准盘面，后世并列收入同一罗盘并赋予不同分工。"
+    }
+  ]
+}
